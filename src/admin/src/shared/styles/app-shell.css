@@ -1,0 +1,115 @@
+/* Shell layout only — panels. Header removed (Shopify Admin chrome handles nav). */
+
+.popups-shell {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  min-height: 0;
+  padding: 8px;
+}
+
+.popups-shell *,
+.popups-shell *::before,
+.popups-shell *::after {
+  box-sizing: border-box;
+}
+
+.popups-shell__panels {
+  display: flex;
+  flex: 1;
+  gap: 6px;
+  min-height: 0;
+  height: 100%;
+}
+
+/* Default: studio .studio-constrain — 64rem centered column for companion + content. */
+.popups-shell[data-layout='default'] {
+  --popups-content-max: none;
+}
+
+.popups-shell__panels[data-layout='default'] {
+  flex-direction: column;
+  margin-inline: auto;
+  max-width: 64rem;
+  width: 100%;
+}
+
+.popups-shell__panels[data-layout='default'] .popups-content__scroll {
+  align-items: stretch;
+}
+
+.popups-shell__panels[data-layout='companion_left'],
+.popups-shell__panels[data-layout='companion_right'] {
+  --popups-companion-width: minmax(400px, 480px);
+  display: grid;
+  gap: 6px;
+  grid-template-columns: var(--popups-companion-width) minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+}
+
+.popups-shell__panels[data-layout='companion_right'] {
+  grid-template-columns: minmax(0, 1fr) var(--popups-companion-width);
+}
+
+.popups-shell__panels[data-layout='companion_right'] .popups-companion {
+  order: 2;
+}
+
+.popups-shell__panel {
+  border: 1px solid var(--popups-border);
+  border-radius: 16px;
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.popups-shell__panel.popups-companion {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+.popups-shell__panels[data-layout^='companion'] .popups-companion {
+  height: 100%;
+}
+
+.popups-shell__panels[data-layout^='companion'] .popups-content {
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+@media (max-width: 60rem) {
+  .popups-shell__panels[data-layout='companion_left'],
+  .popups-shell__panels[data-layout='companion_right'] {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: none;
+  }
+
+  .popups-shell__panels[data-layout='companion_right'] .popups-companion {
+    order: 0;
+  }
+
+  .popups-shell__panels[data-layout^='companion'] .popups-companion {
+    flex: 1;
+    height: auto;
+    min-height: 0;
+  }
+
+  .popups-shell__panels[data-layout^='companion'] .popups-content {
+    flex: 0 0 auto;
+    overflow: visible;
+  }
+
+  .popups-shell__panel {
+    flex: 1 1 auto;
+    min-height: 40%;
+  }
+}

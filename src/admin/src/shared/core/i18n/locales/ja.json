@@ -1,0 +1,1017 @@
+{
+  "app": {
+    "title": "Kairopop"
+  },
+  "nav": {
+    "home": "ホーム",
+    "settings": "設定",
+    "subscription": "サブスクリプション",
+    "integrations": "Integrations",
+    "help": "ヘルプ"
+  },
+  "common": {
+    "back": "戻る",
+    "loading": "読み込み中",
+    "retry": "再試行"
+  },
+  "errors": {
+    "requestFailed": "リクエストに失敗しました",
+    "invalidRequest": "無効なリクエストです",
+    "httpStatus": "{{prefix}}（ステータス {{status}}）",
+    "shopify502": "Shopify 接続に失敗しました（502）。アプリを更新してもう一度お試しください。続く場合はストアを再認可してください。",
+    "tunnel530": "開発トンネルがオフラインです（HTTP 530）。Shopify アプリの開発セッションを再起動し、最新の Preview URL を開いてください。",
+    "generic": "問題が発生しました。もう一度お試しください。",
+    "store": {
+      "not_found": "ストアが見つかりません。",
+      "invalid_locale": "サポートされていない言語設定です。",
+      "reauth_required": "ストアの再認証が必要です。アプリを再認可してください。",
+      "scope_missing": "新しいディスカウント権限を承認してください：Shopify管理画面からアプリを開き直し、更新された権限を承認します。"
+    },
+    "billing": {
+      "integrations_locked": "連携は有料プランでご利用いただけます。"
+    },
+    "integrations": {
+      "verify_failed": "接続できませんでした。API キーを確認して、もう一度お試しください。",
+      "unknown_destination": "接続済みアカウントからリストを選んでください。",
+      "not_found": "その連携は接続されていません。",
+      "unknown_provider": "不明な連携です。",
+      "missing_api_url": "ActiveCampaign には API URL が必要です。"
+    },
+    "campaign": {
+      "threshold_required": "キャンペーンを公開する前にカート金額のしきい値を設定してください。",
+      "invalid_threshold": "カート金額のしきい値は正の金額である必要があります。",
+      "invalid_cta_url": "ボタンのリンクはストア内のパスである必要があります。",
+      "invalid_privacy_url": "プライバシーリンクはストアのページまたは https:// アドレスである必要があります。",
+      "set_requires_link": "セットのオファーにはセットへのリンクが必要です。公開する前にセット商品またはコレクションを選択してください。",
+      "discount_not_allowed": "このオファーでは割引コードを使用しません。コードを外してもう一度お試しください。",
+      "create_failed": "このオファーの下書きを作成できませんでした。もう一度お試しください。解決しない場合はサポートにお問い合わせください。",
+      "invalid_trigger": "このプランはアプリが対応していない表示トリガーを使っています。別のトリガーを選んで保存し直してください。",
+      "invalid_schedule": "選択したスケジュールには対応していません。別のスケジュールを選んでください。",
+      "invalid_audience": "選択した対象ユーザーには対応していません。別の対象を選んでください。",
+      "invalid_size": "選択したポップアップのサイズには対応していません。",
+      "invalid_position": "選択したポップアップの位置には対応していません。",
+      "invalid_color": "いずれかの色が有効な16進コードではありません（例: #047857）。",
+      "unknown_offer": "このオファーは利用できなくなりました。別のオファーを選んでください。",
+      "unsupported_format": "このオファーの形式はまだキャンペーンに使用できません。",
+      "unknown_template": "このテンプレートは利用できません。別のテンプレートを選んでください。",
+      "unknown_design": "このテンプレートはこのオファーでは使用できません。別のテンプレートを選んでください。",
+      "not_draft": "編集できるのは下書きのキャンペーンだけです。",
+      "not_publishable": "公開できるのは下書きまたは一時停止中のキャンペーンだけです。",
+      "game_requires_discount": "ゲームポップアップには割引コードが必要です。公開前に選択してください。",
+      "invalid_game_segments": "区切りの数は3〜10の範囲で指定してください。",
+      "not_paused": "アーカイブできるのは一時停止中のキャンペーンだけです。先に一時停止してください。",
+      "not_archived": "復元できるのはアーカイブ済みのキャンペーンだけです。",
+      "name_required": "キャンペーン名を入力してください。",
+      "duplicate": "同じ設定のキャンペーンがすでにあります（#{{number}}）。",
+      "unique_codes_need_discount": "専用コードにはディスカウントが必要です。先に選択または作成してください。",
+      "unique_codes_plan": "専用コードは有料プランで利用できます。公開するにはアップグレードするか、オフにしてください。",
+      "invalid_unique_codes": "専用コードの設定はオンかオフにしてください。",
+      "ab_tests_plan": "A/Bテストは有料プランで利用できます。",
+      "experiment_control_inactive": "比較対象のキャンペーンは公開されていません。再公開するか、通常のキャンペーンを作成してください。",
+      "experiment_running": "このキャンペーンはすでにA/Bテスト中です。先にそのテストを終了してください。",
+      "experiment_not_found": "このA/Bテストはもう存在しません。",
+      "experiment_ended": "このA/Bテストはすでに終了しています。",
+      "experiment_invalid_arm": "残すバージョンを選んでください。",
+      "invalid_targeting": "ターゲティング設定のいずれかが無効です。{{field}}を確認してもう一度お試しください。",
+      "invalid_second_step": "2ステップ目を確認してください: 質問と2〜4個の回答。",
+      "invalid_display": "この表示方法には対応していません。別の方法を選んでください。",
+      "game_display_unsupported": "ゲーム付きポップアップはバーとして表示できません。ポップアップかスライドインを選んでください。",
+      "invalid_teaser": "タブの設定はオンかオフにしてください。"
+    },
+    "discount": {
+      "invalid_code": "3〜40文字の英数字、ハイフン、アンダースコアを使用してください。",
+      "invalid_value": "0より大きい値を入力してください（パーセントは100まで）。",
+      "code_taken": "このコードは別のディスカウントで使用中です。別のコードを選んでください。",
+      "rejected": "Shopifyがディスカウントを受け付けませんでした：{{message}}"
+    },
+    "agent": {
+      "request_expired": "この接続リクエストは期限切れです。アシスタントからやり直してください。",
+      "scope_not_requested": "アシスタントは書き込み権限を求めていません。",
+      "connection_not_found": "この接続はもう存在しません。"
+    }
+  },
+  "billing": {
+    "status": {
+      "active": "有効",
+      "trialing": "トライアル",
+      "cancelled": "キャンセル済み",
+      "frozen": "凍結",
+      "pending": "保留中",
+      "none": "プラン未選択",
+      "expired": "トライアル終了"
+    },
+    "pageTitle": "サブスクリプション",
+    "pageDescription": "現在のプラン、残りのクレジット、アップグレード。",
+    "currentPlan": "現在のプラン",
+    "creditsRemaining": "残り{{remaining}} / {{total}}クレジット",
+    "creditsExhausted": "この期間のクレジットをすべて使い切りました。続けるにはプランを選択してください。",
+    "perMonth": "/ 月",
+    "perYear": "/ 年",
+    "current": "現在",
+    "choose": "選択",
+    "monthlyImpressions": "月{{count}}クレジット",
+    "activating": "プランを更新しています",
+    "activateFailed": "プランを更新できませんでした。もう一度お試しください。",
+    "interval": {
+      "monthly": "月額",
+      "annual": "年額"
+    },
+    "features": {
+      "one_active_popup": "有効なポップアップ 1 件",
+      "all_layout_types": "すべてのレイアウトと AI ポップアップ",
+      "advanced_targeting": "高度なターゲティングとパーソナライズ",
+      "unlimited_popups": "無制限のポップアップと AI ポップアップ",
+      "all_builder_features": "すべてのビルダー機能",
+      "all_integrations": "すべての連携",
+      "priority_support": "優先サポート",
+      "branding": "ポップアップに「Powered by Kairopop」バッジ",
+      "unique_codes": "お客様ごとの専用コード",
+      "ab_tests": "A/Bテスト",
+      "lift_measurement": "効果測定（追加注文）",
+      "credit_packs": "クレジットが足りないときの追加クレジット"
+    },
+    "renewsOn": "クレジットは{{date}}に更新されます。",
+    "quotaLow": "この期間のクレジットの{{percent}}%を使用しました。なくなるとポップアップは停止します。{{date}}に更新されます。",
+    "quotaExhausted": "ポップアップは一時停止中です：この期間のクレジットを使い切りました。{{date}}に再開されます。今すぐ再開するにはプランをアップグレードしてください。",
+    "planInactive": "プランが有効ではないため、ポップアップは表示されていません。続けるにはプランを選択してください。",
+    "viewPlans": "プランを見る",
+    "trialName": "無料トライアル",
+    "trialLength": "{{count}}日間",
+    "trialImpressions": "合計{{count}}クレジット",
+    "trialEndsOn": "トライアルは{{date}}に終了します。",
+    "trialEnded": "無料トライアルが終了したため、ポップアップは表示されていません。続けるにはプランを選択してください。",
+    "trialOnce": "ストアごとに1回限り。連携機能は有料プランで利用できます。",
+    "quotaLowTrial": "トライアルのクレジットの{{percent}}%を使用しました。なくなるとポップアップは停止します。トライアルは{{date}}に終了します。",
+    "quotaExhaustedTrial": "ポップアップは一時停止中です：トライアルのクレジットを使い切りました。表示を続けるにはプランを選択してください。",
+    "recommended": "おすすめ",
+    "billingPeriod": "請求期間",
+    "annualSavings": "約2か月分お得",
+    "annualNote": "年払い。クレジットは毎月更新されます。",
+    "credits": {
+      "title": "追加クレジット",
+      "description": "更新前にクレジットを使い切りましたか？パックを追加しましょう。追加クレジットに有効期限はなく、プランの月間クレジットの後に使われます。",
+      "remaining": "追加クレジット残り{{count}}",
+      "added": "追加クレジットを{{count}}追加しました。ポップアップは引き続き表示されます。",
+      "unavailablePlan": "追加クレジットは有料の月額プランで購入できます。",
+      "unavailableAnnual": "Shopifyでは年額プランに追加クレジットを付けられません。購入するには月額プランに切り替えてください。",
+      "packCredits": "{{count}}クレジット",
+      "buy": "追加クレジットを購入",
+      "confirmTitle": "追加クレジットを{{count}}購入しますか？",
+      "confirmAction": "{{price}}で購入",
+      "cancel": "キャンセル",
+      "confirmBody": "{{price}}は次回のShopifyの請求に加算されます。{{count}}クレジットはすぐに追加され、有効期限はなく、プランの月間クレジットの後に使われます。",
+      "failed": "購入を完了できませんでした。もう一度お試しください。二重に請求されることはありません。"
+    }
+  },
+  "help": {
+    "pageTitle": "ヘルプ",
+    "pageDescription": "よくある質問へのすばやい回答です。",
+    "search": "質問を検索",
+    "filterLabel": "トピックで絞り込む",
+    "filters": {
+      "all": "すべて",
+      "popups": "ポップアップとCompanion",
+      "offers": "オファーと割引",
+      "emails": "メールと連携",
+      "billing": "プランと請求"
+    },
+    "empty": "該当する回答が見つかりません。ヘルプセンターをご覧ください。",
+    "readGuide": "ガイド全文を読む",
+    "helpCenter": {
+      "title": "Kairopopヘルプセンター",
+      "description": "設定から結果の見方まで、すべての機能のステップごとのガイドです。",
+      "visit": "ヘルプセンターを開く",
+      "gettingStarted": "はじめにガイド"
+    },
+    "support": {
+      "title": "まだお困りですか？",
+      "description": "ストアのアドレスとキャンペーン番号をお知らせいただくと、より早く対応できます。",
+      "contact": "サポートに問い合わせる"
+    },
+    "faq": {
+      "popupNotShowing": {
+        "question": "ストアにポップアップが表示されない",
+        "intro": "次の項目を順番に確認してください：",
+        "checks": {
+          "embed": "公開中のテーマでKairopopのアプリ埋め込みがオンになっている（テーマエディター → アプリ埋め込み）。",
+          "active": "キャンペーンが有効で、下書きや一時停止中ではない。",
+          "plan": "クレジットが残っていて、トライアルまたはプランが有効である。<b>{{subscription}}</b>を確認してください。",
+          "page": "トリガーが必要とするページを開いていて、ターゲティング（デバイス、国、スケジュール、オーディエンス）に一致している。",
+          "seen": "このポップアップをまだ閉じたり使ったりしていない。Kairopopはしばらく非表示にするため、新しいシークレットウィンドウでテストしてください。"
+        }
+      },
+      "fewOpportunities": {
+        "question": "Companionに表示される機会が少ない、またはないのはなぜですか？",
+        "answer": "注文の少ない新しいストアでは、ほとんどのルールがまだ発動しません。その場合、Companionは次のステップや季節のキャンペーンを提案します。目標からいつでも始めることもできます。"
+      },
+      "numbersDiffer": {
+        "question": "数値がShopifyアナリティクスと異なるのはなぜですか？",
+        "answer": "Kairopopはポップアップの表示回数を数え、割引コードまたはカートの記録でポップアップに紐づいた注文のみを成果として計上します。Shopifyアナリティクスはすべてのセッションと注文を数えます。"
+      },
+      "duplicateWarning": {
+        "question": "同じ設定のキャンペーンがすでにあると警告されるのはなぜですか？",
+        "answer": "公開すると同じポップアップが二重に配信されます。既存のキャンペーンを開くか再開するか、<b>{{publishAnyway}}</b>を選択してください。"
+      },
+      "discountNotApplied": {
+        "question": "ポップアップで割引を案内しているのに、お客様に適用されない",
+        "answer": "プランで割引コードを選択するか、Shopifyで自動割引を設定してください。ギフトオファーの場合は、Shopifyで「X購入でYプレゼント」の自動割引を作成してください。"
+      },
+      "discountPermissions": {
+        "question": "割引コードが読み込まれない、または割引を作成できない",
+        "answer": "Shopify管理画面からアプリを開き直し、更新された権限を承認してください。"
+      },
+      "codeTaken": {
+        "question": "割引コードがすでに使用されているのはなぜですか？",
+        "answer": "割引コードはShopifyストア内で一意のため、別の割引がすでにこのコードを使用しています。別のコードを選択してください。"
+      },
+      "emailsNotSyncing": {
+        "question": "メールがメール配信ツールに届かない",
+        "answer": "連携には有料プランが必要です。<b>{{integrations}}</b>で連携がオンになっていることを確認し、カードに表示されたエラーを読んでください。APIキーが拒否された場合は<b>{{reconnect}}</b>をクリックしてください。送信されるのは接続後に収集したメールのみです。"
+      },
+      "emailsNotInShopify": {
+        "question": "メールがShopifyの顧客に表示されない",
+        "answer": "<b>{{integrations}}</b>の<b>{{shopifyCustomers}}</b>カードに<b>{{needsPermission}}</b>と表示されている場合は、更新された権限を承認してください。保留中のメールは自動的に追加されます。"
+      },
+      "credits": {
+        "question": "クレジットは何に使われますか？",
+        "answer": "ポップアップが1回表示されるごとに1クレジットを使用し、同じ訪問者・キャンペーン・日につき最大1回カウントされます。クレジットはトライアル開始日を基準に毎月更新され、未使用分は繰り越されません。"
+      },
+      "outOfCredits": {
+        "question": "クレジットがなくなるとどうなりますか？",
+        "answer": "クレジットが更新されるまでポップアップは一時停止します。配信を続けるには、<b>{{subscription}}</b>でプランをアップグレードするか追加クレジットを購入してください。自動で請求されることはなく、キャンペーン、設定、収集したメールは保持されます。"
+      }
+    }
+  },
+  "shell": {
+    "brand": {
+      "title": "Kairopop",
+      "subtitle": "Shopify Embedded Admin"
+    },
+    "account": {
+      "merchant": "マーチャント",
+      "plan": "Starter プラン",
+      "menu": "アカウント",
+      "settings": "設定",
+      "planMenu": "サブスクリプションプラン",
+      "billing": "請求",
+      "signOut": "サインアウト",
+      "stub": "アカウント設定はここから開きます。",
+      "stubBody": "プランと請求の操作は今後のフェーズで追加されます。",
+      "sections": {
+        "settings": "設定",
+        "plan": "サブスクリプションプラン",
+        "billing": "請求",
+        "activity": "最近のアクティビティ"
+      }
+    }
+  },
+  "settings": {
+    "titleBar": "設定",
+    "headerTitle": "設定",
+    "headerDescription": "このストアのアプリ言語、ページレイアウトなどの設定を管理します。",
+    "language": {
+      "title": "言語",
+      "description": "アプリの表示言語はこのストア向けに保存されます。日付と数値の形式は引き続き Shopify 管理画面の地域設定に従います。",
+      "label": "アプリの言語",
+      "loading": "言語設定を読み込み中",
+      "saved": "言語を保存しました",
+      "saveFailed": "言語を保存できませんでした。もう一度お試しください。"
+    },
+    "layout": {
+      "title": "ページレイアウト",
+      "description": "広い画面での Companion の表示位置を選びます。狭い画面ではパネルが縦に並びます。",
+      "label": "Companion の配置",
+      "loading": "レイアウト設定を読み込み中",
+      "saved": "レイアウトを保存しました",
+      "saveFailed": "レイアウトを保存できませんでした。もう一度お試しください。",
+      "optionDefault": "デフォルト",
+      "optionDefaultHelp": "ホームでは Companion がキャンペーンの上に表示されます。ワークフローと設定は全幅を使います。",
+      "optionLeft": "Companion を左に",
+      "optionLeftHelp": "作業中も Companion を左側に固定します。",
+      "optionRight": "Companion を右に",
+      "optionRightHelp": "作業中も Companion を右側に固定します。"
+    }
+  },
+  "companion": {
+    "header": {
+      "title": "Companion AI",
+      "subtitle": "ストアを分析し、ポップアップの機会に優先順位を付けます。",
+      "neverScanned": "未スキャン",
+      "updating": "更新中",
+      "justNow": "たった今",
+      "minutesAgo_one": "{{count}} 分前",
+      "minutesAgo_other": "{{count}} 分前",
+      "hoursAgo_one": "{{count}} 時間前",
+      "hoursAgo_other": "{{count}} 時間前",
+      "daysAgo_one": "{{count}} 日前",
+      "daysAgo_other": "{{count}} 日前",
+      "readMore": "続きを読む",
+      "readLess": "閉じる",
+      "suggestions": "提案",
+      "chat": "Chat"
+    },
+    "intro": {
+      "fallback": "ストアをスキャンしてニーズとオファーを見つけましょう。",
+      "healthLabel": "ヘルススコア",
+      "scanMeta": "スキャン · {{when}}"
+    },
+    "feed": {
+      "foundForYou": "見つけた内容",
+      "findingsCount": " · {{count}}",
+      "sectionHint": "事前分析完了 · 優先度順",
+      "refresh": "更新",
+      "scanNow": "ストアをスキャン",
+      "emptyTitle": "まだインサイトがありません",
+      "emptyBody": "まだシグナルを抽出できませんでした。",
+      "quickPriority": "どの機会が最優先ですか？",
+      "quickCart": "カート放棄の回収を手伝って",
+      "quickGoal": "目標からキャンペーンを開始",
+      "chatHint": "詳しい会話には上の Chat ボタンを使ってください。"
+    },
+    "chat": {
+      "you": "あなた",
+      "assistant": "Companion",
+      "greeting": "こんにちは！ポップアップキャンペーンを一緒に進められます。どの機会から始めますか？",
+      "signalSelectionMessage": "「{{title}}」に取り組みましょう。",
+      "signalAssistant": "「{{title}}」を開きました。根拠は右側です — 確認するか、承認して一致するオファーを表示してください。",
+      "signalStatusAssistant": "「{{title}}」を開きました。キャンペーンのステータスは右側です。",
+      "approveUser": "承認してオファーを表示",
+      "approveAssistant": "{{need}}：{{count}} 件のオファープランの準備ができました。続けるものを選んでください。",
+      "offerSelectionMessage": "「{{title}}」にします。",
+      "offerAssistant": "「{{title}}」を選択しました。プランは右側で開いています — 公開前にコピー、トリガー、割引を確認してください。",
+      "goalUser": "目標から開始",
+      "goalAssistant": "どのストア目標をオファーにマッピングしますか？",
+      "goalMappedAssistant": "目標を「{{need}}」にマッピングしました。{{count}} 件のオファーの準備ができました — 1 つ選んでください。",
+      "continueUser": "はい、続けましょう。",
+      "continueAssistant": "了解です。右側でプランを確認してください。準備ができたら、そこからプレビューと公開を行えます。",
+      "quickOptions": "了解しました。下のクイックオプションのいずれかで、シナリオをステップごとに進めましょう。",
+      "catalogEmpty": "まだ機会がありません。スキャンを実行するか、目標から開始してください。",
+      "offersEmpty": "この機会に一致するオファーはまだありません。",
+      "goalsEmpty": "利用できる手動目標はまだありません。",
+      "choiceGoal": "目標から開始",
+      "choiceAnother": "別の機会を選ぶ",
+      "choiceContinue": "はい、続ける",
+      "choiceRestart": "シナリオを再開",
+      "scenarioLabel": "Chat シナリオ · 対話型キャンペーン設定",
+      "restart": "再開",
+      "typingLabel": "Companion が入力中",
+      "typing": "Companion が入力中…",
+      "fieldLabel": "Companion チャット",
+      "placeholder": "機会について質問したり、目標を選んだり、希望するキャンペーンを説明してください…",
+      "send": "送信"
+    },
+    "composer": {
+      "placeholder": "Companion に質問…",
+      "send": "送信"
+    },
+    "signal": {
+      "review": "確認",
+      "approveOffers": "承認とオファー",
+      "redesignOffers": "オファーを再設計",
+      "campaignDetail": "キャンペーン詳細",
+      "hint": "ヒント",
+      "confidence": "信頼度 {{percent}}%",
+      "confidenceShort": "信頼度 {{percent}}%",
+      "confidenceTooltip": "この提案に対する Companion の信頼度スコアです。シグナルが明確になるほど信頼度は上がります。",
+      "priority": "優先度 {{value}}",
+      "impact": {
+        "high": "インパクト大",
+        "medium": "インパクト中",
+        "low": "インパクト小"
+      },
+      "urgency": {
+        "high": "緊急度高",
+        "medium": "緊急度中",
+        "low": "緊急度低"
+      },
+      "type": {
+        "cart_abandonment": "カート放棄",
+        "conversion": "コンバージョン",
+        "aov": "平均注文額",
+        "list_growth": "リスト拡大",
+        "low_stock": "在庫不足",
+        "retention": "リピート購入",
+        "margin": "利益率",
+        "campaign_status": "キャンペーンステータス",
+        "seasonal": "シーズン"
+      },
+      "startExperiment": "A/Bテストで試す"
+    }
+  },
+  "overview": {
+    "title": "キャンペーン",
+    "contentPanelTitle": "コンテンツパネル",
+    "welcome": "{{name}} へようこそ",
+    "defaultStoreName": "あなたのストア",
+    "description": "目標を選んでください。根拠、オファープラン、プレビュー、公開の各ステップがここに表示されます。",
+    "newCampaign": "新規キャンペーンを作成",
+    "campaignsHeading": "既存のキャンペーン",
+    "deleteDraft": "下書きを削除",
+    "campaignsMeta": "{{count}} 件",
+    "pageRange": "{{start}}–{{end}} / {{total}}",
+    "emptyTitle": "キャンペーンはまだありません",
+    "emptyBody": "Companion が機会を見つけると、キャンペーンがここに表示されます。",
+    "archivedEmpty": "アーカイブ済みのキャンペーンはありません。アーカイブした一時停止中のキャンペーンがここに表示されます。",
+    "tabs": {
+      "current": "すべて"
+    },
+    "searchPlaceholder": "名前、#番号、割引コードで検索",
+    "noMatches": "検索条件やフィルターに一致するキャンペーンはありません。",
+    "filters": {
+      "category": "目的",
+      "discount": "割引コード",
+      "discountYes": "割引コードあり",
+      "discountNo": "割引コードなし",
+      "created": "作成日",
+      "createdLastDays": "過去{{count}}日間",
+      "stale": "一時停止期間",
+      "staleOlderThan": "{{count}}日以上"
+    },
+    "sort": {
+      "updated_at": "最終更新",
+      "updated_atAsc": "古い順",
+      "updated_atDesc": "新しい順",
+      "created_at": "作成日",
+      "created_atAsc": "古い順",
+      "created_atDesc": "新しい順",
+      "name": "名前",
+      "nameAsc": "A–Z",
+      "nameDesc": "Z–A",
+      "number": "番号",
+      "numberAsc": "小さい順",
+      "numberDesc": "大きい順"
+    },
+    "stale": {
+      "title": "{{days}}日以上一時停止中のキャンペーン：{{count}}件",
+      "body": "アーカイブしてリストを整理しましょう。結果は保持され、いつでも復元できます。",
+      "show": "表示",
+      "archiveAll": "すべてアーカイブ（{{count}}）",
+      "confirmTitle": "一時停止中のキャンペーンをアーカイブしますか（{{count}}件）？",
+      "confirmBody": "メインのリストから外れます。結果とリードは保持され、「アーカイブ」タブから復元できます。",
+      "archived": "アーカイブしたキャンペーン：{{count}}件。"
+    }
+  },
+  "flow": {
+    "steps": {
+      "goal": "目標",
+      "evidence": "根拠",
+      "offer": "オファー",
+      "plan": "プラン",
+      "preview": "プレビュー",
+      "publish": "公開"
+    },
+    "overview": {
+      "kicker": "新規キャンペーン",
+      "title": "目標",
+      "description": "ストア目標を選びます。根拠はスキップし、一致するオファーに直接進みます。",
+      "goalsHeading": "目標",
+      "storeGoalsHeading": "ストア目標",
+      "strategicGoalsHeading": "戦略",
+      "goalsMeta": "{{count}} 件の選択肢",
+      "goalHelpShow": "この目標の意味は？",
+      "goalHelpHide": "説明を隠す"
+    },
+    "signal": {
+      "kicker": "根拠の確認",
+      "statusKicker": "キャンペーンステータス",
+      "reasons": "診断理由",
+      "suggestion": "提案：",
+      "interpretation": "ファネル解釈",
+      "funnel": "根拠ファネル / 分布",
+      "samples": "参考例",
+      "samplesEmpty": "このシグナルのサンプル行はまだありません。",
+      "statusHintHeading": "次のステップ",
+      "statusHintBody": "リード一覧全体はキャンペーン詳細を開くか、ファネルが弱い場合は再設計してください。",
+      "openCampaignDetail": "キャンペーン詳細へ",
+      "approve": "承認してオファーを表示",
+      "redesign": "再設計オファーを表示",
+      "updated": "更新：{{when}}",
+      "status": {
+        "active": "有効",
+        "paused": "一時停止",
+        "draft": "下書き",
+        "archived": "アーカイブ"
+      }
+    },
+    "solutions": {
+      "kicker": "プラン選択",
+      "title": "プランを選ぶ",
+      "description": "{{need}} 向けの標準オファー。続けるものを 1 つ選んでください。",
+      "standard": "標準",
+      "gamified": "ゲーミフィケーション",
+      "creatingDraft": "このオファーから下書きを作成中…"
+    },
+    "config": {
+      "kicker": "プラン承認",
+      "title": "公開予定の内容",
+      "titleWithOffer": "「{{offer}}」のプラン",
+      "description": "Companion がフィールドを事前入力しました。確認または編集してください — 承認なしでは公開は開始されません。",
+      "missingDraft": "下書きが選択されていません。続けるオファーを選んでください。",
+      "templateHeading": "ポップアップテンプレート",
+      "templateHint": "{{category}} カテゴリのサンプルテンプレート {{count}} 件",
+      "selectTemplate": "テンプレートを選択",
+      "templateEmpty": "テンプレート未選択",
+      "templateModalTitle": "テンプレートを選択",
+      "closeModal": "閉じる",
+      "previewLabel": "プレビュー",
+      "categoryFallback": "一般",
+      "gamifiedBody": "運試し — 大きな割引が当たるかも。",
+      "gamifiedDismiss": "結構です",
+      "templateApplied": "「{{name}}」にテンプレートを適用しました。",
+      "savedAssistant": "「{{title}}」のプランを保存しました。プレビューは右側で開いています。",
+      "continuePreview": "プレビューへ進む",
+      "discountNone": "割引コードなし",
+      "discountHint": "既存の Shopify 割引コードを選ぶか、新しく作成してください。割引の設定が変更されることはありません。",
+      "moreInfo": "詳細",
+      "ctaUrlPlaceholder": "/collections/gift-sets",
+      "ctaUrlHint": "ボタンを押したお客様の移動先です。割引コードを選択している場合は、移動時に自動で適用されます。空欄の場合、ボタンはコードを表示し、コードがなければポップアップを閉じます。",
+      "ctaUrlInvalid": "ストアのパスを入力してください（例: /products/… や /collections/…）",
+      "ctaUrlPickProduct": "商品を選択",
+      "ctaUrlPickCollection": "コレクションを選択",
+      "ctaUrlPickError": "Shopify のピッカーを開けませんでした。パスを直接入力してください。",
+      "setLinkHint": "Shopify Bundlesで作成したセット商品、またはセットの商品を含むコレクションを選択してください。サイズや色の選択肢がないセットはそのままカートに追加され、選択肢がある場合はお客様がセットのページで選びます。選択した割引コードは移動時に適用されます。",
+      "setLinkMissing": "公開する前にセット（商品またはコレクション）を選択してください。",
+      "setBundlesLink": "Shopify Bundlesでセットを作成（無料）",
+      "privacy": {
+        "heading": "プライバシーリンク",
+        "hint": "メール受信の同意チェックボックスはプライバシーページにリンクします。空欄の場合はShopifyのストアのプライバシーポリシーが使われます。別のプライバシーまたはGDPRページがある場合はアドレスを入力してください。同意文そのものは固定です。",
+        "label": "プライバシーページ",
+        "placeholder": "/policies/privacy-policy または https://…",
+        "invalid": "ストアのページ（/pages/…）または完全な https:// アドレスを入力してください。",
+        "storePolicy": "ストアのプライバシーポリシー"
+      },
+      "discountError": "割引コードを読み込めませんでした。必要に応じて read_discounts で再認可してください。",
+      "fields": {
+        "headline": "タイトル / 見出し",
+        "cta": "CTA",
+        "incentive": "補足テキスト",
+        "trigger": "トリガー",
+        "schedule": "スケジュール",
+        "audience": "オーディエンス",
+        "size": "サイズ",
+        "position": "位置",
+        "color": "色",
+        "colorContainer": "コンテナ",
+        "colorButton": "ボタン",
+        "colorText": "テキスト",
+        "discount": "割引コード",
+        "ctaUrl": "ボタンのリンク",
+        "setLink": "セット",
+        "threshold": "カート金額のしきい値",
+        "gameSegments": "区切りの数",
+        "display": "表示方法",
+        "teaser": "閉じた後に小さなタブを残す"
+      },
+      "sizes": {
+        "small": "小",
+        "medium": "中",
+        "large": "大"
+      },
+      "positions": {
+        "top_left": "左上",
+        "top_center": "上中央",
+        "top_right": "右上",
+        "center_left": "左中央",
+        "center": "中央",
+        "center_right": "右中央",
+        "bottom_left": "左下",
+        "bottom_center": "下中央",
+        "bottom_right": "右下"
+      },
+      "triggers": {
+        "exit_intent_cart": "カート離脱意図",
+        "cart_idle_45s": "カート放置 45 秒",
+        "cart_page": "カートページ",
+        "return_visitor_cart": "リピーター · カート",
+        "return_visitor": "リピーター",
+        "homepage_delay_8s": "ホーム · 8 秒",
+        "homepage_delay_5s": "ホーム · 5 秒",
+        "exit_intent": "離脱意図",
+        "product_page": "商品ページ",
+        "cart_below_threshold": "カート閾値未満",
+        "collection_page": "コレクションページ"
+      },
+      "schedules": {
+        "always_on": "常時オン",
+        "business_hours": "営業時間",
+        "campaign_window": "キャンペーン期間"
+      },
+      "audiences": {
+        "all_visitors": "すべての訪問者",
+        "new_visitors": "新規訪問者",
+        "cart_holders": "カート保持者",
+        "returning": "リピーター"
+      },
+      "templateError": "このオファーのテンプレートを読み込めませんでした。",
+      "thresholdHint": "カートの合計がこの金額未満のときだけポップアップが表示されます。Companion が平均注文額をもとに提案しました。",
+      "thresholdInvalid": "0 より大きい金額を入力してください。",
+      "amountPlaceholdersHint": "しきい値までの残り金額には {remaining}、しきい値そのものには {threshold} を使います。",
+      "giftSetupHint": "ポップアップはギフトを告知するだけです。実際にギフトを提供するには、この金額を最低購入額とする自動の「X を購入で Y をプレゼント」割引を Shopify で作成してください。",
+      "giftSetupLink": "Shopify の割引を開く",
+      "incentiveHint": "テンプレートの最初の説明文と置き換わります。「送料無料」のように短くしてください。",
+      "discountRequiredWarning": "このポップアップは割引を約束していますが、コードが選択されていません。Shopify で自動割引を設定していない場合、お客様は割引を受けられません。",
+      "discountAutomaticTip": "このオファーは通常、Shopify の自動割引にしたほうが効果的です。お客様はコードを入力しなくてもカートで値下がりを確認できます。",
+      "gameSegmentsHint": "ゲームに表示する区切りの数（3〜10）。ゲームは必ずこのポップアップの割引コードに止まります。",
+      "gameDiscountRequiredWarning": "ゲームポップアップは常に選択した割引コードを表示します。公開前にコードを選択してください。",
+      "newDiscount": {
+        "open": "新しいディスカウントを作成",
+        "title": "新しいディスカウント",
+        "subtitle": "Shopify管理画面に作成され、このキャンペーンに選択されます。",
+        "kind": "ディスカウントの種類",
+        "kinds": {
+          "percentage": "パーセント割引",
+          "fixed_amount": "定額割引",
+          "free_shipping": "送料無料"
+        },
+        "percent": "パーセント（%）",
+        "amount": "金額（{{currency}}）",
+        "code": "コード",
+        "codeHint": "英数字、ハイフン、アンダースコア。お客様がチェックアウトで入力します。",
+        "minimum": "最低注文金額（{{currency}}、任意）",
+        "endsAt": "終了日（任意）",
+        "oncePerCustomer": "お客様1人につき1回",
+        "singleUse": "1回限りのコード（各コードは1回のみ有効）",
+        "cancel": "キャンセル",
+        "create": "ディスカウントを作成",
+        "created": "ディスカウント{{code}}を作成し、このキャンペーンに選択しました。"
+      },
+      "uniqueCodes": {
+        "label": "お客様ごとに専用のコードを発行",
+        "hint": "コードはこのディスカウントに1つずつ追加されるため、共有コードがクーポンサイトに流出しません。注文はコードでキャンペーンに紐づけられます。",
+        "paid": "専用コードは有料プランで利用できます。",
+        "reusableWarning": "このディスカウントには1回限りの利用制限がないため、各コードを複数回使えます。各コードを1回のみ有効にするには、ここで「1回限りのコード」を選んでディスカウントを作成してください。"
+      },
+      "targeting": {
+        "heading": "ターゲティング",
+        "hint": "このポップアップを表示する相手を絞り込みます。空のフィルターはすべての人に適用されます。",
+        "devicesLabel": "デバイス",
+        "devices": {
+          "all": "すべてのデバイス",
+          "mobile": "スマートフォンのみ",
+          "desktop": "デスクトップのみ"
+        },
+        "countriesLabel": "国（2文字コード）",
+        "countriesHint": "すべての国の場合は空欄にしてください。",
+        "countriesInvalid": "カンマ区切りの2文字の国コードを使ってください（例：TR, DE, NL）。",
+        "countryModes": {
+          "include": "これらの国のみ",
+          "exclude": "これらの国以外"
+        },
+        "sourcesLabel": "流入元",
+        "sources": {
+          "ai_assistant": "AIアシスタント（ChatGPT、Gemini…）",
+          "search": "検索",
+          "social": "SNS",
+          "email": "メール",
+          "paid": "有料広告",
+          "referral": "その他のサイト",
+          "direct": "直接"
+        },
+        "sourcesHint": "訪問の最初のページで判断します。すべての流入元にする場合は何もチェックしません。",
+        "utmSource": "UTMソースが次と一致",
+        "utmCampaign": "UTMキャンペーンが次と一致",
+        "delay": "遅延（秒）",
+        "scroll": "スクロール率（%）",
+        "timingHint": "遅延が空欄の場合はトリガーのタイミングを使います。スクロール率を指定すると、その位置までスクロールされるまで待ちます。",
+        "startsOn": "開始日",
+        "endsOn": "終了日"
+      },
+      "holdout": {
+        "label": "コントロールグループ",
+        "hint": "対象訪問者のごく一部にはポップアップを表示せず、ポップアップが実際にどれだけ注文を増やしたかをKairopopが示せるようにします。",
+        "options": {
+          "off": "オフ",
+          "5": "5%",
+          "10": "10%",
+          "20": "20%"
+        }
+      },
+      "secondStep": {
+        "heading": "2ステップフォーム",
+        "hint": "メールの後にもう1つだけ質問します。スキップ可能で、メールはすでに保存されています。",
+        "kinds": {
+          "off": "オフ",
+          "phone": "SMS用の電話番号",
+          "question": "1つの質問"
+        },
+        "questionLabel": "質問",
+        "questionPlaceholder": "例: 何をお探しですか？",
+        "optionsLabel": "回答",
+        "optionAria": "回答 {{n}}",
+        "optionRequired": "回答 {{n}}",
+        "optionOptional": "回答 {{n}}（任意）",
+        "optionsHint": "2〜4個の短い回答。回答はリードに保存され、メールツールに送られます。",
+        "invalid": "質問と2つ以上の回答を追加するか、2ステップ目をオフにしてください。"
+      },
+      "displays": {
+        "modal": "ポップアップ",
+        "slide_in": "スライドイン（隅）",
+        "bar_top": "上部バー",
+        "bar_bottom": "下部バー",
+        "sheet": "ボトムシート"
+      },
+      "displayMobileHint": "プレビューで選択中のデバイスでポップアップをどう開くか選びます。",
+      "plan": {
+        "moreTriggers": "その他のトリガー",
+        "fewerTriggers": "表示を減らす",
+        "everyone": "全員に表示",
+        "countriesExcluded": "{{list}} を除外",
+        "sourcesCount": "流入元: {{n}}",
+        "delay": "{{seconds}} 秒遅延",
+        "scroll": "{{percent}}% スクロール"
+      }
+    },
+    "preview": {
+      "kicker": "ストアフロントプレビュー",
+      "description": "ポップアップを確認してから、ストアフロントで公開してください。",
+      "storefrontLabel": "ストアフロントプレビュー",
+      "triggerLabel": "トリガー",
+      "summaryHeading": "オファー概要",
+      "customize": "カスタマイズ",
+      "customizeSaved": "ポップアップの文言を更新しました — プレビューを更新しました。",
+      "customizeModal": {
+        "title": "ポップアップをカスタマイズ",
+        "subtitle": "左にライブプレビュー、右に詳細設定。",
+        "previewLabel": "ポップアッププレビュー",
+        "cancel": "キャンセル",
+        "save": "保存",
+        "invalidColor": "#047857 のような有効な 16 進色を使用してください。",
+        "requiredField": "この項目は空欄にできません。"
+      },
+      "complete": "下書きを保存",
+      "publish": "公開",
+      "publishing": "公開中…",
+      "publishError": "このキャンペーンを公開できませんでした。",
+      "publishAssistant": "「{{title}}」を公開しました。ポップアップがまだ表示されない場合は Theme App Embed を確認してください。",
+      "completeAssistant": "下書きの準備完了：「{{title}}」。",
+      "summary": {
+        "format": "形式",
+        "incentive": "補足テキスト",
+        "cta": "CTA",
+        "trigger": "トリガー",
+        "need": "ニーズ",
+        "discount": "割引",
+        "status": "ステータス",
+        "display": "表示方法"
+      },
+      "screenLabel": "プレビュー画面",
+      "screenPopup": "ポップアップ",
+      "screenSuccess": "完了画面",
+      "screenStep2": "ステップ2",
+      "success": {
+        "couponTitle": "割引の準備ができました！",
+        "couponBody": "ご購入手続きでこのコードを使うか、今すぐ適用してお買い物を続けてください。",
+        "leadTitle": "ご登録ありがとうございます！",
+        "leadBodyCode": "割引コードはこちらです。今すぐ適用するか、コピーしてご購入手続きでお使いください。",
+        "leadBody": "おすすめの特典をメールでお届けします。",
+        "codeLabel": "割引コード",
+        "copy": "コピー",
+        "copied": "コピーしました",
+        "apply": "割引を適用して続ける",
+        "back": "買い物に戻る",
+        "close": "閉じる"
+      },
+      "step2": {
+        "phoneTitle": "SMSでも受け取りますか？",
+        "phoneBody": "電話番号を登録すると、先行アクセスやSMS限定の特典をお届けします。",
+        "phoneLabel": "電話番号",
+        "smsConsent": "この番号で{{shop}}から定期的な自動マーケティングSMSを受け取ることに同意します。同意は購入の条件ではありません。メッセージ・通信料がかかる場合があります。配信停止は STOP と返信してください。",
+        "questionTitle": "ひとつだけ質問です",
+        "submit": "続ける",
+        "skip": "結構です"
+      },
+      "deviceLabel": "プレビューの端末",
+      "devices": {
+        "desktop": "デスクトップ",
+        "mobile": "スマートフォン"
+      },
+      "emailConsent": "{{shop}}からのキャンペーンやお知らせのメールを受け取ることに同意します。配信はいつでも停止できます。",
+      "privacyLink": "プライバシーポリシー"
+    },
+    "result": {
+      "kicker": "公開済み",
+      "title": "キャンペーンが公開されました",
+      "descriptionLive": "ポップアップは有効です。訪問者はトリガーに従って表示されます。",
+      "descriptionEmbed": "キャンペーンは有効です。ストアフロントに表示するには Theme App Embed を有効にしてください。",
+      "statusLabel": "ステータス",
+      "codeLabel": "コード",
+      "embedHint": "テーマエディターで Kairopop をオンにしてください — これは公開の最終ステップであり、別のセットアップウィザードではありません。",
+      "openThemeEditor": "テーマエディターを開く",
+      "done": "完了",
+      "stepsAria": "公開手順",
+      "success": "キャンペーンを作成しました。がんばってください！",
+      "steps": {
+        "validate": {
+          "title": "設定を確認しています",
+          "detail": "見出し、CTA、トリガーを確認しています"
+        },
+        "assets": {
+          "title": "素材を準備しています",
+          "detail": "ポップアップ素材をまとめています"
+        },
+        "rules": {
+          "title": "オーディエンスルールを書き込んでいます",
+          "detail": "オーディエンスとスケジュールを保存しています"
+        },
+        "sync": {
+          "title": "Shopify に同期しています",
+          "detail": "キャンペーンをストアに送っています"
+        },
+        "activate": {
+          "title": "キャンペーンを有効にしています",
+          "detail": "キャンペーンを準備完了にしています"
+        },
+        "done": {
+          "title": "公開が完了しました",
+          "detail": "キャンペーンは表示できる状態です"
+        }
+      }
+    },
+    "detail": {
+      "kicker": "キャンペーン",
+      "description": "ストアフロントのポップアップから収集したリードと、表示 / 閉じるファネル。",
+      "status": "ステータス",
+      "trigger": "トリガー",
+      "funnelHeading": "コンバージョンファネル",
+      "settingsHeading": "ポップアップ設定",
+      "viewSettings": "すべての設定を表示",
+      "design": "デザイン",
+      "stats": {
+        "shown": "表示",
+        "dismissed": "閉じた",
+        "leads": "リード",
+        "clicks": "クリック",
+        "orders": "注文",
+        "cvr": "リード率",
+        "secondStep": "2ステップ目",
+        "secondStepValue": "{{completed}}（{{rate}}%）",
+        "uniqueCodes": "個別コード",
+        "uniqueCodesValue": "配布 {{issued}} · 使用 {{redeemed}} · 残り {{available}}"
+      },
+      "leadsHeading": "収集したメール",
+      "leadsMeta": "{{count}} 件",
+      "leadsEmpty": "リードはまだありません。訪問者がポップアップを送信すると、メールがここに表示されます。",
+      "exportLeads": "Excelでダウンロード",
+      "col": {
+        "email": "メール",
+        "source": "ソース",
+        "created": "収集日",
+        "secondStep": "電話 / 回答"
+      },
+      "pause": "キャンペーンを一時停止",
+      "resume": "キャンペーンを再開",
+      "actionError": "キャンペーンのステータスを更新できませんでした。",
+      "pausedAssistant": "「{{title}}」を一時停止しました。ストアフロントでの表示は停止します。",
+      "resumedAssistant": "「{{title}}」を再開しました。ストアフロントで再び有効です。",
+      "rename": "名前を変更",
+      "renameLabel": "キャンペーン名",
+      "renameSave": "保存",
+      "renameCancel": "キャンセル",
+      "archive": "アーカイブ",
+      "unarchive": "復元",
+      "archiveHint": "アーカイブするにはキャンペーンを一時停止してください。",
+      "archivedNotice": "このキャンペーンはアーカイブされています。結果は保持されます。再開するには復元してください。",
+      "archivedAssistant": "「{{title}}」をアーカイブしました。アーカイブ済みキャンペーンから確認できます。",
+      "unarchivedAssistant": "「{{title}}」を一時停止状態で復元しました。ストアに再表示するには再開してください。",
+      "copy": "複製",
+      "copiedAssistant": "下書きのコピー「{{title}}」を作成しました。調整して準備ができたら公開してください。"
+    },
+    "duplicate": {
+      "title": "#{{number}}「{{name}}」はすでにこの設定です（{{status}}）。",
+      "body": "これを公開すると同じポップアップが二重に表示されます。既存のキャンペーンを使うこともできます。",
+      "reactivate": "#{{number}} を再開",
+      "open": "#{{number}} を開く",
+      "publishAnyway": "このまま公開"
+    },
+    "experiment": {
+      "started": "「{{title}}」のA/Bテスト：新しいバージョンを選んでください。公開中のキャンペーンとトラフィックを分け合います。",
+      "heading": "A/Bテスト",
+      "arms": {
+        "control": "元のバージョン",
+        "challenger": "新バージョン"
+      },
+      "thisCampaign": "このキャンペーン",
+      "armMeta": "{{shown}}回の表示中{{conversions}}件",
+      "kept": "{{arm}}を残しました。もう一方は一時停止中です。",
+      "stopped": "テストを停止しました。新バージョンは一時停止中です。",
+      "winner": "{{arm}}が{{lift}}リードしています。残すともう一方は一時停止されます。",
+      "noDifference": "{{days}}日経っても明確な差はありません。どちらを残しても構いません。",
+      "collecting": "データ収集中：各バージョン{{target}}回中{{shown}}回の表示。",
+      "metrics": {
+        "leads": "メール登録率",
+        "engagement": "エンゲージメント率",
+        "orders": "注文率"
+      },
+      "keepChallenger": "新バージョンを残す",
+      "keepControl": "元のバージョンを残す",
+      "stop": "テストを停止",
+      "publishNote": "公開するとA/Bテストが始まります：このバージョンと公開中のキャンペーンでトラフィックを50/50に分けます。"
+    },
+    "lift": {
+      "heading": "効果（追加注文）",
+      "groups": {
+        "exposed": "ポップアップを見た",
+        "holdout": "コントロールグループ"
+      },
+      "groupMeta": "{{visitors}}人中{{ordering}}人が注文",
+      "off": "効果測定はオフです。キャンペーン設定でコントロールグループをオンにすると、このポップアップが実際にどれだけ注文を増やしたかがわかります。（A/Bテスト中のキャンペーンは測定されません）",
+      "collecting": "データ収集中：コントロールグループ{{target}}人中{{visitors}}人（対象訪問者の{{percent}}%はポップアップを表示しません）。",
+      "positive": "このポップアップで約{{orders}}件の追加注文（≈ {{revenue}}）：コントロールグループより{{points}}ポイント多くの訪問者が注文しました。",
+      "negative": "ポップアップを見た訪問者はコントロールグループより注文が少なくなっています（{{points}}ポイント）。別のオファーを試してください。",
+      "unclear": "まだ明確な効果はありません：差は{{low}}〜{{high}}ポイントの範囲です。",
+      "share": "コントロールグループ {{percent}}%"
+    }
+  },
+  "integrations": {
+    "pageTitle": "連携",
+    "pageDescription": "ポップアップで集めた新しいメールを、すでにお使いのマーケティングツールに送信します。",
+    "lockedTitle": "連携は有料プランで利用できます",
+    "lockedBody": "アップグレードすると Klaviyo、Brevo、ActiveCampaign、Mailchimp と接続できます。それまでポップアップのメールはこのアプリ内に保存されます。",
+    "upgrade": "プランを見る",
+    "new": "新規",
+    "emptyTitle": "連携はまだありません",
+    "emptyBody": "マーケティングツールを接続すると、ここに表示されます。",
+    "modalTitle": "新しい連携",
+    "modalTitleUpdate": "API キーを更新",
+    "provider": "プロバイダー",
+    "cancel": "キャンセル",
+    "apiKey": "API キー",
+    "apiUrl": "API URL",
+    "verify": "接続をテスト",
+    "list": "リスト",
+    "save": "保存",
+    "enabled": "オン",
+    "disabled": "オフ",
+    "notConnected": "未接続",
+    "turnOff": "オフにする",
+    "turnOn": "オンにする",
+    "disconnect": "接続を解除",
+    "reconnect": "キーを更新",
+    "providers": {
+      "klaviyo": "Klaviyo",
+      "brevo": "Brevo",
+      "activecampaign": "ActiveCampaign",
+      "mailchimp": "Mailchimp"
+    },
+    "failureKind": {
+      "temporary": "プロバイダーの一時的なエラー",
+      "rate_limited": "レート制限中",
+      "auth": "API キーが拒否されました",
+      "validation": "連絡先が拒否されました",
+      "provider_error": "プロバイダーで予期しないエラーが発生しました"
+    },
+    "shopifyCustomers": {
+      "title": "Shopifyの顧客",
+      "description": "ポップアップで集めたメールアドレスは、メールマーケティングの同意と「kairopop」タグ付きでShopifyの顧客に追加されます。すべてのプランに含まれます。",
+      "active": "有効",
+      "needsPermission": "権限が必要",
+      "permissionTitle": "顧客へのアクセスを承認",
+      "permissionBody": "Kairopopが顧客を追加するには権限が必要です。Shopify管理画面からアプリを開き直し、更新された権限を承認してください。その間に集めたメールアドレスは保存され、承認後に追加されます。",
+      "stats": "追加済み {{sent}} · 待機中 {{pending}} · 失敗 {{failed}}",
+      "lastSynced": "最終追加 {{date}}",
+      "lastError": "直近のエラー: {{error}}"
+    }
+  },
+  "amounts": {
+    "remaining": "あと少し",
+    "threshold": "目標金額"
+  },
+  "assistants": {
+    "title": "AI アシスタント",
+    "description": "ChatGPT、Claude、Gemini、Cursor、または独自のエージェントが Companion の診断を読み、キャンペーンの下書きを作成し、結果を取得できます。Shopify Sidekick は設定不要です。",
+    "serverUrl": "MCP サーバー URL",
+    "serverUrlHelp": "この URL をアシスタントにコネクタとして追加してください。接続はここ Kairopop で承認します。",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "createToken": "API トークンを作成",
+    "empty": "接続済みのアシスタントはまだありません。",
+    "kindAssistant": "アシスタント",
+    "kindToken": "API トークン",
+    "scopeRead": "読み取りのみ",
+    "scopeWrite": "読み取りと書き込み",
+    "lastUsed": "最終使用 {{date}}",
+    "neverUsed": "未使用",
+    "revoke": "取り消す",
+    "unnamedAssistant": "AI アシスタント",
+    "createTitle": "API トークンを作成",
+    "create": "作成",
+    "done": "完了",
+    "tokenName": "名前",
+    "tokenNamePlaceholder": "例: マーケティング エージェント",
+    "allowWrite": "キャンペーンの作成・公開・一時停止を許可",
+    "allowWriteHelp": "許可しない場合、アシスタントはシグナル、オファー、結果の読み取りのみ可能です。",
+    "tokenOnce": "このトークンを今すぐコピーしてください。再表示されません。",
+    "token": "API トークン",
+    "tokenUsage": "MCP サーバーまたは /api/v1/agent/tools に「Authorization: Bearer <token>」として送信します。",
+    "consent": {
+      "title": "{{client}} を Kairopop に接続",
+      "body": "{{client}} が {{shop}} の Kairopop へのアクセスを求めています。",
+      "read": "ストアのシグナル、オファー、キャンペーン、結果の読み取り",
+      "write": "キャンペーンの作成・公開・一時停止",
+      "redirect": "回答後、{{host}} に戻ります。",
+      "approve": "許可",
+      "deny": "拒否",
+      "backToApp": "Kairopop に戻る"
+    }
+  }
+}

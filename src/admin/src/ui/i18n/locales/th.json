@@ -1,0 +1,140 @@
+{
+	"wordpress": {
+		"companionPanel": {
+			"companionCouldNotLoadCheck": "โหลด Companion ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
+		},
+		"createCouponModal": {
+			"percentageDiscount": "ส่วนลดแบบเปอร์เซ็นต์",
+			"fixedCartDiscount": "ส่วนลดตะกร้าแบบคงที่",
+			"newCoupon": "คูปองใหม่",
+			"createdInWoocommerceMarketingCoupons": "สร้างใน WooCommerce → การตลาด → คูปอง และเลือกให้แคมเปญนี้แล้ว",
+			"amount": "จำนวน",
+			"theCouponOnlyTakesEffect": "คูปองจะมีผลเฉพาะกับวิธีการจัดส่งที่อนุญาตให้จัดส่งฟรีด้วยคูปองเท่านั้น (WooCommerce → การตั้งค่า → การจัดส่ง)",
+			"couponCode": "รหัสคูปอง",
+			"lettersDigitsDashesOrUnderscores": "ใช้ตัวอักษร ตัวเลข ขีดกลาง หรือขีดล่าง ผู้ซื้อจะกรอกรหัสนี้ตอนชำระเงิน",
+			"minimumSpendOptional": "ยอดใช้จ่ายขั้นต่ำ (ไม่บังคับ)",
+			"couponExpiryDateOptional": "วันหมดอายุคูปอง (ไม่บังคับ)",
+			"singleUseTheCodeWorks": "ใช้ได้ครั้งเดียว (โค้ดใช้ได้เพียงครั้งเดียว)",
+			"createCoupon": "สร้างคูปอง",
+			"createdTheCouponAndSelected": "สร้างคูปอง {{value}} และเลือกให้แคมเปญนี้แล้ว"
+		},
+		"customizeModal": {
+			"numberOfSlicesInThe": "จำนวนช่องในเกม (3–10) รางวัลจะเป็นคูปองที่คุณเลือกเสมอ"
+		},
+		"homeView": {
+			"removeFilter": "นำตัวกรอง {{value}} ออก",
+			"campaignPages": "หน้าของแคมเปญ",
+			"previous": "ก่อนหน้า",
+			"next": "ถัดไป",
+			"searchCampaigns": "ค้นหาแคมเปญ",
+			"searchAndFilterCampaigns": "ค้นหาและกรองแคมเปญ",
+			"sortBy": "เรียงตาม",
+			"sortCampaigns": "เรียงแคมเปญ",
+			"clearAll": "ล้างทั้งหมด"
+		},
+		"pathPicker": {
+			"nothingFound": "ไม่พบรายการ"
+		},
+		"targetingFields": {
+			"countriesRule": "กฎประเทศ"
+		},
+		"campaignDetailView": {
+			"coupon": "คูปอง",
+			"noCoupon": "ไม่มีคูปอง",
+			"showingTheLatestOfLead_other": "แสดงลีดล่าสุด {{value1}} จาก {{value2}} รายการ ดาวน์โหลด Excel เพื่อดูทั้งหมด"
+		},
+		"configView": {
+			"pickTheSetProductOr": "เลือกสินค้าชุด หรือหมวดหมู่ที่มีสินค้าในชุด สินค้าแบบธรรมดาจะถูกเพิ่มลงตะกร้าทันที นอกนั้นผู้ซื้อจะเลือกตัวเลือกในหน้าสินค้า ระหว่างทางจะใช้คูปองที่เลือกให้",
+			"thePageTheButtonOpens": "หน้าที่ปุ่มจะเปิด ระหว่างทางจะใช้คูปองที่เลือกให้ หากเว้นว่าง ปุ่มจะแสดงโค้ด หรือปิดป๊อปอัปหากไม่มีโค้ด",
+			"chooseCategory": "เลือกหมวดหมู่",
+			"enterAPathOnYour": "กรอกพาธในร้านค้าของคุณ เช่น /product/… หรือ /product-category/…",
+			"pickTheSetAProduct": "เลือกชุดสินค้า (สินค้าหรือหมวดหมู่) ก่อนเผยแพร่",
+			"thePopupOnlyAnnouncesThe": "ป๊อปอัปเพียงประกาศของแถมเท่านั้น หากต้องการมอบของแถมจริง ให้ตั้งค่าคูปองหรือกฎของแถมใน WooCommerce โดยใช้จำนวนนี้เป็นยอดใช้จ่ายขั้นต่ำ",
+			"openCoupons": "เปิดคูปอง",
+			"theEmailConsentBoxLinks": "ช่องยินยอมรับอีเมลจะลิงก์ไปยังหน้าความเป็นส่วนตัวของคุณ หากเว้นว่าง จะใช้หน้านโยบายความเป็นส่วนตัวที่ตั้งไว้ใน WordPress ข้อความยินยอมนั้นแก้ไขไม่ได้",
+			"enterAPathOnYour2": "กรอกพาธในร้านค้าของคุณหรือที่อยู่ https:// แบบเต็ม",
+			"pickAnExistingWoocommerceCoupon": "เลือกคูปอง WooCommerce ที่มีอยู่หรือสร้างคูปองใหม่ การตั้งค่าของคูปองที่มีอยู่จะไม่ถูกเปลี่ยนแปลง",
+			"createANewCoupon": "สร้างคูปองใหม่",
+			"manageCoupons": "จัดการคูปอง",
+			"eachVisitorGetsASingle": "ผู้เยี่ยมชมแต่ละคนจะได้รับโค้ดแบบใช้ครั้งเดียวที่คัดลอกจากคูปองนี้ โค้ดที่ใช้ร่วมกันจึงไม่หลุดไปยังเว็บไซต์รวมคูปอง",
+			"thisCouponHasNoSingle": "คูปองนี้ไม่มีขีดจำกัดการใช้ครั้งเดียว จึงใช้แต่ละโค้ดได้มากกว่าหนึ่งครั้ง สร้างคูปองที่นี่โดยเลือก “ใช้ได้ครั้งเดียว” เพื่อให้แต่ละโค้ดใช้ได้เพียงครั้งเดียว",
+			"gamePopupsAlwaysRevealThe": "ป๊อปอัปเกมจะเปิดเผยคูปองที่เลือกเสมอ โปรดเลือกคูปองก่อนเผยแพร่",
+			"thisPopupPromisesADiscount": "ป๊อปอัปนี้สัญญาว่าจะให้ส่วนลด แต่ยังไม่ได้เลือกคูปอง ผู้ซื้อจึงจะไม่ได้รับส่วนลด",
+			"couldNotLoadYourCoupons": "โหลดคูปองของคุณไม่ได้"
+		},
+		"previewView": {
+			"published": "เผยแพร่ “{{value}}” แล้ว"
+		},
+		"resultView": {
+			"syncingToYourStore": "กำลังซิงค์กับร้านค้าของคุณ",
+			"publishProgress": "ความคืบหน้าการเผยแพร่",
+			"kairopopCouldNotConfirmThe": "Kairopop ยืนยันสคริปต์ป๊อปอัปบนหน้าร้านของคุณไม่ได้ ตรวจสอบให้แน่ใจว่าธีมของคุณแสดงสคริปต์ส่วนท้าย (wp_footer) และไม่มีปลั๊กอินเพิ่มประสิทธิภาพตัวใดลบสคริปต์นั้นออก"
+		},
+		"helpPage": {
+			"offersCoupons": "ข้อเสนอและคูปอง",
+			"yourThemePrintsTheWp": "ธีมของคุณแสดง hook wp_footer ธีมเกือบทุกตัวทำเช่นนี้ และ Kairopop จะเตือนหลังเผยแพร่หากหา hook นี้ไม่พบ",
+			"whyDoMyNumbersDiffer": "ทำไมตัวเลขของฉันจึงต่างจาก WooCommerce Analytics",
+			"kairopopCountsPopupViewsAnd": "Kairopop นับการแสดงป๊อปอัป และนับเป็นผลลัพธ์เฉพาะคำสั่งซื้อที่เชื่อมโยงกับป๊อปอัปผ่านคูปองหรือตราประทับในตะกร้าเท่านั้น ส่วน WooCommerce Analytics นับคำสั่งซื้อทั้งหมด",
+			"thePopupPromisesADiscount": "ป๊อปอัปสัญญาว่าจะให้ส่วนลด แต่ลูกค้าไม่ได้รับส่วนลด",
+			"selectACouponInThe": "เลือกคูปองในแผนแคมเปญ หรือสร้างคูปองที่นั่น คุณยังสร้างคูปองได้ใน WooCommerce → การตลาด → คูปอง แล้วเลือกคูปองนั้นในแผน",
+			"whyIsMyCouponCode": "ทำไมโค้ดคูปองของฉันจึงถูกใช้งานอยู่แล้ว",
+			"couponCodesAreUniqueAcross": "โค้ดคูปองต้องไม่ซ้ำกันทั่วทั้งร้านค้า WooCommerce ของคุณ ดังนั้นคูปองอื่นจึงใช้โค้ดนี้อยู่แล้ว เลือกโค้ดอื่น",
+			"integrationsRequireAPaidPlan": "การเชื่อมต่อต้องใช้แพ็กเกจแบบชำระเงิน ใน <b>{{value}}</b> ให้ตรวจสอบว่าการเชื่อมต่อเปิดอยู่ และอ่านข้อผิดพลาดบนการ์ด หากคีย์ API ถูกปฏิเสธ ให้คลิก อัปเดตคีย์ ระบบจะส่งเฉพาะอีเมลที่เก็บหลังจากเชื่อมต่อแล้ว"
+		},
+		"assistantsCard": {
+			"letChatgptClaudeCursorOr": "ให้ ChatGPT, Claude, Cursor หรือเอเจนต์ของคุณเองอ่านการวินิจฉัยของ Companion ร่างแคมเปญ และรายงานผลลัพธ์",
+			"addThisUrlAsA": "เพิ่ม URL นี้เป็นตัวเชื่อมต่อในผู้ช่วยของคุณ และให้โทเค็น API จากหน้านี้แก่ผู้ช่วย",
+			"revokeAnythingUsingItLoses": "เพิกถอน “{{value}}” ใช่ไหม ทุกสิ่งที่ใช้โทเค็นนี้จะเสียสิทธิ์เข้าถึงทันที"
+		},
+		"integrationsPage": {
+			"emailMarketingIntegrationsArePart": "การเชื่อมต่ออีเมลมาร์เก็ตติ้งเป็นส่วนหนึ่งของแพ็กเกจแบบชำระเงิน ซึ่งจะเปิดให้ใช้กับ WooCommerce เร็วๆ นี้ ระหว่างนี้อีเมลจะเก็บไว้ใน Kairopop โดยดาวน์โหลดได้จากแต่ละแคมเปญ",
+			"disconnectNewEmailsStopGoing": "ยกเลิกการเชื่อมต่อ {{value}} ใช่ไหม อีเมลใหม่จะไม่ถูกส่งไปที่นั่นอีก ส่วนอีเมลที่ส่งไปแล้วจะยังอยู่",
+			"theKeyWorksButThe": "คีย์ใช้งานได้ แต่บัญชีไม่มีรายชื่อ โปรดสร้างรายชื่อในผู้ให้บริการ แล้วทดสอบอีกครั้ง"
+		},
+		"banner": {
+			"dismiss": "ปิด"
+		},
+		"accountSettingsSections": {
+			"companionSFindingsAndOffers": "สิ่งที่ Companion พบและข้อเสนอ ชื่อแคมเปญใหม่ และข้อความป๊อปอัปเริ่มต้นจะเขียนเป็นภาษานี้ ค่าเริ่มต้นคือภาษาของเว็บไซต์ การเชื่อมต่อร้านค้าใหม่จะตั้งค่ากลับเป็นภาษาของเว็บไซต์",
+			"connection": "การเชื่อมต่อ",
+			"yourStoreIsConnectedTo": "ร้านค้าของคุณเชื่อมต่อกับ Kairopop แล้ว การยกเลิกการเชื่อมต่อจะหยุดป๊อปอัปจนกว่าคุณจะเชื่อมต่ออีกครั้ง โดยแคมเปญและอีเมลที่เก็บรวบรวมไว้จะยังอยู่",
+			"store": "ร้านค้า",
+			"pluginVersion": "เวอร์ชันปลั๊กอิน",
+			"disconnectYourStoreFromKairopop": "ยกเลิกการเชื่อมต่อร้านค้ากับ Kairopop ใช่ไหม ป๊อปอัปจะหยุดแสดงจนกว่าคุณจะเชื่อมต่ออีกครั้ง",
+			"disconnectStore": "ยกเลิกการเชื่อมต่อร้านค้า"
+		},
+		"appShell": {
+			"aiCompanion": "AI Companion"
+		},
+		"subscriptionPage": {
+			"paymentReceivedYourExtraCredits": "ได้รับการชำระเงินแล้ว เครดิตเพิ่มของคุณจะแสดงที่นี่ในอีกสักครู่",
+			"checkoutWasCancelledYouWere": "การชำระเงินถูกยกเลิก คุณไม่ถูกเรียกเก็บเงิน",
+			"paymentReceivedYourPlanIs": "ได้รับการชำระเงินแล้ว แพ็กเกจของคุณจะอัปเดตที่นี่ในอีกสักครู่",
+			"creditsUsed": "เครดิตที่ใช้ไป",
+			"yourPlanIsCancelledAnd": "แพ็กเกจของคุณถูกยกเลิกแล้ว และจะสิ้นสุดในวันที่ {{value}}",
+			"manageBilling": "จัดการการเรียกเก็บเงิน",
+			"paidPlansAndExtraCredits": "แพ็กเกจแบบชำระเงินและเครดิตเพิ่มสำหรับร้านค้า WooCommerce จะเปิดให้ใช้เร็วๆ นี้",
+			"extraCreditsAreAvailableOn": "เครดิตเพิ่มใช้ได้กับแพ็กเกจแบบชำระเงิน",
+			"comingSoon": "เร็วๆ นี้"
+		}
+	},
+	"errors": {
+		"shopify502": "ติดต่อ Kairopop ไม่ได้ โปรดลองอีกครั้งในอีกสักครู่",
+		"tunnel530": "ติดต่อ Kairopop ไม่ได้ โปรดลองอีกครั้งในอีกสักครู่",
+		"store": {
+			"reauth_required": "Kairopop เข้าถึงร้านค้าของคุณไม่ได้อีกต่อไป โปรดยกเลิกการเชื่อมต่อแล้วเชื่อมต่อใหม่",
+			"scope_missing": "Kairopop เข้าถึงร้านค้าของคุณไม่ได้อีกต่อไป โปรดยกเลิกการเชื่อมต่อแล้วเชื่อมต่อใหม่"
+		},
+		"discount": {
+			"code_taken": "โค้ดนี้ถูกใช้โดยคูปองอื่นแล้ว โปรดเลือกโค้ดอื่น",
+			"rejected": "WooCommerce ไม่ยอมรับคูปอง: {{message}}"
+		}
+	},
+	"flow": {
+		"config": {
+			"triggers": {
+				"collection_page": "หน้าหมวดหมู่"
+			}
+		}
+	}
+}

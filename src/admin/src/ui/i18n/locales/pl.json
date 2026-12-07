@@ -1,0 +1,143 @@
+{
+	"wordpress": {
+		"companionPanel": {
+			"companionCouldNotLoadCheck": "Nie udało się wczytać Companion. Sprawdź połączenie i spróbuj ponownie."
+		},
+		"createCouponModal": {
+			"percentageDiscount": "Rabat procentowy",
+			"fixedCartDiscount": "Stały rabat na koszyk",
+			"newCoupon": "Nowy kupon",
+			"createdInWoocommerceMarketingCoupons": "Utworzono w WooCommerce → Marketing → Kupony i wybrano dla tej kampanii.",
+			"amount": "Kwota",
+			"theCouponOnlyTakesEffect": "Kupon działa tylko z metodą wysyłki, która pozwala na darmową wysyłkę z kuponem (WooCommerce → Ustawienia → Wysyłka).",
+			"couponCode": "Kod kuponu",
+			"lettersDigitsDashesOrUnderscores": "Litery, cyfry, myślniki lub podkreślenia. Klient wpisuje go przy składaniu zamówienia.",
+			"minimumSpendOptional": "Minimalna wartość zamówienia (opcjonalnie)",
+			"couponExpiryDateOptional": "Data wygaśnięcia kuponu (opcjonalnie)",
+			"singleUseTheCodeWorks": "Jednorazowy (kod działa raz)",
+			"createCoupon": "Utwórz kupon",
+			"createdTheCouponAndSelected": "Utworzono kupon {{value}} i wybrano go dla tej kampanii."
+		},
+		"customizeModal": {
+			"numberOfSlicesInThe": "Liczba pól w grze (3–10). Nagrodą jest zawsze wybrany kupon."
+		},
+		"homeView": {
+			"removeFilter": "Usuń filtr {{value}}",
+			"campaignPages": "Strony kampanii",
+			"previous": "Poprzednia",
+			"next": "Następna",
+			"searchCampaigns": "Szukaj kampanii",
+			"searchAndFilterCampaigns": "Wyszukaj i filtruj kampanie",
+			"sortBy": "Sortuj według",
+			"sortCampaigns": "Sortuj kampanie",
+			"clearAll": "Wyczyść wszystko"
+		},
+		"pathPicker": {
+			"nothingFound": "Nic nie znaleziono."
+		},
+		"targetingFields": {
+			"countriesRule": "Reguła krajów"
+		},
+		"campaignDetailView": {
+			"coupon": "Kupon",
+			"noCoupon": "Bez kuponu",
+			"showingTheLatestOfLead_few": "Wyświetlane: najnowsze {{value1}} z {{value2}} leadów. Pobierz Excel, aby zobaczyć wszystkie.",
+			"showingTheLatestOfLead_many": "Wyświetlane: najnowsze {{value1}} z {{value2}} leadów. Pobierz Excel, aby zobaczyć wszystkie.",
+			"showingTheLatestOfLead_one": "Wyświetlane: najnowsze {{value1}} z {{value2}} leada. Pobierz Excel, aby zobaczyć wszystkie.",
+			"showingTheLatestOfLead_other": "Wyświetlane: najnowsze {{value1}} z {{value2}} leadów. Pobierz Excel, aby zobaczyć wszystkie."
+		},
+		"configView": {
+			"pickTheSetProductOr": "Wybierz produkt zestawu lub kategorię z produktami zestawu. Produkt prosty trafia od razu do koszyka; w przeciwnym razie klienci wybierają opcje na jego stronie. Wybrany kupon zostanie przy tym zastosowany.",
+			"thePageTheButtonOpens": "Strona otwierana przez przycisk; wybrany kupon zostanie przy tym zastosowany. Jeśli pole jest puste, przycisk pokazuje kod lub zamyka popup, gdy kodu nie ma.",
+			"chooseCategory": "Wybierz kategorię",
+			"enterAPathOnYour": "Wpisz ścieżkę w swoim sklepie, np. /product/… lub /product-category/…",
+			"pickTheSetAProduct": "Przed publikacją wybierz zestaw (produkt lub kategorię).",
+			"thePopupOnlyAnnouncesThe": "Popup tylko ogłasza prezent. Aby go faktycznie przyznać, skonfiguruj w WooCommerce kupon lub regułę prezentu z tą kwotą jako minimalną wartością zamówienia.",
+			"openCoupons": "Otwórz kupony",
+			"theEmailConsentBoxLinks": "Pole zgody na e-maile zawiera link do Twojej strony o prywatności. Jeśli pole jest puste, używana jest strona polityki prywatności ustawiona w WordPressie. Sam tekst zgody jest stały.",
+			"enterAPathOnYour2": "Wpisz ścieżkę w swoim sklepie lub pełny adres https://.",
+			"pickAnExistingWoocommerceCoupon": "Wybierz istniejący kupon WooCommerce lub utwórz nowy. Ustawienia istniejącego kuponu nigdy nie są zmieniane.",
+			"createANewCoupon": "Utwórz nowy kupon",
+			"manageCoupons": "Zarządzaj kuponami",
+			"eachVisitorGetsASingle": "Każdy odwiedzający otrzymuje jednorazowy kod skopiowany z tego kuponu, więc udostępniony kod nie wycieknie na strony z kuponami.",
+			"thisCouponHasNoSingle": "Ten kupon nie ma limitu jednorazowego użycia, więc każdy kod można wykorzystać więcej niż raz. Utwórz kupon tutaj z opcją „Jednorazowy”, aby każdy kod działał tylko raz.",
+			"gamePopupsAlwaysRevealThe": "Popupy z grą zawsze odsłaniają wybrany kupon. Wybierz kupon przed publikacją.",
+			"thisPopupPromisesADiscount": "Ten popup obiecuje rabat, ale nie wybrano kuponu, więc klienci go nie otrzymają.",
+			"couldNotLoadYourCoupons": "Nie udało się wczytać kuponów."
+		},
+		"previewView": {
+			"published": "Opublikowano „{{value}}”."
+		},
+		"resultView": {
+			"syncingToYourStore": "Synchronizacja z Twoim sklepem",
+			"publishProgress": "Postęp publikacji",
+			"kairopopCouldNotConfirmThe": "Kairopop nie mógł potwierdzić skryptu popupu w Twoim sklepie. Upewnij się, że motyw wyświetla skrypty stopki (wp_footer) i że żadna wtyczka optymalizacyjna go nie usuwa."
+		},
+		"helpPage": {
+			"offersCoupons": "Oferty i kupony",
+			"yourThemePrintsTheWp": "Twój motyw wyświetla hak wp_footer. Robi to niemal każdy motyw; Kairopop ostrzega po publikacji, jeśli go nie znajdzie.",
+			"whyDoMyNumbersDiffer": "Dlaczego moje liczby różnią się od WooCommerce Analytics?",
+			"kairopopCountsPopupViewsAnd": "Kairopop liczy wyświetlenia popupów i przypisuje tylko zamówienia powiązane z popupem przez jego kupon lub znacznik koszyka. WooCommerce Analytics liczy wszystkie zamówienia.",
+			"thePopupPromisesADiscount": "Popup obiecuje rabat, ale klienci go nie dostają",
+			"selectACouponInThe": "Wybierz kupon w planie kampanii lub utwórz go tam. Kupony możesz też tworzyć w WooCommerce → Marketing → Kupony i wybierać je w planie.",
+			"whyIsMyCouponCode": "Dlaczego mój kod kuponu jest już używany?",
+			"couponCodesAreUniqueAcross": "Kody kuponów są unikalne w całym Twoim sklepie WooCommerce, więc inny kupon już używa tego kodu. Wybierz inny kod.",
+			"integrationsRequireAPaidPlan": "Integracje wymagają płatnego planu. W sekcji <b>{{value}}</b> sprawdź, czy integracja jest włączona, i przeczytaj błąd na jej karcie. Jeśli klucz API został odrzucony, kliknij Zaktualizuj klucz. Wysyłane są tylko e-maile zebrane po połączeniu."
+		},
+		"assistantsCard": {
+			"letChatgptClaudeCursorOr": "Pozwól ChatGPT, Claude, Cursor lub własnemu agentowi odczytywać diagnozę Companion, tworzyć wersje robocze kampanii i raportować wyniki.",
+			"addThisUrlAsA": "Dodaj ten adres URL jako konektor w swoim asystencie i przekaż mu token API z tej strony.",
+			"revokeAnythingUsingItLoses": "Unieważnić „{{value}}”? Wszystko, co z niego korzysta, natychmiast straci dostęp."
+		},
+		"integrationsPage": {
+			"emailMarketingIntegrationsArePart": "Integracje e-mail marketingu są częścią płatnych planów, które wkrótce będą dostępne dla WooCommerce. Do tego czasu e-maile pozostają w Kairopop: pobierz je z każdej kampanii.",
+			"disconnectNewEmailsStopGoing": "Odłączyć {{value}}? Nowe e-maile przestaną tam trafiać; już wysłane pozostaną.",
+			"theKeyWorksButThe": "Klucz działa, ale konto nie ma żadnych list. Utwórz listę u dostawcy i przetestuj ponownie."
+		},
+		"banner": {
+			"dismiss": "Odrzuć"
+		},
+		"accountSettingsSections": {
+			"companionSFindingsAndOffers": "Ustalenia i oferty Companion, nazwy nowych kampanii oraz domyślne teksty popupów są pisane w tym języku. Początkowo jest to język witryny; ponowne połączenie sklepu przywraca język witryny.",
+			"connection": "Połączenie",
+			"yourStoreIsConnectedTo": "Twój sklep jest połączony z Kairopop. Odłączenie zatrzymuje popupy do czasu ponownego połączenia; kampanie i zebrane e-maile zostają zachowane.",
+			"store": "Sklep",
+			"pluginVersion": "Wersja wtyczki",
+			"disconnectYourStoreFromKairopop": "Odłączyć sklep od Kairopop? Popupy przestaną się wyświetlać, dopóki nie połączysz go ponownie.",
+			"disconnectStore": "Odłącz sklep"
+		},
+		"appShell": {
+			"aiCompanion": "Companion AI"
+		},
+		"subscriptionPage": {
+			"paymentReceivedYourExtraCredits": "Płatność otrzymana. Twoje dodatkowe kredyty pojawią się tu za chwilę.",
+			"checkoutWasCancelledYouWere": "Płatność została anulowana. Nie pobrano żadnej opłaty.",
+			"paymentReceivedYourPlanIs": "Płatność otrzymana. Twój plan zaktualizuje się tu za chwilę.",
+			"creditsUsed": "Wykorzystane kredyty",
+			"yourPlanIsCancelledAnd": "Twój plan został anulowany i kończy się {{value}}.",
+			"manageBilling": "Zarządzaj płatnościami",
+			"paidPlansAndExtraCredits": "Płatne plany i dodatkowe kredyty dla sklepów WooCommerce będą dostępne wkrótce.",
+			"extraCreditsAreAvailableOn": "Dodatkowe kredyty są dostępne w płatnych planach.",
+			"comingSoon": "Wkrótce"
+		}
+	},
+	"errors": {
+		"shopify502": "Nie udało się połączyć z Kairopop. Spróbuj ponownie za chwilę.",
+		"tunnel530": "Nie udało się połączyć z Kairopop. Spróbuj ponownie za chwilę.",
+		"store": {
+			"reauth_required": "Kairopop nie ma już dostępu do Twojego sklepu. Odłącz go i połącz ponownie.",
+			"scope_missing": "Kairopop nie ma już dostępu do Twojego sklepu. Odłącz go i połącz ponownie."
+		},
+		"discount": {
+			"code_taken": "Ten kod jest już używany przez inny kupon. Wybierz inny kod.",
+			"rejected": "WooCommerce nie zaakceptował kuponu: {{message}}"
+		}
+	},
+	"flow": {
+		"config": {
+			"triggers": {
+				"collection_page": "Strona kategorii"
+			}
+		}
+	}
+}

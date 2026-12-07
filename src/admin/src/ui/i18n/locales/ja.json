@@ -1,0 +1,140 @@
+{
+	"wordpress": {
+		"companionPanel": {
+			"companionCouldNotLoadCheck": "Companionを読み込めませんでした。接続を確認して、もう一度お試しください。"
+		},
+		"createCouponModal": {
+			"percentageDiscount": "パーセント割引",
+			"fixedCartDiscount": "固定カート割引",
+			"newCoupon": "新しいクーポン",
+			"createdInWoocommerceMarketingCoupons": "WooCommerce → マーケティング → クーポンで作成し、このキャンペーンに選択しました。",
+			"amount": "金額",
+			"theCouponOnlyTakesEffect": "このクーポンは、クーポンによる送料無料を許可している配送方法でのみ有効です（WooCommerce → 設定 → 配送）。",
+			"couponCode": "クーポンコード",
+			"lettersDigitsDashesOrUnderscores": "英字、数字、ハイフン、アンダースコアが使えます。購入者はチェックアウト時にこのコードを入力します。",
+			"minimumSpendOptional": "最小使用額（任意）",
+			"couponExpiryDateOptional": "クーポンの有効期限（任意）",
+			"singleUseTheCodeWorks": "1回限り（コードは1回だけ使えます）",
+			"createCoupon": "クーポンを作成",
+			"createdTheCouponAndSelected": "クーポン {{value}} を作成し、このキャンペーンに選択しました。"
+		},
+		"customizeModal": {
+			"numberOfSlicesInThe": "ゲームの区切りの数（3〜10）。賞品は常に選択したクーポンです。"
+		},
+		"homeView": {
+			"removeFilter": "{{value}}フィルターを削除",
+			"campaignPages": "キャンペーンのページ",
+			"previous": "前へ",
+			"next": "次へ",
+			"searchCampaigns": "キャンペーンを検索",
+			"searchAndFilterCampaigns": "キャンペーンの検索と絞り込み",
+			"sortBy": "並べ替え",
+			"sortCampaigns": "キャンペーンを並べ替え",
+			"clearAll": "すべてクリア"
+		},
+		"pathPicker": {
+			"nothingFound": "見つかりませんでした。"
+		},
+		"targetingFields": {
+			"countriesRule": "国のルール"
+		},
+		"campaignDetailView": {
+			"coupon": "クーポン",
+			"noCoupon": "クーポンなし",
+			"showingTheLatestOfLead_other": "{{value2}}件のリードのうち最新の{{value1}}件を表示しています。すべてを確認するにはExcelをダウンロードしてください。"
+		},
+		"configView": {
+			"pickTheSetProductOr": "セット商品、またはセットの商品を含むカテゴリーを選んでください。シンプル商品はそのままカートに追加され、それ以外は購入者が商品ページでオプションを選びます。選択したクーポンはその際に適用されます。",
+			"thePageTheButtonOpens": "ボタンで開くページです。選択したクーポンはその際に適用されます。空欄の場合、ボタンはコードを表示し、コードがなければポップアップを閉じます。",
+			"chooseCategory": "カテゴリーを選択",
+			"enterAPathOnYour": "ストア内のパスを入力してください（例：/product/… や /product-category/…）",
+			"pickTheSetAProduct": "公開する前にセット（商品またはカテゴリー）を選んでください。",
+			"thePopupOnlyAnnouncesThe": "ポップアップはギフトを告知するだけです。実際に提供するには、WooCommerceでこの金額を最小使用額とするクーポンまたはギフトルールを設定してください。",
+			"openCoupons": "クーポンを開く",
+			"theEmailConsentBoxLinks": "メール同意チェックボックスはプライバシーページにリンクします。空欄の場合はWordPressで設定したプライバシーポリシーページが使われます。同意文自体は変更できません。",
+			"enterAPathOnYour2": "ストア内のパス、または https:// から始まる完全なアドレスを入力してください。",
+			"pickAnExistingWoocommerceCoupon": "既存のWooCommerceクーポンを選ぶか、新しいクーポンを作成してください。既存のクーポンの設定が変更されることはありません。",
+			"createANewCoupon": "新しいクーポンを作成",
+			"manageCoupons": "クーポンを管理",
+			"eachVisitorGetsASingle": "訪問者ごとにこのクーポンからコピーした1回限りのコードが発行されるため、共有コードがクーポンサイトに流出しません。",
+			"thisCouponHasNoSingle": "このクーポンには1回限りの使用制限がないため、各コードを複数回使用できます。すべてのコードを1回だけ有効にするには、ここで「1回限り」を指定してクーポンを作成してください。",
+			"gamePopupsAlwaysRevealThe": "ゲームポップアップは必ず選択したクーポンを表示します。公開する前にクーポンを選んでください。",
+			"thisPopupPromisesADiscount": "このポップアップは割引を約束していますが、クーポンが選択されていないため、購入者は割引を受け取れません。",
+			"couldNotLoadYourCoupons": "クーポンを読み込めませんでした。"
+		},
+		"previewView": {
+			"published": "「{{value}}」を公開しました。"
+		},
+		"resultView": {
+			"syncingToYourStore": "ストアに同期しています",
+			"publishProgress": "公開の進行状況",
+			"kairopopCouldNotConfirmThe": "Kairopopはストアフロントでポップアップのスクリプトを確認できませんでした。テーマがフッタースクリプト（wp_footer）を出力していること、最適化プラグインがスクリプトを削除していないことを確認してください。"
+		},
+		"helpPage": {
+			"offersCoupons": "オファーとクーポン",
+			"yourThemePrintsTheWp": "テーマがwp_footerフックを出力しています。ほぼすべてのテーマが出力します。見つからない場合、Kairopopは公開後に警告します。",
+			"whyDoMyNumbersDiffer": "数値がWooCommerce Analyticsと異なるのはなぜですか？",
+			"kairopopCountsPopupViewsAnd": "Kairopopはポップアップの表示回数をカウントし、クーポンまたはカートのスタンプでポップアップに紐づいた注文のみを成果として計上します。WooCommerce Analyticsはすべての注文をカウントします。",
+			"thePopupPromisesADiscount": "ポップアップで割引を約束しているのに、購入者に割引が適用されない",
+			"selectACouponInThe": "キャンペーンプランでクーポンを選ぶか、そこで作成してください。WooCommerce → マーケティング → クーポンでクーポンを作成し、プランで選ぶこともできます。",
+			"whyIsMyCouponCode": "クーポンコードがすでに使用されているのはなぜですか？",
+			"couponCodesAreUniqueAcross": "クーポンコードはWooCommerceストア全体で一意のため、別のクーポンがすでにこのコードを使用しています。別のコードを選んでください。",
+			"integrationsRequireAPaidPlan": "連携には有料プランが必要です。<b>{{value}}</b>で連携がオンになっていることを確認し、カードに表示されたエラーを読んでください。APIキーが拒否された場合は「キーを更新」をクリックしてください。送信されるのは接続後に収集したメールアドレスのみです。"
+		},
+		"assistantsCard": {
+			"letChatgptClaudeCursorOr": "ChatGPT、Claude、Cursor、または独自のエージェントが、Companionの診断を読み取り、キャンペーンの下書きを作成し、結果を報告できるようにします。",
+			"addThisUrlAsA": "このURLをアシスタントのコネクタとして追加し、このページで作成したAPIトークンを渡してください。",
+			"revokeAnythingUsingItLoses": "「{{value}}」を取り消しますか？これを使用しているものはすぐにアクセスできなくなります。"
+		},
+		"integrationsPage": {
+			"emailMarketingIntegrationsArePart": "メールマーケティング連携は有料プランの機能で、WooCommerce向けの有料プランは近日提供予定です。それまでメールアドレスはKairopopに保存されます。各キャンペーンからダウンロードしてください。",
+			"disconnectNewEmailsStopGoing": "{{value}}との接続を解除しますか？新しいメールアドレスは送信されなくなります。送信済みのものはそのまま残ります。",
+			"theKeyWorksButThe": "キーは有効ですが、アカウントにリストがありません。プロバイダー側でリストを作成してから、もう一度テストしてください。"
+		},
+		"banner": {
+			"dismiss": "閉じる"
+		},
+		"accountSettingsSections": {
+			"companionSFindingsAndOffers": "Companionの検出結果とオファー、新しいキャンペーン名、ポップアップの初期テキストはこの言語で作成されます。初期値はサイトの言語で、ストアを再接続するとサイトの言語に戻ります。",
+			"connection": "接続",
+			"yourStoreIsConnectedTo": "ストアはKairopopに接続されています。接続を解除すると、再接続するまでポップアップは停止します。キャンペーンと収集したメールアドレスは保持されます。",
+			"store": "ストア",
+			"pluginVersion": "プラグインのバージョン",
+			"disconnectYourStoreFromKairopop": "ストアとKairopopの接続を解除しますか？再接続するまでポップアップは表示されません。",
+			"disconnectStore": "ストアの接続を解除"
+		},
+		"appShell": {
+			"aiCompanion": "AI Companion"
+		},
+		"subscriptionPage": {
+			"paymentReceivedYourExtraCredits": "お支払いを受け付けました。追加クレジットはまもなくここに表示されます。",
+			"checkoutWasCancelledYouWere": "決済はキャンセルされました。料金は請求されていません。",
+			"paymentReceivedYourPlanIs": "お支払いを受け付けました。プランはまもなくここに反映されます。",
+			"creditsUsed": "使用済みクレジット",
+			"yourPlanIsCancelledAnd": "プランはキャンセル済みで、{{value}}に終了します。",
+			"manageBilling": "請求を管理",
+			"paidPlansAndExtraCredits": "WooCommerceストア向けの有料プランと追加クレジットは近日提供予定です。",
+			"extraCreditsAreAvailableOn": "追加クレジットは有料プランで利用できます。",
+			"comingSoon": "近日提供予定"
+		}
+	},
+	"errors": {
+		"shopify502": "Kairopopに接続できませんでした。しばらくしてからもう一度お試しください。",
+		"tunnel530": "Kairopopに接続できませんでした。しばらくしてからもう一度お試しください。",
+		"store": {
+			"reauth_required": "Kairopopがストアにアクセスできなくなりました。接続を解除してから再接続してください。",
+			"scope_missing": "Kairopopがストアにアクセスできなくなりました。接続を解除してから再接続してください。"
+		},
+		"discount": {
+			"code_taken": "このコードはすでに別のクーポンで使用されています。別のコードを選んでください。",
+			"rejected": "WooCommerceがクーポンを受け付けませんでした：{{message}}"
+		}
+	},
+	"flow": {
+		"config": {
+			"triggers": {
+				"collection_page": "カテゴリーページ"
+			}
+		}
+	}
+}

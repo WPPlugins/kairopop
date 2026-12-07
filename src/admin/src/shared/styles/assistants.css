@@ -1,0 +1,35 @@
+.assistants__list {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.assistants__row {
+  align-items: center;
+  border-top: 1px solid var(--p-color-border-secondary);
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  padding-top: 12px;
+}
+
+.assistant-consent {
+  box-sizing: border-box;
+  inset: 0;
+  overflow-y: auto;
+  position: absolute;
+}
+
+.assistant-consent__inner {
+  box-sizing: border-box;
+  margin-inline: auto;
+  max-width: 560px;
+  padding: 40px 16px;
+}
+
+.assistant-consent__scopes {
+  margin: 0;
+  padding-inline-start: 20px;
+}

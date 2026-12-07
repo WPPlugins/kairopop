@@ -1,0 +1,881 @@
+.aip-design-card {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  box-sizing: border-box;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.16);
+  font-family: Arial, sans-serif;
+  line-height: 1.2;
+}
+
+.aip-design-card--center {
+  flex-direction: column;
+  align-items: center;
+}
+
+.aip-design-card--split,
+.aip-design-card--split-reverse {
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.aip-design-card--image-background,
+.aip-design-card--stack {
+  flex-direction: column;
+}
+
+.aip-design-card--split .aip-design-media,
+.aip-design-card--split-reverse .aip-design-media {
+  width: var(--aip-media-basis, 46%);
+  flex: 1 1 var(--aip-media-basis, 46%);
+}
+
+.aip-design-card--split .aip-design-body,
+.aip-design-card--split-reverse .aip-design-body {
+  flex: 1 1 var(--aip-body-basis, 54%);
+}
+
+.aip-design-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+.aip-design-media[hidden] {
+  display: none;
+}
+
+.aip-design-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.aip-design-card--split .aip-design-image,
+.aip-design-card--split-reverse .aip-design-image {
+  max-height: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aip-design-game {
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+}
+
+.aip-design-slot {
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.aip-design-slot-frame {
+  width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.aip-design-dismiss {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: auto;
+  max-width: 100%;
+  padding: 6px 0;
+  font-family: inherit;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.aip-design-dismiss svg {
+  width: 0.8em;
+  height: 0.8em;
+  flex-shrink: 0;
+}
+
+.aip-design-dismiss:hover span,
+.aip-design-dismiss:focus-visible span {
+  text-decoration: underline;
+}
+
+.aip-design-slot > .aip-design-game {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+.aip-game {
+  isolation: isolate;
+}
+
+.aip-game-wheel {
+  aspect-ratio: 1187 / 1168;
+}
+
+.aip-game-slot {
+  aspect-ratio: 954 / 559;
+}
+
+.aip-game .aip-game-shade {
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.aip-game .aip-game-light {
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.aip-game text {
+  pointer-events: none;
+  user-select: none;
+}
+
+.aip-game .aip-game-win {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.aip-game.is-won .aip-game-win {
+  animation: aip-game-win 0.35s ease-in-out 4 alternate forwards;
+}
+
+.aip-game-scratch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  max-height: none;
+}
+
+.aip-scratch-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 874 / 659;
+}
+
+.aip-scratch-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--aip-game-primary, #1f2328);
+  color: var(--aip-game-on-primary, #ffffff);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  transition: opacity 0.3s ease;
+}
+
+.aip-scratch-hint-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.aip-game-scratch.is-active .aip-scratch-hint-icon {
+  animation: aip-scratch-nudge 1.4s ease-in-out infinite;
+}
+
+.aip-game-scratch.is-scratching .aip-scratch-hint,
+.aip-game-scratch.is-revealed .aip-scratch-hint {
+  opacity: 0;
+}
+
+.aip-scratch-frame,
+.aip-scratch-grid {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.aip-scratch-foil {
+  position: absolute;
+  border-radius: 4px;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+.aip-game-scratch.is-active .aip-scratch-foil {
+  pointer-events: auto;
+  touch-action: none;
+  /* A coin held at an angle, hotspot on its edge: reads as "scratch here". */
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-35 16 16)'%3E%3Cellipse cx='16' cy='18.6' rx='12.6' ry='5.6' fill='%231f2328'/%3E%3Cellipse cx='16' cy='18' rx='12' ry='5' fill='%23a8740f' stroke='%236e4a06' stroke-width='1' stroke-dasharray='1.1 1.1'/%3E%3Cellipse cx='16' cy='15.4' rx='12' ry='5' fill='%23f5c94a' stroke='%231f2328' stroke-width='1.2'/%3E%3Cellipse cx='16' cy='15.4' rx='8.2' ry='3.2' fill='none' stroke='%23c08a12' stroke-width='1.1'/%3E%3Cpath d='M10.5 13.6q3-1.6 7-1.4' stroke='%23fff6cf' stroke-width='1.2' fill='none' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E") 7 24, grab;
+  animation: aip-scratch-hint 1.4s ease-in-out infinite;
+}
+
+/* Pressed: the coin tips further onto its edge, as when scratching for real. */
+.aip-game-scratch.is-active.is-pressing .aip-scratch-foil {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-55 16 16)'%3E%3Cellipse cx='16' cy='18.6' rx='12.6' ry='5.6' fill='%231f2328'/%3E%3Cellipse cx='16' cy='18' rx='12' ry='5' fill='%23a8740f' stroke='%236e4a06' stroke-width='1' stroke-dasharray='1.1 1.1'/%3E%3Cellipse cx='16' cy='15.4' rx='12' ry='5' fill='%23f5c94a' stroke='%231f2328' stroke-width='1.2'/%3E%3Cellipse cx='16' cy='15.4' rx='8.2' ry='3.2' fill='none' stroke='%23c08a12' stroke-width='1.1'/%3E%3Cpath d='M10.5 13.6q3-1.6 7-1.4' stroke='%23fff6cf' stroke-width='1.2' fill='none' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E") 11 27, grabbing;
+}
+
+.aip-game-scratch.is-active .aip-scratch-foil:focus-visible {
+  outline: 3px solid var(--aip-game-primary);
+  outline-offset: 4px;
+}
+
+.aip-game-scratch.is-revealed .aip-scratch-foil {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@keyframes aip-scratch-nudge {
+  0%,
+  100% {
+    transform: translateX(-2px) rotate(-8deg);
+  }
+  50% {
+    transform: translateX(3px) rotate(8deg);
+  }
+}
+
+@keyframes aip-scratch-hint {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.35);
+  }
+}
+
+@keyframes aip-game-win {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.25;
+  }
+}
+
+.aip-design-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.aip-design-card--center .aip-design-body {
+  width: 100%;
+}
+
+.aip-design-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: #f3f4f6;
+  color: #6b7280;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.aip-design-headline,
+.aip-design-incentive,
+.aip-design-timer {
+  margin: 0 0 12px;
+  line-height: 1.2;
+  white-space: pre-line;
+}
+
+.aip-design-check {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+/* The consent sentence names the store and links the privacy page: keep it small. */
+.aip-marketing-consent {
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.aip-consent-link {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.aip-design-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.aip-design-input,
+.aip-design-submit {
+  box-sizing: border-box;
+  width: 100%;
+  font: inherit;
+}
+
+.aip-design-input {
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.aip-design-submit {
+  border: 0;
+  cursor: pointer;
+  padding: 14px 16px;
+  margin-top: 8px;
+}
+
+.aip-design-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+/* While a game plays the shopper is the one we wait for, not the network. */
+.aip-design-submit.is-game:disabled {
+  cursor: default;
+}
+
+.aip-design-msg {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  color: #047857;
+}
+
+.aip-design-msg.aip-err {
+  color: #b91c1c;
+}
+
+/* Phones (render adds --mobile): split skins stack, games fit the screen above the form. */
+.aip-design-card--mobile.aip-design-card--split,
+.aip-design-card--mobile.aip-design-card--split-reverse {
+  flex-direction: column;
+}
+
+.aip-design-card--mobile.aip-design-card--split .aip-design-media,
+.aip-design-card--mobile.aip-design-card--split .aip-design-body,
+.aip-design-card--mobile.aip-design-card--split-reverse .aip-design-media,
+.aip-design-card--mobile.aip-design-card--split-reverse .aip-design-body {
+  width: 100% !important;
+  flex: none;
+}
+
+.aip-design-card--mobile .aip-design-game {
+  flex: none;
+  align-self: center;
+  max-height: none;
+  margin: 0 auto 12px;
+}
+
+.aip-design-card--mobile .aip-game-wheel {
+  width: min(100%, 240px, 32vh);
+  height: auto;
+}
+
+.aip-design-card--mobile .aip-game-slot {
+  width: min(100%, 320px, 50vh);
+  height: auto;
+}
+
+.aip-design-card--mobile .aip-game-scratch {
+  width: min(100%, 300px, 42vh);
+}
+
+/* Bar: one slim row across the page. Slot sizes from the skin are ignored. */
+.aip-design-card--bar {
+  width: 100%;
+  flex-direction: row;
+  align-items: center;
+  padding: 10px 52px 10px 16px;
+  border-radius: 0;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.14);
+}
+
+.aip-design-bar-body {
+  flex: 1 1 auto;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 16px;
+}
+
+.aip-design-bar-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.aip-design-card--bar .aip-design-headline,
+.aip-design-card--bar .aip-design-incentive {
+  margin: 0;
+  line-height: 1.3;
+}
+
+.aip-design-card--bar .aip-design-headline {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.aip-design-card--bar .aip-design-incentive {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.aip-design-card--bar .aip-design-progress {
+  width: 180px;
+  max-width: 100%;
+  height: 6px;
+  margin-top: 4px;
+}
+
+.aip-design-card--bar .aip-design-form {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  width: auto;
+}
+
+.aip-design-card--bar .aip-design-input {
+  width: 220px;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.aip-design-card--bar .aip-design-submit {
+  width: auto;
+  margin: 0;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.aip-design-card--bar .aip-design-check {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 11px;
+}
+
+.aip-design-card--bar .aip-design-msg {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.aip-design-card--bar .aip-design-close {
+  top: 50%;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  transform: translateY(-50%);
+}
+
+/* Success inside a bar stays one row: title, reward, code and the apply button. */
+.aip-design-card.aip-design-card--bar.aip-design-card--success {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+.aip-design-card--bar .aip-success {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 14px;
+  padding: 0;
+}
+
+.aip-design-card--bar .aip-success-icon,
+.aip-design-card--bar .aip-success-body,
+.aip-design-card--bar .aip-success-back {
+  display: none;
+}
+
+.aip-design-card--bar .aip-success-title,
+.aip-design-card--bar .aip-success-reward {
+  margin: 0;
+  font-size: 15px;
+}
+
+.aip-design-card--bar .aip-success-code {
+  width: auto;
+  margin: 0;
+  padding: 4px 6px 4px 10px;
+}
+
+.aip-design-card--bar .aip-success-code-label {
+  display: none;
+}
+
+.aip-design-card--bar .aip-success-code-value {
+  font-size: 15px;
+}
+
+.aip-design-card--bar .aip-success-apply {
+  width: auto;
+  margin: 0;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+/* The skin's artwork, shrunk to a symbol at the start of the bar. */
+.aip-design-bar-image {
+  flex: 0 0 auto;
+  width: auto;
+  max-width: 96px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.aip-design-card--bar.aip-design-card--mobile {
+  padding: 10px 44px 10px 12px;
+}
+
+/* A phone bar wraps onto several lines; the close button stays in the top corner. */
+.aip-design-card--bar.aip-design-card--mobile .aip-design-close {
+  top: 8px;
+  right: 8px;
+  transform: none;
+}
+
+.aip-design-card--bar.aip-design-card--mobile .aip-design-bar-image {
+  max-width: 56px;
+  height: 36px;
+}
+
+.aip-design-card--bar.aip-design-card--mobile .aip-design-form,
+.aip-design-card--bar.aip-design-card--mobile .aip-design-input {
+  width: 100%;
+}
+
+.aip-design-card--bar.aip-design-card--mobile .aip-design-input {
+  flex: 1 1 160px;
+}
+
+/* Skin hover colours: render sets the variables and data-aip-hover. */
+[data-aip-hover~='color']:hover {
+  color: var(--aip-hover-color) !important;
+}
+
+[data-aip-hover~='background']:hover {
+  background: var(--aip-hover-background) !important;
+}
+
+[data-aip-hover~='shadow']:hover {
+  box-shadow: var(--aip-hover-shadow) !important;
+}
+
+.aip-design-progress {
+  width: 100%;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.1);
+}
+
+.aip-design-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: currentColor;
+  transition: width 0.4s ease;
+}
+
+/* Success view: replaces the popup content after a coupon or lead. */
+.aip-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 4px;
+  box-sizing: border-box;
+  text-align: center;
+  animation: aip-success-in 0.25s ease-out;
+}
+
+.aip-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.aip-success-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.aip-success-title {
+  margin: 4px 0 0;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.25;
+  outline: none;
+}
+
+.aip-success-reward {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.aip-success-body {
+  margin: 0;
+  max-width: 340px;
+  font-size: 15px;
+  line-height: 1.5;
+  opacity: 0.75;
+}
+
+.aip-success-code {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  max-width: 360px;
+  margin-top: 6px;
+  padding: 12px 12px 12px 16px;
+  border: 2px dashed currentColor;
+  border-radius: 12px;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.aip-success-code-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.aip-success-code-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.aip-success-code-value {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.aip-success-copy {
+  flex: none;
+  padding: 8px 14px;
+  border: 1.5px solid currentColor;
+  border-radius: 8px;
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.aip-success-copy.is-copied {
+  border-style: solid;
+}
+
+.aip-success-apply {
+  width: 100%;
+  max-width: 360px;
+  margin-top: 6px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.aip-success-apply:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.aip-success-back {
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  opacity: 0.75;
+  cursor: pointer;
+}
+
+.aip-success-back:hover {
+  opacity: 1;
+}
+
+/* Second form step: phone + SMS consent, or one preference question. */
+.aip-step2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 4px;
+  box-sizing: border-box;
+  text-align: center;
+  animation: aip-success-in 0.25s ease-out;
+}
+
+.aip-step2-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  max-width: 360px;
+  text-align: left;
+}
+
+.aip-step2-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.aip-step2-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #111827;
+  font: inherit;
+  font-size: 16px;
+}
+
+.aip-sms-consent {
+  font-size: 12px;
+  line-height: 1.45;
+  opacity: 0.85;
+}
+
+.aip-step2-question {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.aip-step2-choices {
+  display: grid;
+  gap: 8px;
+}
+
+.aip-step2-choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 1.5px solid rgba(0, 0, 0, 0.18);
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.aip-step2-choice:has(input:checked) {
+  border-color: currentColor;
+  font-weight: 700;
+}
+
+.aip-step2 .aip-design-msg {
+  margin: 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+@keyframes aip-success-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aip-success,
+  .aip-step2 {
+    animation: none;
+  }
+
+  .aip-game.is-won .aip-game-win {
+    animation: none;
+    opacity: 1;
+  }
+
+  .aip-game-scratch.is-active .aip-scratch-foil,
+  .aip-game-scratch.is-active .aip-scratch-hint-icon {
+    animation: none;
+  }
+
+  .aip-scratch-foil,
+  .aip-scratch-hint {
+    transition: none;
+  }
+}
+
+.aip-design-card.aip-design-card--success {
+  width: min(100%, 460px) !important;
+  max-width: 460px !important;
+}
+
+.aip-design-card--success .aip-design-body {
+  flex: 1 1 100%;
+  width: 100%;
+}
+
+/* Image-background skins pad one side to clear their artwork; the success view drops the art. */
+.aip-design-card--success.aip-design-card--image-background {
+  padding: 40px 32px !important;
+}
+
+/* Split skins pad only the body; give the lone success column room to breathe. */
+.aip-design-card--success.aip-design-card--split .aip-design-body,
+.aip-design-card--success.aip-design-card--split-reverse .aip-design-body {
+  padding: 36px 32px 28px !important;
+}

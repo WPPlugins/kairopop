@@ -1,0 +1,1017 @@
+{
+  "app": {
+    "title": "Kairopop"
+  },
+  "nav": {
+    "home": "首页",
+    "settings": "设置",
+    "subscription": "订阅",
+    "integrations": "Integrations",
+    "help": "帮助"
+  },
+  "common": {
+    "back": "返回",
+    "loading": "加载中",
+    "retry": "重试"
+  },
+  "errors": {
+    "requestFailed": "请求失败",
+    "invalidRequest": "无效请求",
+    "httpStatus": "{{prefix}}，状态码 {{status}}",
+    "shopify502": "Shopify 连接失败（502）。请刷新应用后重试。若问题持续，请重新授权店铺。",
+    "tunnel530": "开发隧道已离线（HTTP 530）。请重启 Shopify 应用开发会话并打开最新的 Preview URL。",
+    "generic": "出了点问题，请重试。",
+    "store": {
+      "not_found": "未找到店铺。",
+      "invalid_locale": "不支持的语言偏好。",
+      "reauth_required": "需要重新验证店铺，请重新授权应用。",
+      "scope_missing": "请批准新的折扣权限：从 Shopify 后台重新打开应用并接受更新后的权限。"
+    },
+    "billing": {
+      "integrations_locked": "付费方案可使用集成。"
+    },
+    "integrations": {
+      "verify_failed": "无法连接。请检查 API 密钥后重试。",
+      "unknown_destination": "请从已连接的账户中选择一个列表。",
+      "not_found": "该集成未连接。",
+      "unknown_provider": "未知的集成。",
+      "missing_api_url": "ActiveCampaign 需要 API URL。"
+    },
+    "campaign": {
+      "threshold_required": "发布此活动前请设置购物车门槛。",
+      "invalid_threshold": "购物车门槛必须是正数金额。",
+      "invalid_cta_url": "按钮链接必须是您店铺中的路径。",
+      "invalid_privacy_url": "隐私链接必须是商店中的页面或 https:// 地址。",
+      "set_requires_link": "套装优惠需要指向套装的链接：发布前请选择套装商品或系列。",
+      "discount_not_allowed": "此优惠不使用折扣码。请移除折扣码后重试。",
+      "create_failed": "无法为此优惠创建草稿。请重试；如果问题持续，请联系支持团队。",
+      "invalid_trigger": "此方案使用了应用不支持的展示触发条件。请选择其他触发条件后重新保存。",
+      "invalid_schedule": "不支持所选的排期，请选择其他排期。",
+      "invalid_audience": "不支持所选的受众，请选择其他受众。",
+      "invalid_size": "不支持所选的弹窗尺寸。",
+      "invalid_position": "不支持所选的弹窗位置。",
+      "invalid_color": "其中一个颜色不是有效的十六进制代码（例如 #047857）。",
+      "unknown_offer": "此优惠已不可用，请选择其他优惠。",
+      "unsupported_format": "此优惠的格式暂不能用于活动。",
+      "unknown_template": "此模板不可用，请选择其他模板。",
+      "unknown_design": "此模板不能与此优惠一起使用，请选择其他模板。",
+      "not_draft": "只能编辑草稿状态的活动。",
+      "not_publishable": "只能发布草稿或已暂停的活动。",
+      "game_requires_discount": "游戏弹窗需要折扣码。发布前请选择一个。",
+      "invalid_game_segments": "分区数量必须在 3 到 10 之间。",
+      "not_paused": "只有已暂停的活动才能归档。请先暂停活动。",
+      "not_archived": "只有已归档的活动才能恢复。",
+      "name_required": "请输入活动名称。",
+      "duplicate": "已存在设置相同的活动（#{{number}}）。",
+      "unique_codes_need_discount": "专属代码需要一个折扣，请先选择或创建。",
+      "unique_codes_plan": "专属代码属于付费套餐功能。请升级或关闭后再发布。",
+      "invalid_unique_codes": "专属代码设置必须为开启或关闭。",
+      "ab_tests_plan": "A/B 测试属于付费套餐功能。",
+      "experiment_control_inactive": "对比的活动已不在运行。请重新发布它或创建普通活动。",
+      "experiment_running": "此活动已在 A/B 测试中，请先结束该测试。",
+      "experiment_not_found": "此 A/B 测试已不存在。",
+      "experiment_ended": "此 A/B 测试已结束。",
+      "experiment_invalid_arm": "请选择要保留的版本。",
+      "invalid_targeting": "某个定向设置无效。请检查 {{field}} 后重试。",
+      "invalid_second_step": "请检查第二步：一个问题和 2–4 个答案。",
+      "invalid_display": "不支持此展示方式。请选择其他方式。",
+      "game_display_unsupported": "游戏弹窗不能以横幅展示。请选择弹窗或侧滑面板。",
+      "invalid_teaser": "标签设置必须为开启或关闭。"
+    },
+    "discount": {
+      "invalid_code": "请使用 3–40 个字母、数字、连字符或下划线。",
+      "invalid_value": "请输入大于 0 的值（百分比最多 100）。",
+      "code_taken": "此代码已被其他折扣使用，请换一个。",
+      "rejected": "Shopify 未接受此折扣：{{message}}"
+    },
+    "agent": {
+      "request_expired": "此连接请求已过期。请从你的助手重新开始。",
+      "scope_not_requested": "助手未请求写入权限。",
+      "connection_not_found": "该连接已不存在。"
+    }
+  },
+  "billing": {
+    "status": {
+      "active": "有效",
+      "trialing": "试用",
+      "cancelled": "已取消",
+      "frozen": "已冻结",
+      "pending": "待处理",
+      "none": "未选择套餐",
+      "expired": "试用已结束"
+    },
+    "pageTitle": "订阅",
+    "pageDescription": "您当前的套餐、剩余额度和升级选项。",
+    "currentPlan": "当前方案",
+    "creditsRemaining": "剩余 {{remaining}} / {{total}} 额度",
+    "creditsExhausted": "本周期的额度已全部用完。请选择套餐以继续。",
+    "perMonth": "/ 月",
+    "perYear": "/ 年",
+    "current": "当前",
+    "choose": "选择",
+    "monthlyImpressions": "每月 {{count}} 额度",
+    "activating": "正在更新方案",
+    "activateFailed": "无法更新方案。请重试。",
+    "interval": {
+      "monthly": "按月",
+      "annual": "按年"
+    },
+    "features": {
+      "one_active_popup": "1 个有效弹窗",
+      "all_layout_types": "所有版式和 AI 弹窗",
+      "advanced_targeting": "高级定向和个性化",
+      "unlimited_popups": "无限弹窗和 AI 弹窗",
+      "all_builder_features": "全部构建器功能",
+      "all_integrations": "全部集成",
+      "priority_support": "优先支持",
+      "branding": "弹窗上显示“Powered by Kairopop”标识",
+      "unique_codes": "每位顾客专属代码",
+      "ab_tests": "A/B 测试",
+      "lift_measurement": "增量测量（额外订单）",
+      "credit_packs": "额度用完时的额外额度"
+    },
+    "renewsOn": "额度将于 {{date}} 更新。",
+    "quotaLow": "本周期额度已使用 {{percent}}%。用完后弹窗将停止；额度将于 {{date}} 更新。",
+    "quotaExhausted": "弹窗已暂停：本周期额度已用完。将于 {{date}} 恢复，或立即升级套餐以继续运行。",
+    "planInactive": "你的套餐未生效，因此弹窗不会展示。请选择套餐以继续。",
+    "viewPlans": "查看套餐",
+    "trialName": "免费试用",
+    "trialLength": "{{count}} 天",
+    "trialImpressions": "共 {{count}} 额度",
+    "trialEndsOn": "您的试用将于 {{date}} 结束。",
+    "trialEnded": "您的免费试用已结束，因此弹窗不再显示。请选择套餐以继续。",
+    "trialOnce": "每个店铺仅限一次。集成功能包含在付费套餐中。",
+    "quotaLowTrial": "试用额度已使用 {{percent}}%。用完后弹窗将停止；试用将于 {{date}} 结束。",
+    "quotaExhaustedTrial": "弹窗已暂停：试用额度已用完。请选择套餐以继续运行。",
+    "recommended": "推荐",
+    "billingPeriod": "计费周期",
+    "annualSavings": "约省 2 个月",
+    "annualNote": "按年计费。额度每月更新。",
+    "credits": {
+      "title": "额外额度",
+      "description": "额度在续期前用完了？添加一个额度包。额外额度永不过期，并在套餐的每月额度用完后使用。",
+      "remaining": "剩余 {{count}} 额外额度",
+      "added": "已添加 {{count}} 额外额度。弹窗将继续显示。",
+      "unavailablePlan": "按月付费套餐可购买额外额度。",
+      "unavailableAnnual": "Shopify 无法为年付套餐添加额外额度。请切换到月付套餐后购买。",
+      "packCredits": "{{count}} 额度",
+      "buy": "购买额外额度",
+      "confirmTitle": "购买 {{count}} 额外额度？",
+      "confirmAction": "以 {{price}} 购买",
+      "cancel": "取消",
+      "confirmBody": "{{price}} 将计入您下一期 Shopify 账单。{{count}} 额度会立即添加，永不过期，并在套餐的每月额度用完后使用。",
+      "failed": "购买未完成。请重试；不会重复收费。"
+    }
+  },
+  "help": {
+    "pageTitle": "帮助",
+    "pageDescription": "常见问题的快速解答。",
+    "search": "搜索问题",
+    "filterLabel": "按主题筛选",
+    "filters": {
+      "all": "全部",
+      "popups": "弹窗与 Companion",
+      "offers": "优惠与折扣",
+      "emails": "邮件与集成",
+      "billing": "套餐与账单"
+    },
+    "empty": "未找到快速解答。请查看完整的帮助中心。",
+    "readGuide": "阅读完整指南",
+    "helpCenter": {
+      "title": "Kairopop 帮助中心",
+      "description": "从设置到解读结果，每项功能都有分步指南。",
+      "visit": "访问帮助中心",
+      "gettingStarted": "入门指南"
+    },
+    "support": {
+      "title": "仍需要帮助？",
+      "description": "请提供您的店铺地址和活动编号，以便我们更快为您提供帮助。",
+      "contact": "联系支持团队"
+    },
+    "faq": {
+      "popupNotShowing": {
+        "question": "我的弹窗没有在店铺中显示",
+        "intro": "请按顺序检查以下各项：",
+        "checks": {
+          "embed": "已在线上主题中开启 Kairopop 应用嵌入（主题编辑器 → 应用嵌入）。",
+          "active": "活动处于启用状态，而非草稿或已暂停。",
+          "plan": "您还有剩余额度，且试用或套餐处于有效状态。请查看<b>{{subscription}}</b>。",
+          "page": "您正位于触发条件所需的页面，并符合定向条件（设备、国家/地区、时间安排、受众）。",
+          "seen": "您尚未关闭或使用过此弹窗。Kairopop 会暂时隐藏它，因此请在新的无痕窗口中测试。"
+        }
+      },
+      "fewOpportunities": {
+        "question": "为什么 Companion 显示的机会很少或没有？",
+        "answer": "订单较少的新店铺尚不会触发大多数规则。此时 Companion 会建议后续步骤和季节性活动，您也可以随时从目标开始。"
+      },
+      "numbersDiffer": {
+        "question": "为什么我的数据与 Shopify 分析不同？",
+        "answer": "Kairopop 统计弹窗展示次数，并且只将通过折扣码或购物车标记与弹窗关联的订单计入成果。Shopify 分析统计所有会话和订单。"
+      },
+      "duplicateWarning": {
+        "question": "为什么会提示已有活动使用了相同设置？",
+        "answer": "发布后同一个弹窗会运行两次。请改为打开或重新启用现有活动，或选择<b>{{publishAnyway}}</b>。"
+      },
+      "discountNotApplied": {
+        "question": "弹窗承诺了折扣，但顾客没有获得",
+        "answer": "在方案中选择一个折扣码，或在 Shopify 中设置自动折扣。对于赠品优惠，请在 Shopify 中创建“买 X 送 Y”自动折扣。"
+      },
+      "discountPermissions": {
+        "question": "折扣码无法加载或无法创建折扣",
+        "answer": "请从 Shopify 后台重新打开应用，并接受更新后的权限。"
+      },
+      "codeTaken": {
+        "question": "为什么我的折扣码已被使用？",
+        "answer": "折扣码在您的 Shopify 店铺中是唯一的，因此已有其他折扣在使用此代码。请选择其他代码。"
+      },
+      "emailsNotSyncing": {
+        "question": "邮件没有同步到我的邮件工具",
+        "answer": "集成需要付费套餐。请在<b>{{integrations}}</b>中确认集成已开启，并查看其卡片上的错误信息。如果 API 密钥被拒绝，请点击<b>{{reconnect}}</b>。只会发送连接之后收集的邮件。"
+      },
+      "emailsNotInShopify": {
+        "question": "邮件没有出现在 Shopify 客户中",
+        "answer": "如果<b>{{integrations}}</b>中的<b>{{shopifyCustomers}}</b>卡片显示<b>{{needsPermission}}</b>，请批准更新后的权限。待处理的邮件会自动添加。"
+      },
+      "credits": {
+        "question": "什么会消耗额度？",
+        "answer": "每次弹窗展示消耗 1 个额度，同一访客、同一活动每天最多计算一次。额度会在试用开始日每月对应的日期续期，未用完的额度不会结转。"
+      },
+      "outOfCredits": {
+        "question": "额度用完后会怎样？",
+        "answer": "弹窗会暂停，直到额度续期。如需继续展示，请在<b>{{subscription}}</b>中升级套餐或购买额外额度。不会自动扣费，您的活动、设置和已收集的邮件都会保留。"
+      }
+    }
+  },
+  "shell": {
+    "brand": {
+      "title": "Kairopop",
+      "subtitle": "Shopify Embedded Admin"
+    },
+    "account": {
+      "merchant": "商家",
+      "plan": "Starter 套餐",
+      "menu": "账户",
+      "settings": "设置",
+      "planMenu": "订阅套餐",
+      "billing": "账单",
+      "signOut": "退出登录",
+      "stub": "账户偏好将在此处打开。",
+      "stubBody": "套餐与账单控制将在后续阶段提供。",
+      "sections": {
+        "settings": "设置",
+        "plan": "订阅套餐",
+        "billing": "账单",
+        "activity": "近期活动"
+      }
+    }
+  },
+  "settings": {
+    "titleBar": "设置",
+    "headerTitle": "设置",
+    "headerDescription": "管理此店铺的应用语言、页面布局及其他偏好。",
+    "language": {
+      "title": "语言",
+      "description": "应用界面语言会为此店铺保存。日期和数字格式仍遵循 Shopify 管理后台的地区设置。",
+      "label": "应用语言",
+      "loading": "正在加载语言设置",
+      "saved": "语言已保存",
+      "saveFailed": "无法保存语言，请重试。"
+    },
+    "layout": {
+      "title": "页面布局",
+      "description": "选择 Companion 在宽屏上的位置。窄屏上各面板会纵向堆叠。",
+      "label": "Companion 位置",
+      "loading": "正在加载布局设置",
+      "saved": "布局已保存",
+      "saveFailed": "无法保存布局。请重试。",
+      "optionDefault": "默认",
+      "optionDefaultHelp": "主屏幕上 Companion 位于活动上方。工作流程和设置使用全宽。",
+      "optionLeft": "Companion 在左侧",
+      "optionLeftHelp": "工作时将 Companion 固定在左侧。",
+      "optionRight": "Companion 在右侧",
+      "optionRightHelp": "工作时将 Companion 固定在右侧。"
+    }
+  },
+  "companion": {
+    "header": {
+      "title": "Companion AI",
+      "subtitle": "分析您的店铺并为弹窗机会排定优先级。",
+      "neverScanned": "尚未扫描",
+      "updating": "更新中",
+      "justNow": "刚刚",
+      "minutesAgo_one": "{{count}} 分钟前",
+      "minutesAgo_other": "{{count}} 分钟前",
+      "hoursAgo_one": "{{count}} 小时前",
+      "hoursAgo_other": "{{count}} 小时前",
+      "daysAgo_one": "{{count}} 天前",
+      "daysAgo_other": "{{count}} 天前",
+      "readMore": "展开",
+      "readLess": "收起",
+      "suggestions": "建议",
+      "chat": "Chat"
+    },
+    "intro": {
+      "fallback": "扫描店铺以发现需求与优惠方案。",
+      "healthLabel": "健康评分",
+      "scanMeta": "扫描 · {{when}}"
+    },
+    "feed": {
+      "foundForYou": "为您发现的内容",
+      "findingsCount": " · {{count}}",
+      "sectionHint": "预分析完成 · 按优先级",
+      "refresh": "刷新",
+      "scanNow": "扫描店铺",
+      "emptyTitle": "暂无洞察",
+      "emptyBody": "尚未提取到信号。",
+      "quickPriority": "哪些机会优先级最高？",
+      "quickCart": "帮我挽回弃购购物车",
+      "quickGoal": "从目标开始创建活动",
+      "chatHint": "使用上方的 Chat 按钮进行详细对话。"
+    },
+    "chat": {
+      "you": "您",
+      "assistant": "Companion",
+      "greeting": "您好！我可以带您完成弹窗活动。我们先处理哪个机会？",
+      "signalSelectionMessage": "我们来处理「{{title}}」。",
+      "signalAssistant": "已打开「{{title}}」。证据在右侧 — 请审阅，或批准以查看匹配的优惠方案。",
+      "signalStatusAssistant": "已打开「{{title}}」。活动状态在右侧。",
+      "approveUser": "批准并显示优惠",
+      "approveAssistant": "{{need}}：{{count}} 个优惠方案已就绪。请选择一个继续。",
+      "offerSelectionMessage": "我想要「{{title}}」。",
+      "offerAssistant": "已选择「{{title}}」。方案已在右侧打开 — 发布前请审阅文案、触发条件和折扣。",
+      "goalUser": "从目标开始",
+      "goalAssistant": "应将哪个店铺目标映射到优惠？",
+      "goalMappedAssistant": "目标已映射到「{{need}}」。{{count}} 个优惠已就绪 — 请选择一个。",
+      "continueUser": "好的，继续。",
+      "continueAssistant": "很好。请在右侧审阅方案。准备好后，可在那里预览并发布。",
+      "quickOptions": "明白。请使用下方快捷选项之一，我们按步骤推进场景。",
+      "catalogEmpty": "暂无机会。请运行扫描，或从目标开始。",
+      "offersEmpty": "此机会暂无匹配的优惠方案。",
+      "goalsEmpty": "暂无可用的人工目标。",
+      "choiceGoal": "从目标开始",
+      "choiceAnother": "选择其他机会",
+      "choiceContinue": "是，继续",
+      "choiceRestart": "重新开始场景",
+      "scenarioLabel": "Chat 场景 · 互动式活动设置",
+      "restart": "重新开始",
+      "typingLabel": "Companion 正在输入",
+      "typing": "Companion 正在输入…",
+      "fieldLabel": "Companion 聊天",
+      "placeholder": "询问某个机会、选择目标，或描述您想要的活动…",
+      "send": "发送"
+    },
+    "composer": {
+      "placeholder": "向 Companion 提问…",
+      "send": "发送"
+    },
+    "signal": {
+      "review": "审阅",
+      "approveOffers": "批准与优惠",
+      "redesignOffers": "重新设计优惠",
+      "campaignDetail": "活动详情",
+      "hint": "提示",
+      "confidence": "置信度 {{percent}}%",
+      "confidenceShort": "置信度 {{percent}}%",
+      "confidenceTooltip": "Companion 对此建议的置信度分数。信号越清晰，置信度越高。",
+      "priority": "优先级 {{value}}",
+      "impact": {
+        "high": "影响高",
+        "medium": "影响中",
+        "low": "影响低"
+      },
+      "urgency": {
+        "high": "紧迫度高",
+        "medium": "紧迫度中",
+        "low": "紧迫度低"
+      },
+      "type": {
+        "cart_abandonment": "购物车弃购",
+        "conversion": "转化",
+        "aov": "平均订单金额",
+        "list_growth": "名单增长",
+        "low_stock": "库存不足",
+        "retention": "重复购买",
+        "margin": "利润率",
+        "campaign_status": "活动状态",
+        "seasonal": "季节"
+      },
+      "startExperiment": "以 A/B 测试试用"
+    }
+  },
+  "overview": {
+    "title": "活动",
+    "contentPanelTitle": "内容面板",
+    "welcome": "欢迎使用 {{name}}",
+    "defaultStoreName": "您的店铺",
+    "description": "选择目标。证据、优惠方案、预览和发布步骤将显示在此处。",
+    "newCampaign": "创建新活动",
+    "campaignsHeading": "现有活动",
+    "deleteDraft": "删除草稿",
+    "campaignsMeta": "{{count}} 条记录",
+    "pageRange": "{{start}}–{{end}} / {{total}}",
+    "emptyTitle": "暂无活动",
+    "emptyBody": "当 Companion 发现机会时，活动将显示在此处。",
+    "archivedEmpty": "没有已归档的活动。你归档的已暂停活动会显示在这里。",
+    "tabs": {
+      "current": "全部"
+    },
+    "searchPlaceholder": "按名称、#编号或折扣码搜索",
+    "noMatches": "没有符合搜索或筛选条件的活动。",
+    "filters": {
+      "category": "目标",
+      "discount": "折扣码",
+      "discountYes": "有折扣码",
+      "discountNo": "无折扣码",
+      "created": "创建时间",
+      "createdLastDays": "最近 {{count}} 天",
+      "stale": "已暂停时长",
+      "staleOlderThan": "{{count}}+ 天"
+    },
+    "sort": {
+      "updated_at": "最近更新",
+      "updated_atAsc": "最早的在前",
+      "updated_atDesc": "最新的在前",
+      "created_at": "创建时间",
+      "created_atAsc": "最早的在前",
+      "created_atDesc": "最新的在前",
+      "name": "名称",
+      "nameAsc": "A–Z",
+      "nameDesc": "Z–A",
+      "number": "编号",
+      "numberAsc": "从小到大",
+      "numberDesc": "从大到小"
+    },
+    "stale": {
+      "title": "已暂停 {{days}}+ 天的活动：{{count}}",
+      "body": "归档它们让列表保持整洁。结果会保留，随时可以恢复。",
+      "show": "查看",
+      "archiveAll": "全部归档（{{count}}）",
+      "confirmTitle": "归档已暂停的活动（{{count}}）？",
+      "confirmBody": "它们将从主列表中移除。结果和线索会保留；可在“已归档”标签中恢复。",
+      "archived": "已归档活动：{{count}}。"
+    }
+  },
+  "flow": {
+    "steps": {
+      "goal": "目标",
+      "evidence": "证据",
+      "offer": "优惠",
+      "plan": "方案",
+      "preview": "预览",
+      "publish": "发布"
+    },
+    "overview": {
+      "kicker": "新活动",
+      "title": "目标",
+      "description": "选择店铺目标。跳过证据 — 直接进入匹配的优惠。",
+      "goalsHeading": "目标",
+      "storeGoalsHeading": "店铺目标",
+      "strategicGoalsHeading": "战略",
+      "goalsMeta": "{{count}} 个选项",
+      "goalHelpShow": "这个目标是什么意思？",
+      "goalHelpHide": "隐藏说明"
+    },
+    "signal": {
+      "kicker": "证据审阅",
+      "statusKicker": "活动状态",
+      "reasons": "诊断原因",
+      "suggestion": "建议：",
+      "interpretation": "漏斗解读",
+      "funnel": "证据漏斗 / 分布",
+      "samples": "支持示例",
+      "samplesEmpty": "此信号暂无示例行。",
+      "statusHintHeading": "下一步",
+      "statusHintBody": "打开活动详情查看完整潜在客户列表，若漏斗表现较弱可重新设计。",
+      "openCampaignDetail": "前往活动详情",
+      "approve": "批准并显示优惠",
+      "redesign": "显示重新设计的优惠",
+      "updated": "更新：{{when}}",
+      "status": {
+        "active": "有效",
+        "paused": "已暂停",
+        "draft": "草稿",
+        "archived": "已归档"
+      }
+    },
+    "solutions": {
+      "kicker": "方案选择",
+      "title": "选择方案",
+      "description": "{{need}} 的标准优惠。请选择一个继续。",
+      "standard": "标准",
+      "gamified": "游戏化",
+      "creatingDraft": "正在根据此优惠创建草稿…"
+    },
+    "config": {
+      "kicker": "方案批准",
+      "title": "计划发布的内容",
+      "titleWithOffer": "“{{offer}}”的方案",
+      "description": "Companion 已预填字段。请确认或编辑 — 未经批准不会开始发布。",
+      "missingDraft": "未选择草稿。请选择一个优惠继续。",
+      "templateHeading": "弹窗模板",
+      "templateHint": "{{category}} 类别中有 {{count}} 个示例模板",
+      "selectTemplate": "选择模板",
+      "templateEmpty": "尚未选择模板",
+      "templateModalTitle": "选择模板",
+      "closeModal": "关闭",
+      "previewLabel": "预览",
+      "categoryFallback": "通用",
+      "gamifiedBody": "试试运气 — 您可能赢得大额折扣。",
+      "gamifiedDismiss": "不用了",
+      "templateApplied": "已为「{{name}}」应用模板。",
+      "savedAssistant": "已保存「{{title}}」的方案。预览已在右侧打开。",
+      "continuePreview": "继续预览",
+      "discountNone": "无折扣码",
+      "discountHint": "选择现有的 Shopify 折扣码，或新建一个。折扣的设置不会被更改。",
+      "moreInfo": "更多信息",
+      "ctaUrlPlaceholder": "/collections/gift-sets",
+      "ctaUrlHint": "按钮将顾客带往的页面；已选择的折扣码会在跳转时自动应用。留空则按钮显示折扣码；没有折扣码时仅关闭弹窗。",
+      "ctaUrlInvalid": "请输入店铺中的路径，例如 /products/… 或 /collections/…",
+      "ctaUrlPickProduct": "选择产品",
+      "ctaUrlPickCollection": "选择产品系列",
+      "ctaUrlPickError": "无法打开 Shopify 选择器，请手动输入路径。",
+      "setLinkHint": "选择你用 Shopify Bundles 创建的套装商品，或包含套装商品的系列。没有尺码或颜色选项的套装会直接加入购物车；否则顾客在套装页面上选择。所选折扣码会在跳转时自动应用。",
+      "setLinkMissing": "发布前请选择套装（商品或系列）。",
+      "setBundlesLink": "使用 Shopify Bundles 创建套装（免费）",
+      "privacy": {
+        "heading": "隐私链接",
+        "hint": "邮件同意复选框会链接到你的隐私页面。留空则使用你商店在 Shopify 中的隐私政策。如有单独的隐私或 GDPR 页面，请输入其地址。同意文字本身是固定的。",
+        "label": "隐私页面",
+        "placeholder": "/policies/privacy-policy 或 https://…",
+        "invalid": "请输入商店中的页面（/pages/…）或完整的 https:// 地址。",
+        "storePolicy": "商店隐私政策"
+      },
+      "discountError": "无法加载折扣码。如有需要，请使用 read_discounts 重新授权。",
+      "fields": {
+        "headline": "标题 / 主标题",
+        "cta": "CTA",
+        "incentive": "辅助文字",
+        "trigger": "触发条件",
+        "schedule": "日程",
+        "audience": "受众",
+        "size": "尺寸",
+        "position": "位置",
+        "color": "颜色",
+        "colorContainer": "容器",
+        "colorButton": "按钮",
+        "colorText": "文字",
+        "discount": "折扣码",
+        "ctaUrl": "按钮链接",
+        "setLink": "套装",
+        "threshold": "购物车门槛",
+        "gameSegments": "分区数量",
+        "display": "展示方式",
+        "teaser": "关闭后保留一个小标签"
+      },
+      "sizes": {
+        "small": "小",
+        "medium": "中",
+        "large": "大"
+      },
+      "positions": {
+        "top_left": "左上",
+        "top_center": "上中",
+        "top_right": "右上",
+        "center_left": "左中",
+        "center": "居中",
+        "center_right": "右中",
+        "bottom_left": "左下",
+        "bottom_center": "下中",
+        "bottom_right": "右下"
+      },
+      "triggers": {
+        "exit_intent_cart": "购物车退出意图",
+        "cart_idle_45s": "购物车空闲 45 秒",
+        "cart_page": "购物车页",
+        "return_visitor_cart": "回访 · 购物车",
+        "return_visitor": "回访访客",
+        "homepage_delay_8s": "首页 · 8 秒",
+        "homepage_delay_5s": "首页 · 5 秒",
+        "exit_intent": "退出意图",
+        "product_page": "商品页",
+        "cart_below_threshold": "购物车低于阈值",
+        "collection_page": "系列页"
+      },
+      "schedules": {
+        "always_on": "始终开启",
+        "business_hours": "营业时间",
+        "campaign_window": "活动期间"
+      },
+      "audiences": {
+        "all_visitors": "所有访客",
+        "new_visitors": "新访客",
+        "cart_holders": "有购物车者",
+        "returning": "回访访客"
+      },
+      "templateError": "无法加载此优惠的模板。",
+      "thresholdHint": "仅当购物车总额低于此金额时才会显示弹窗。Companion 根据您的平均订单金额给出了建议。",
+      "thresholdInvalid": "请输入大于零的金额。",
+      "amountPlaceholdersHint": "用 {remaining} 表示距门槛还差的金额，用 {threshold} 表示门槛本身。",
+      "giftSetupHint": "弹窗只负责告知赠品。要真正发放赠品，请在 Shopify 中创建一个以此金额为最低消费的自动“买 X 送 Y”折扣。",
+      "giftSetupLink": "打开 Shopify 折扣",
+      "incentiveHint": "会替换模板中的第一行说明文字。请保持简短，例如“免运费”。",
+      "discountRequiredWarning": "此弹窗承诺了折扣，但尚未选择折扣码。除非您在 Shopify 中设置了自动折扣，否则顾客无法获得折扣。",
+      "discountAutomaticTip": "此优惠通常更适合设置为 Shopify 自动折扣：顾客无需输入折扣码即可在购物车中看到降价。",
+      "gameSegmentsHint": "游戏显示的分区数量（3–10）。游戏结果始终是此弹窗的折扣码。",
+      "gameDiscountRequiredWarning": "游戏弹窗始终会发放所选的折扣码。发布前请选择一个折扣码。",
+      "newDiscount": {
+        "open": "创建新折扣",
+        "title": "新折扣",
+        "subtitle": "将在你的 Shopify 后台创建，并为此活动选中。",
+        "kind": "折扣类型",
+        "kinds": {
+          "percentage": "百分比折扣",
+          "fixed_amount": "固定金额",
+          "free_shipping": "免运费"
+        },
+        "percent": "百分比（%）",
+        "amount": "金额（{{currency}}）",
+        "code": "代码",
+        "codeHint": "字母、数字、连字符或下划线。顾客在结账时输入。",
+        "minimum": "最低订单金额（{{currency}}，可选）",
+        "endsAt": "结束日期（可选）",
+        "oncePerCustomer": "每位顾客限用一次",
+        "singleUse": "一次性代码（每个代码只能用一次）",
+        "cancel": "取消",
+        "create": "创建折扣",
+        "created": "已创建折扣 {{code}} 并为此活动选中。"
+      },
+      "uniqueCodes": {
+        "label": "为每位顾客生成专属代码",
+        "hint": "代码会逐个添加到此折扣，共享代码不会泄露到优惠券网站。订单通过代码归因到此活动。",
+        "paid": "专属代码属于付费套餐功能。",
+        "reusableWarning": "此折扣没有一次性使用限制，每个代码都可多次使用。若要每个代码只能用一次，请在此处勾选“一次性代码”创建折扣。"
+      },
+      "targeting": {
+        "heading": "定向",
+        "hint": "限定谁能看到此弹窗。留空的筛选条件适用于所有人。",
+        "devicesLabel": "设备",
+        "devices": {
+          "all": "所有设备",
+          "mobile": "仅手机",
+          "desktop": "仅桌面"
+        },
+        "countriesLabel": "国家/地区（两位字母代码）",
+        "countriesHint": "留空表示所有国家/地区。",
+        "countriesInvalid": "请使用逗号分隔的两位字母国家代码，例如 TR, DE, NL。",
+        "countryModes": {
+          "include": "仅这些国家/地区",
+          "exclude": "除这些国家/地区外"
+        },
+        "sourcesLabel": "流量来源",
+        "sources": {
+          "ai_assistant": "AI 助手（ChatGPT、Gemini…）",
+          "search": "搜索",
+          "social": "社交媒体",
+          "email": "邮件",
+          "paid": "付费广告",
+          "referral": "其他网站",
+          "direct": "直接访问"
+        },
+        "sourcesHint": "按本次访问的第一个页面判断。全部不勾选表示所有来源。",
+        "utmSource": "UTM 来源等于",
+        "utmCampaign": "UTM 活动等于",
+        "delay": "延迟（秒）",
+        "scroll": "滚动深度（%）",
+        "timingHint": "不填延迟则使用触发条件的时间。设置滚动深度后，弹窗会等顾客滚动到该位置。",
+        "startsOn": "开始日期",
+        "endsOn": "结束日期"
+      },
+      "holdout": {
+        "label": "对照组",
+        "hint": "一小部分符合条件的访客不会看到弹窗，以便 Kairopop 显示弹窗实际带来了多少订单。",
+        "options": {
+          "off": "关闭",
+          "5": "5%",
+          "10": "10%",
+          "20": "20%"
+        }
+      },
+      "secondStep": {
+        "heading": "两步表单",
+        "hint": "在邮箱之后再问一件事。访客可以跳过；邮箱已保存。",
+        "kinds": {
+          "off": "关闭",
+          "phone": "用于短信的手机号",
+          "question": "一个问题"
+        },
+        "questionLabel": "问题",
+        "questionPlaceholder": "例如：你想买什么？",
+        "optionsLabel": "答案",
+        "optionAria": "答案 {{n}}",
+        "optionRequired": "答案 {{n}}",
+        "optionOptional": "答案 {{n}}（可选）",
+        "optionsHint": "2–4 个简短答案。答案会保存在线索中并发送到你的邮件工具。",
+        "invalid": "请添加一个问题和至少两个答案，或关闭第二步。"
+      },
+      "displays": {
+        "modal": "弹窗",
+        "slide_in": "侧滑面板（角落）",
+        "bar_top": "顶部横幅",
+        "bar_bottom": "底部横幅",
+        "sheet": "底部面板"
+      },
+      "displayMobileHint": "选择弹窗在预览所示设备上的打开方式。",
+      "plan": {
+        "moreTriggers": "其他触发条件",
+        "fewerTriggers": "收起",
+        "everyone": "所有人可见",
+        "countriesExcluded": "排除 {{list}}",
+        "sourcesCount": "来源：{{n}}",
+        "delay": "延迟 {{seconds}} 秒",
+        "scroll": "滚动 {{percent}}%"
+      }
+    },
+    "preview": {
+      "kicker": "在线商店预览",
+      "description": "验证弹窗后，在在线商店上正式发布。",
+      "storefrontLabel": "在线商店预览",
+      "triggerLabel": "触发条件",
+      "summaryHeading": "优惠摘要",
+      "customize": "自定义",
+      "customizeSaved": "弹窗文案已更新 — 预览已刷新。",
+      "customizeModal": {
+        "title": "自定义弹窗",
+        "subtitle": "左侧为实时预览，右侧为详细设置。",
+        "previewLabel": "弹窗预览",
+        "cancel": "取消",
+        "save": "保存",
+        "invalidColor": "请使用有效的十六进制颜色，例如 #047857。",
+        "requiredField": "此字段不能为空。"
+      },
+      "complete": "保存草稿",
+      "publish": "发布",
+      "publishing": "发布中…",
+      "publishError": "无法发布此活动。",
+      "publishAssistant": "已发布「{{title}}」。若弹窗尚未出现，请检查 Theme App Embed。",
+      "completeAssistant": "草稿就绪：「{{title}}」。",
+      "summary": {
+        "format": "格式",
+        "incentive": "辅助文字",
+        "cta": "CTA",
+        "trigger": "触发条件",
+        "need": "需求",
+        "discount": "折扣",
+        "status": "状态",
+        "display": "展示方式"
+      },
+      "screenLabel": "预览画面",
+      "screenPopup": "弹窗",
+      "screenSuccess": "成功画面",
+      "screenStep2": "第 2 步",
+      "success": {
+        "couponTitle": "你的折扣已就绪！",
+        "couponBody": "结账时使用此优惠码，或立即使用后继续购物。",
+        "leadTitle": "谢谢，你已成功订阅！",
+        "leadBodyCode": "这是你的优惠码。立即使用，或复制后在结账时使用。",
+        "leadBody": "我们会把最好的优惠直接发到你的邮箱。",
+        "codeLabel": "优惠码",
+        "copy": "复制",
+        "copied": "已复制",
+        "apply": "使用折扣并继续购物",
+        "back": "继续购物",
+        "close": "关闭"
+      },
+      "step2": {
+        "phoneTitle": "也想收短信吗？",
+        "phoneBody": "留下号码，抢先获取上新和短信专享优惠。",
+        "phoneLabel": "手机号码",
+        "smsConsent": "我同意通过此号码接收 {{shop}} 的定期自动营销短信。同意并非购买条件。可能产生短信和流量费用。回复 STOP 退订。",
+        "questionTitle": "一个小问题",
+        "submit": "继续",
+        "skip": "不用了"
+      },
+      "deviceLabel": "预览设备",
+      "devices": {
+        "desktop": "桌面",
+        "mobile": "手机"
+      },
+      "emailConsent": "我同意接收 {{shop}} 关于优惠和新闻的电子邮件。我可以随时退订。",
+      "privacyLink": "隐私政策"
+    },
+    "result": {
+      "kicker": "已发布",
+      "title": "活动已上线",
+      "descriptionLive": "弹窗已激活。访客将根据触发条件看到弹窗。",
+      "descriptionEmbed": "活动已激活。请启用 Theme App Embed，以便在在线商店显示。",
+      "statusLabel": "状态",
+      "codeLabel": "代码",
+      "embedHint": "在主题编辑器中开启 Kairopop — 这是发布的最后一步，不是单独的设置向导。",
+      "openThemeEditor": "打开主题编辑器",
+      "done": "完成",
+      "stepsAria": "发布步骤",
+      "success": "活动已成功创建。祝顺利！",
+      "steps": {
+        "validate": {
+          "title": "正在验证配置",
+          "detail": "正在检查标题、CTA 和触发条件"
+        },
+        "assets": {
+          "title": "正在准备素材",
+          "detail": "正在编译弹窗素材"
+        },
+        "rules": {
+          "title": "正在写入受众规则",
+          "detail": "正在保存受众和时间安排"
+        },
+        "sync": {
+          "title": "正在同步到 Shopify",
+          "detail": "正在将活动发送到商店"
+        },
+        "activate": {
+          "title": "正在激活活动",
+          "detail": "正在将活动标为就绪"
+        },
+        "done": {
+          "title": "发布完成",
+          "detail": "活动已准备好展示"
+        }
+      }
+    },
+    "detail": {
+      "kicker": "活动",
+      "description": "从在线商店弹窗收集的潜在客户，以及展示 / 关闭漏斗。",
+      "status": "状态",
+      "trigger": "触发条件",
+      "funnelHeading": "转化漏斗",
+      "settingsHeading": "弹窗设置",
+      "viewSettings": "查看全部设置",
+      "design": "设计",
+      "stats": {
+        "shown": "展示",
+        "dismissed": "关闭",
+        "leads": "潜在客户",
+        "clicks": "点击",
+        "orders": "订单",
+        "cvr": "潜客转化率",
+        "secondStep": "第二步",
+        "secondStepValue": "{{completed}}（{{rate}}%）",
+        "uniqueCodes": "专属优惠码",
+        "uniqueCodesValue": "已发放 {{issued}} · 已使用 {{redeemed}} · 剩余 {{available}}"
+      },
+      "leadsHeading": "收集的邮箱",
+      "leadsMeta": "{{count}} 条记录",
+      "leadsEmpty": "暂无潜在客户。访客提交弹窗后，邮箱将显示在此处。",
+      "exportLeads": "下载 Excel",
+      "col": {
+        "email": "邮箱",
+        "source": "来源",
+        "created": "收集时间",
+        "secondStep": "电话 / 答案"
+      },
+      "pause": "暂停活动",
+      "resume": "恢复活动",
+      "actionError": "无法更新活动状态。",
+      "pausedAssistant": "已暂停「{{title}}」。将不再在在线商店显示。",
+      "resumedAssistant": "已恢复「{{title}}」。已在在线商店重新激活。",
+      "rename": "重命名",
+      "renameLabel": "活动名称",
+      "renameSave": "保存",
+      "renameCancel": "取消",
+      "archive": "归档",
+      "unarchive": "恢复",
+      "archiveHint": "请先暂停活动再归档。",
+      "archivedNotice": "此活动已归档。结果会保留；恢复后可继续。",
+      "archivedAssistant": "已归档“{{title}}”。可在已归档活动中找到。",
+      "unarchivedAssistant": "已将“{{title}}”恢复为暂停状态。继续后会再次在店铺中显示。",
+      "copy": "复制",
+      "copiedAssistant": "已创建草稿副本“{{title}}”。调整后即可发布。"
+    },
+    "duplicate": {
+      "title": "#{{number}}“{{name}}”已使用这些设置（{{status}}）。",
+      "body": "发布此活动会让同一个弹窗运行两次。你可以改用现有活动。",
+      "reactivate": "重新启用 #{{number}}",
+      "open": "打开 #{{number}}",
+      "publishAnyway": "仍然发布"
+    },
+    "experiment": {
+      "started": "“{{title}}”的 A/B 测试：选择一个新版本，它将与正在运行的活动平分流量。",
+      "heading": "A/B 测试",
+      "arms": {
+        "control": "原版本",
+        "challenger": "新版本"
+      },
+      "thisCampaign": "此活动",
+      "armMeta": "{{shown}} 次展示中 {{conversions}} 次",
+      "kept": "已保留{{arm}}，另一个版本已暂停。",
+      "stopped": "测试已停止，新版本已暂停。",
+      "winner": "{{arm}}领先 {{lift}}。保留它将暂停另一个版本。",
+      "noDifference": "{{days}} 天后没有明显差异，可保留任一版本。",
+      "collecting": "正在收集数据：每个版本 {{target}} 次展示中已有 {{shown}} 次。",
+      "metrics": {
+        "leads": "邮箱注册率",
+        "engagement": "互动率",
+        "orders": "下单率"
+      },
+      "keepChallenger": "保留新版本",
+      "keepControl": "保留原版本",
+      "stop": "停止测试",
+      "publishNote": "发布将开始 A/B 测试：此版本与正在运行的活动按 50/50 平分流量。"
+    },
+    "lift": {
+      "heading": "增量（额外订单）",
+      "groups": {
+        "exposed": "看到弹窗",
+        "holdout": "对照组"
+      },
+      "groupMeta": "{{visitors}} 位访客中有 {{ordering}} 位下单",
+      "off": "增量衡量已关闭。在活动设置中开启对照组，即可查看此弹窗实际带来多少额外订单。（A/B 测试中的活动不衡量。）",
+      "collecting": "正在收集数据：对照组 {{target}} 位访客中已有 {{visitors}} 位（{{percent}}% 的符合条件访客不会看到弹窗）。",
+      "positive": "此弹窗带来约 {{orders}} 笔额外订单（≈ {{revenue}}）：下单访客比对照组多 {{points}} 个百分点。",
+      "negative": "看到弹窗的访客下单比对照组少（{{points}} 个百分点）。试试其他优惠。",
+      "unclear": "暂无明确效果：差异在 {{low}} 到 {{high}} 个百分点之间。",
+      "share": "对照组 {{percent}}%"
+    }
+  },
+  "integrations": {
+    "pageTitle": "集成",
+    "pageDescription": "将弹窗收集的新邮箱发送到您已在使用的营销工具。",
+    "lockedTitle": "集成仅限付费方案",
+    "lockedBody": "升级后即可连接 Klaviyo、Brevo、ActiveCampaign 或 Mailchimp。在此之前，弹窗收集的邮箱会保留在本应用中。",
+    "upgrade": "查看方案",
+    "new": "新建",
+    "emptyTitle": "暂无集成",
+    "emptyBody": "连接营销工具后，它会显示在这里。",
+    "modalTitle": "新建集成",
+    "modalTitleUpdate": "更新 API 密钥",
+    "provider": "服务商",
+    "cancel": "取消",
+    "apiKey": "API 密钥",
+    "apiUrl": "API URL",
+    "verify": "测试连接",
+    "list": "列表",
+    "save": "保存",
+    "enabled": "已开启",
+    "disabled": "已关闭",
+    "notConnected": "未连接",
+    "turnOff": "关闭",
+    "turnOn": "开启",
+    "disconnect": "断开连接",
+    "reconnect": "更新密钥",
+    "providers": {
+      "klaviyo": "Klaviyo",
+      "brevo": "Brevo",
+      "activecampaign": "ActiveCampaign",
+      "mailchimp": "Mailchimp"
+    },
+    "failureKind": {
+      "temporary": "服务商暂时出错",
+      "rate_limited": "请求频率受限",
+      "auth": "API 密钥被拒绝",
+      "validation": "联系人被拒绝",
+      "provider_error": "服务商出现意外错误"
+    },
+    "shopifyCustomers": {
+      "title": "Shopify 客户",
+      "description": "弹窗收集的每个邮箱都会带着邮件营销同意和“kairopop”标签添加到你的 Shopify 客户中。所有套餐均包含。",
+      "active": "已启用",
+      "needsPermission": "需要权限",
+      "permissionTitle": "批准客户访问权限",
+      "permissionBody": "Kairopop 需要权限才能添加客户。请从 Shopify 后台重新打开应用并批准更新后的权限。在此期间收集的邮箱会被保留，之后再添加。",
+      "stats": "已添加 {{sent}} · 等待中 {{pending}} · 失败 {{failed}}",
+      "lastSynced": "最近添加 {{date}}",
+      "lastError": "最近错误：{{error}}"
+    }
+  },
+  "amounts": {
+    "remaining": "一点",
+    "threshold": "目标金额"
+  },
+  "assistants": {
+    "title": "AI 助手",
+    "description": "让 ChatGPT、Claude、Gemini、Cursor 或你自己的智能体读取 Companion 诊断、创建活动草稿并获取结果。Shopify Sidekick 无需设置即可使用。",
+    "serverUrl": "MCP 服务器 URL",
+    "serverUrlHelp": "在你的助手中将此 URL 添加为连接器。你会在 Kairopop 中批准连接。",
+    "copy": "复制",
+    "copied": "已复制",
+    "createToken": "创建 API 令牌",
+    "empty": "尚未连接任何助手。",
+    "kindAssistant": "助手",
+    "kindToken": "API 令牌",
+    "scopeRead": "只读",
+    "scopeWrite": "读写",
+    "lastUsed": "上次使用 {{date}}",
+    "neverUsed": "尚未使用",
+    "revoke": "撤销",
+    "unnamedAssistant": "AI 助手",
+    "createTitle": "创建 API 令牌",
+    "create": "创建",
+    "done": "完成",
+    "tokenName": "名称",
+    "tokenNamePlaceholder": "例如：我们的营销智能体",
+    "allowWrite": "允许创建、发布和暂停活动",
+    "allowWriteHelp": "没有此权限时，助手只能读取信号、优惠和结果。",
+    "tokenOnce": "请立即复制此令牌，之后不会再显示。",
+    "token": "API 令牌",
+    "tokenUsage": "以“Authorization: Bearer <token>”发送到 MCP 服务器或 /api/v1/agent/tools。",
+    "consent": {
+      "title": "将 {{client}} 连接到 Kairopop",
+      "body": "{{client}} 请求访问 {{shop}} 的 Kairopop。",
+      "read": "读取店铺信号、优惠、活动和结果",
+      "write": "创建、发布和暂停活动",
+      "redirect": "回复后你将返回 {{host}}。",
+      "approve": "允许",
+      "deny": "拒绝",
+      "backToApp": "返回 Kairopop"
+    }
+  }
+}

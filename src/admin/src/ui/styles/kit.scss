@@ -1,0 +1,687 @@
+/**
+ * The admin's own small component kit (admin/src/ui/kit), drawn in wp-admin's
+ * own styles: .button / .button-primary, forms.css fields, .notice banners and
+ * WooCommerce order-status badges.
+ */
+
+// Button (.button, .button-primary)
+.kairopop-btn {
+	align-items: center;
+	background: #f6f7f7;
+	border: 1px solid #2271b1;
+	border-radius: 3px;
+	box-shadow: none;
+	color: #2271b1;
+	cursor: pointer;
+	display: inline-flex;
+	font-size: 13px;
+	font-weight: 400;
+	gap: 4px;
+	justify-content: center;
+	line-height: 28px;
+	min-height: 30px;
+	padding: 0 10px;
+	position: relative;
+	text-decoration: none;
+	white-space: nowrap;
+
+	&:hover {
+		background: #f0f0f1;
+		border-color: #0a4b78;
+		color: #0a4b78;
+	}
+
+	&:active {
+		background: #f0f0f1;
+		border-color: #8c8f94;
+		box-shadow: inset 0 2px 5px -3px rgba(0, 0, 0, 0.5);
+		color: #1d2327;
+	}
+
+	&:focus-visible {
+		border-color: #3582c4;
+		box-shadow: 0 0 0 1px #3582c4;
+		outline: 2px solid transparent;
+	}
+
+	&:disabled,
+	&[aria-disabled="true"] {
+		background: #f6f7f7;
+		border-color: #dcdcde;
+		box-shadow: none;
+		color: #a7aaad;
+		cursor: default;
+	}
+
+	svg {
+		fill: currentColor;
+		flex-shrink: 0;
+		height: 20px;
+		margin-block: -2px;
+		width: 20px;
+	}
+}
+
+.kairopop-btn--slim {
+	font-size: 11px;
+	line-height: 24px;
+	min-height: 26px;
+	padding: 0 8px;
+}
+
+.kairopop-btn--large {
+	line-height: 30px;
+	min-height: 32px;
+	padding: 0 12px;
+}
+
+.kairopop-btn--full {
+	width: 100%;
+}
+
+.kairopop-btn--icon-only {
+	padding-inline: 4px;
+}
+
+.kairopop-btn--primary {
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+
+	&:hover,
+	&:active {
+		background: #135e96;
+		border-color: #135e96;
+		box-shadow: none;
+		color: #fff;
+	}
+
+	&:focus-visible {
+		box-shadow: 0 0 0 1px #fff, 0 0 0 3px #2271b1;
+	}
+}
+
+.kairopop-btn--critical.kairopop-btn--primary {
+	background: #d63638;
+	border-color: #d63638;
+
+	&:hover {
+		background: #b32d2e;
+		border-color: #b32d2e;
+	}
+}
+
+.kairopop-btn--critical:not(.kairopop-btn--primary) {
+	border-color: #b32d2e;
+	color: #b32d2e;
+}
+
+.kairopop-btn--primary:disabled,
+.kairopop-btn--primary[aria-disabled="true"] {
+	background: #f6f7f7;
+	border-color: #dcdcde;
+	color: #a7aaad;
+}
+
+// Link-style buttons (.button-link)
+.kairopop-btn--plain,
+.kairopop-btn--tertiary {
+	background: transparent;
+	border-color: transparent;
+	box-shadow: none;
+	color: var(--kairopop-link);
+
+	&:hover,
+	&:active {
+		background: transparent;
+		border-color: transparent;
+		box-shadow: none;
+		color: #135e96;
+	}
+}
+
+.kairopop-btn--plain {
+	line-height: inherit;
+	min-height: 0;
+	padding: 0;
+
+	&:hover {
+		text-decoration: underline;
+	}
+
+	&:disabled {
+		background: transparent;
+	}
+}
+
+.kairopop-btn--plain.kairopop-btn--critical {
+	color: #b32d2e;
+}
+
+.kairopop-btn.is-pressed {
+	background: #f0f0f1;
+	border-color: #8c8f94;
+	box-shadow: inset 0 2px 5px -3px rgba(0, 0, 0, 0.5);
+	color: #1d2327;
+}
+
+.kairopop-btn.is-loading {
+	color: transparent;
+
+	.kairopop-spinner {
+		inset: 0;
+		margin: auto;
+		position: absolute;
+	}
+}
+
+// Spinner
+.kairopop-spinner {
+	animation: kairopop-spin 0.6s linear infinite;
+	border: 2px solid currentColor;
+	border-inline-end-color: transparent;
+	border-radius: 50%;
+	color: #616161;
+	display: inline-block;
+	flex-shrink: 0;
+	height: 16px;
+	width: 16px;
+}
+
+.kairopop-btn--primary .kairopop-spinner {
+	color: #fff;
+}
+
+.kairopop-spinner--large {
+	height: 32px;
+	width: 32px;
+}
+
+@keyframes kairopop-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+// Badge (WooCommerce order-status labels)
+.kairopop-badge {
+	align-items: center;
+	background: #e5e5e5;
+	border-radius: 4px;
+	color: #454545;
+	display: inline-flex;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 16px;
+	padding: 2px 8px;
+	white-space: nowrap;
+}
+
+.kairopop-badge--small {
+	font-size: 11px;
+	padding: 0 6px;
+}
+
+.kairopop-badge--info {
+	background: #c8d7e1;
+	color: #2e4453;
+}
+
+.kairopop-badge--success {
+	background: #c6e1c6;
+	color: #2c4700;
+}
+
+.kairopop-badge--warning,
+.kairopop-badge--attention {
+	background: #f8dda7;
+	color: #573b00;
+}
+
+.kairopop-badge--critical {
+	background: #eba3a3;
+	color: #570000;
+}
+
+// Banner (.notice)
+.kairopop-banner {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-inline-start: 4px solid #72aee6;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	display: flex;
+	gap: 8px;
+	padding: 4px 12px;
+	position: relative;
+}
+
+.kairopop-banner--success {
+	border-inline-start-color: #00a32a;
+}
+
+.kairopop-banner--warning {
+	border-inline-start-color: #dba617;
+}
+
+.kairopop-banner--critical {
+	border-inline-start-color: #d63638;
+}
+
+.kairopop-banner__icon {
+	display: none;
+}
+
+.kairopop-banner__body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 8px;
+	justify-content: center;
+	min-width: 0;
+	padding-block: 4px;
+	padding-inline-end: 24px;
+
+	p {
+		margin: 0;
+	}
+}
+
+.kairopop-banner__title {
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0;
+}
+
+.kairopop-banner__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.kairopop-banner__dismiss {
+	inset-inline-end: 8px;
+	position: absolute;
+	top: 8px;
+}
+
+// Text field
+.kairopop-field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.kairopop-field__label {
+	color: #1d2327;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+// forms.css
+.kairopop-field__input {
+	background-color: #fff;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	color: #2c3338;
+	font-size: 14px;
+	line-height: 2;
+	min-height: 30px;
+	padding: 0 8px;
+	width: 100%;
+
+	&::placeholder {
+		color: #646970;
+	}
+
+	&:focus {
+		border-color: #2271b1;
+		box-shadow: 0 0 0 1px #2271b1;
+		outline: 2px solid transparent;
+	}
+
+	&:disabled {
+		background: #f6f7f7;
+		border-color: #dcdcde;
+		color: #a7aaad;
+	}
+}
+
+.kairopop-field__help {
+	color: #646970;
+	font-size: 13px;
+	margin: 0;
+}
+
+.kairopop-field__error {
+	color: #d63638;
+	font-size: 12px;
+	margin: 0;
+}
+
+// Tooltip
+.kairopop-tooltip {
+	display: inline-flex;
+	position: relative;
+}
+
+.kairopop-tooltip__bubble {
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 4px 6px -2px rgba(26, 26, 26, 0.2), 0 0 0 1px rgba(0, 0, 0, 0.08);
+	color: #303030;
+	font-size: 12px;
+	font-weight: 450;
+	inset-inline-end: 0;
+	line-height: 16px;
+	max-width: 260px;
+	padding: 6px 8px;
+	position: absolute;
+	text-align: start;
+	text-decoration: none;
+	top: calc(100% + 6px);
+	white-space: normal;
+	width: max-content;
+	z-index: 30;
+}
+
+// Popover (filter and sort menus)
+.kairopop-popover .components-popover__content {
+	border-radius: 2px;
+	box-shadow: 0 4px 6px -2px rgba(26, 26, 26, 0.2), 0 0 0 1px rgba(0, 0, 0, 0.08);
+	font-family: var(--popups-font, sans-serif);
+	outline: none;
+}
+
+.kairopop-choices {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 200px;
+	padding: 8px;
+}
+
+.kairopop-choices__title {
+	color: #616161;
+	font-size: 12px;
+	font-weight: 550;
+	margin: 0 4px 4px;
+}
+
+.kairopop-choice {
+	align-items: center;
+	border-radius: 2px;
+	cursor: pointer;
+	display: flex;
+	font-size: 13px;
+	gap: 8px;
+	padding: 6px 8px;
+
+	&:hover {
+		background: #f0f0f1;
+	}
+
+	input[type="radio"] {
+		margin: 0;
+	}
+}
+
+// Modal
+.kairopop-modal.components-modal__frame {
+	font-family: var(--popups-font, sans-serif);
+	max-width: 620px;
+}
+
+// WordPress positions the header absolutely over a 72px content margin; the
+// content margin is dropped below, so the header joins the flow instead (sticky
+// keeps it on top while the body scrolls). Without this the first lines of the
+// body slide under the title.
+.kairopop-modal .components-modal__header {
+	background: #fff;
+	border-bottom: 1px solid #e3e3e3;
+	height: auto;
+	padding: 12px 16px;
+	position: sticky;
+}
+
+.kairopop-modal .components-modal__header-heading {
+	font-size: 14px;
+	font-weight: 650;
+}
+
+.kairopop-modal .components-modal__content {
+	margin-top: 0;
+	padding: 0;
+}
+
+.kairopop-modal__body {
+	font-size: 13px;
+	padding: 16px;
+
+	p {
+		margin: 0;
+	}
+}
+
+.kairopop-modal__footer {
+	border-top: 1px solid #e3e3e3;
+	display: flex;
+	gap: 8px;
+	justify-content: flex-end;
+	padding: 12px 16px;
+}
+
+.kairopop-tooltip__trigger {
+	background: none;
+	border: 0;
+	color: inherit;
+	cursor: help;
+	font: inherit;
+	padding: 0;
+	text-decoration: inherit;
+	text-underline-offset: inherit;
+
+	&:focus-visible {
+		outline: 2px solid var(--kairopop-focus);
+		outline-offset: 1px;
+	}
+}
+
+// Field row: prefix icon, input, joined button (Copy)
+.kairopop-field__row {
+	align-items: center;
+	display: flex;
+	gap: 8px;
+	position: relative;
+
+	.kairopop-field__input {
+		flex: 1 1 auto;
+		min-width: 0;
+	}
+}
+
+.kairopop-field__prefix {
+	color: #8a8a8a;
+	display: inline-flex;
+	inset-inline-start: 8px;
+	pointer-events: none;
+	position: absolute;
+
+	svg {
+		fill: currentColor;
+	}
+
+	+ .kairopop-field__input {
+		padding-inline-start: 34px;
+	}
+}
+
+.kairopop-field__input[readonly] {
+	background-color: #f0f0f1;
+}
+
+// .wp-core-ui raises specificity over wp-admin's `select:disabled { background: … }`
+// shorthand, which resets the repeat; `.wp-core-ui select:disabled` then puts the
+// arrow back, tiled across the box (dialogs sit outside .kairopop-app).
+.kairopop-field__select,
+.wp-core-ui .kairopop-field__select {
+	appearance: none;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Cpath fill='%23555' d='M5 6l5 5 5-5 2 1-7 7-7-7 2-1z'/%3E%3C/svg%3E");
+	background-position: right 5px top 55%;
+	background-repeat: no-repeat;
+	background-size: 16px 16px;
+	border-radius: 3px;
+	cursor: pointer;
+	max-width: none;
+	padding-inline-end: 24px;
+}
+
+// Checkbox with label and help
+.kairopop-checkbox {
+	align-items: flex-start;
+	display: flex;
+	gap: 8px;
+
+	input[type="checkbox"] {
+		margin: 2px 0 0;
+	}
+
+	label {
+		color: #1d2327;
+		font-size: 13px;
+	}
+}
+
+// Layout (Polaris BlockStack / InlineStack / Card / Text)
+.kairopop-block {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	min-width: 0;
+	padding: 0;
+}
+
+.kairopop-inline {
+	display: flex;
+	min-width: 0;
+}
+
+.kairopop-card {
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: var(--kairopop-shadow-card);
+	box-sizing: border-box;
+	overflow: hidden;
+	padding: 16px;
+}
+
+.kairopop-card--flush {
+	padding: 0;
+}
+
+.kairopop-text {
+	color: #303030;
+	font-size: 13px;
+	line-height: 20px;
+	margin: 0;
+}
+
+.kairopop-text--headingXl {
+	font-size: 24px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 32px;
+}
+
+.kairopop-text--headingLg {
+	font-size: 20px;
+	font-weight: 650;
+	letter-spacing: -0.02em;
+	line-height: 24px;
+}
+
+.kairopop-text--headingMd {
+	font-size: 14px;
+	font-weight: 650;
+	line-height: 20px;
+}
+
+.kairopop-text--bodySm {
+	font-size: 12px;
+	line-height: 16px;
+}
+
+.kairopop-text--semibold {
+	font-weight: 650;
+}
+
+.kairopop-text--subdued {
+	color: #616161;
+}
+
+.kairopop-text--critical {
+	color: #8e0b21;
+}
+
+.kairopop-text--success {
+	color: #014b40;
+}
+
+.kairopop-divider {
+	border: 0;
+	border-block-start: 1px solid #ebebeb;
+	margin: 0;
+}
+
+.kairopop-progress {
+	background: #e3e3e3;
+	border-radius: 9999px;
+	height: 8px;
+	overflow: hidden;
+
+	span {
+		background: #2271b1;
+		border-radius: inherit;
+		display: block;
+		height: 100%;
+	}
+}
+
+.kairopop-progress--critical span {
+	background: #d63638;
+}
+
+// Segmented buttons (billing period): joined .button's
+.kairopop-button-group {
+	display: inline-flex;
+
+	.kairopop-btn {
+		border-radius: 0;
+		margin-inline-start: -1px;
+	}
+
+	.kairopop-btn:first-child {
+		border-radius: 3px 0 0 3px;
+		margin-inline-start: 0;
+	}
+
+	.kairopop-btn:last-child {
+		border-radius: 0 3px 3px 0;
+	}
+}
+
+// Inline link (Polaris Link without underline)
+.kairopop-link {
+	color: var(--kairopop-link);
+	font-size: 13px;
+	text-decoration: none;
+
+	&:hover {
+		text-decoration: underline;
+	}
+}
+
+// wp-admin's forms.css makes selects 40px; fields stay at its 30px input height.
+.kairopop-app .kairopop-field__input {
+	line-height: 2;
+	min-height: 30px;
+}

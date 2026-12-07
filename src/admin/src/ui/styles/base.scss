@@ -1,0 +1,21 @@
+/**
+ * wp-admin styles bare p and headings (13px, 1em margins, #1d2327). Inside the
+ * app they start blank, as Polaris's Text leaves them in the Shopify app.
+ * Imported before the copied panel styles: same specificity, so their class
+ * rules still win.
+ */
+.kairopop-app :where(p, h1, h2, h3, h4) {
+	color: inherit;
+	font-size: inherit;
+	font-weight: inherit;
+	line-height: inherit;
+	margin: 0;
+}
+
+.kairopop-app :where(h1, h2, h3, h4) {
+	font-weight: 650;
+}
+
+.kairopop-app :where(button, input, select, textarea) {
+	font: inherit;
+}

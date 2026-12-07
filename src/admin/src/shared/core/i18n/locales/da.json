@@ -1,0 +1,1017 @@
+{
+  "app": {
+    "title": "Kairopop"
+  },
+  "nav": {
+    "home": "Hjem",
+    "settings": "Indstillinger",
+    "subscription": "Abonnement",
+    "integrations": "Integrations",
+    "help": "Hjælp"
+  },
+  "common": {
+    "back": "Tilbage",
+    "loading": "Indlæser",
+    "retry": "Prøv igen"
+  },
+  "errors": {
+    "requestFailed": "Forespørgsel mislykkedes.",
+    "invalidRequest": "Ugyldig opfordring",
+    "httpStatus": "{{prefix}} med status {{status}}",
+    "shopify502": "Shopify-forbindelsen mislykkedes (502). Opdater appen, og prøv igen. Hvis problemet fortsætter, skal du godkende butikken igen.",
+    "tunnel530": "Udviklingstunnelen er offline (HTTP 530). Genstart Shopify-appudviklingssessionen, og åbn den seneste eksempelwebadresse.",
+    "generic": "Noget gik galt. Prøv venligst igen.",
+    "store": {
+      "not_found": "Butik ikke fundet",
+      "invalid_locale": "Ikke-understøttet sprogindstilling.",
+      "reauth_required": "Butiksgodkendelse er påkrævet. Godkend appen igen.",
+      "scope_missing": "Godkend den nye rabattilladelse: Åbn appen igen fra Shopify, og accepter de opdaterede tilladelser."
+    },
+    "billing": {
+      "integrations_locked": "Integrationer er tilgængelige på en betalt plan."
+    },
+    "integrations": {
+      "verify_failed": "Kunne ikke oprette forbindelse. Tjek API-nøglen, og prøv igen.",
+      "unknown_destination": "Vælg en liste fra den forbundne konto.",
+      "not_found": "Den integration er ikke forbundet.",
+      "unknown_provider": "Ukendt integration.",
+      "missing_api_url": "ActiveCampaign kræver en API-URL."
+    },
+    "campaign": {
+      "threshold_required": "Angiv en kurvgrænse, før du udgiver kampagnen.",
+      "invalid_threshold": "Kurvgrænsen skal være et positivt beløb.",
+      "invalid_cta_url": "Knaplinket skal være en sti i din butik.",
+      "invalid_privacy_url": "Linket til privatlivspolitikken skal være en side i din butik eller en https://-adresse.",
+      "set_requires_link": "Sættilbud kræver et link til sættet: vælg sætproduktet eller en kollektion, før du udgiver.",
+      "discount_not_allowed": "Dette tilbud bruger ikke en rabatkode. Fjern koden, og prøv igen.",
+      "create_failed": "Der kunne ikke oprettes en kladde til dette tilbud. Prøv igen; kontakt support, hvis det bliver ved.",
+      "invalid_trigger": "Denne plan bruger en visningsudløser, som appen ikke understøtter. Vælg en anden udløser, og gem igen.",
+      "invalid_schedule": "Den valgte tidsplan understøttes ikke. Vælg en anden.",
+      "invalid_audience": "Den valgte målgruppe understøttes ikke. Vælg en anden.",
+      "invalid_size": "Den valgte popup-størrelse understøttes ikke.",
+      "invalid_position": "Den valgte popup-placering understøttes ikke.",
+      "invalid_color": "En af farverne er ikke en gyldig hex-kode (f.eks. #047857).",
+      "unknown_offer": "Dette tilbud findes ikke længere. Vælg et andet.",
+      "unsupported_format": "Dette tilbuds format kan endnu ikke bruges i en kampagne.",
+      "unknown_template": "Denne skabelon er ikke tilgængelig. Vælg en anden.",
+      "unknown_design": "Denne skabelon kan ikke bruges med dette tilbud. Vælg en anden.",
+      "not_draft": "Kun kampagnekladder kan redigeres.",
+      "not_publishable": "Kun kladder eller sat-på-pause-kampagner kan udgives.",
+      "game_requires_discount": "Spilpopups kræver en rabatkode. Vælg en, før du udgiver.",
+      "invalid_game_segments": "Antallet af felter skal være mellem 3 og 10.",
+      "not_paused": "Kun kampagner på pause kan arkiveres. Sæt kampagnen på pause først.",
+      "not_archived": "Kun arkiverede kampagner kan gendannes.",
+      "name_required": "Angiv et kampagnenavn.",
+      "duplicate": "Der findes allerede en kampagne med de samme indstillinger (#{{number}}).",
+      "unique_codes_need_discount": "Unikke koder kræver en rabat. Vælg eller opret en først.",
+      "unique_codes_plan": "Unikke koder er med i betalte abonnementer. Opgrader eller slå dem fra for at udgive.",
+      "invalid_unique_codes": "Indstillingen for unikke koder skal være til eller fra.",
+      "ab_tests_plan": "A/B-tests er med i betalte abonnementer.",
+      "experiment_control_inactive": "Sammenligningskampagnen er ikke længere aktiv. Udgiv den igen, eller opret en almindelig kampagne.",
+      "experiment_running": "Denne kampagne er allerede i en A/B-test. Afslut den test først.",
+      "experiment_not_found": "Denne A/B-test findes ikke længere.",
+      "experiment_ended": "Denne A/B-test er allerede afsluttet.",
+      "experiment_invalid_arm": "Vælg, hvilken version der skal beholdes.",
+      "invalid_targeting": "En målretningsindstilling er ugyldig. Tjek {{field}}, og prøv igen.",
+      "invalid_second_step": "Tjek andet trin: et spørgsmål og 2–4 svar.",
+      "invalid_display": "Denne visning understøttes ikke. Vælg en anden.",
+      "game_display_unsupported": "Spil-popups kan ikke vises som en bjælke. Vælg popup eller slide-in.",
+      "invalid_teaser": "Faneindstillingen skal være til eller fra."
+    },
+    "discount": {
+      "invalid_code": "Brug 3–40 bogstaver, tal, bindestreger eller understreger.",
+      "invalid_value": "Angiv en værdi over 0 (højst 100 for procent).",
+      "code_taken": "Den kode bruges allerede af en anden rabat. Vælg en anden.",
+      "rejected": "Shopify accepterede ikke rabatten: {{message}}"
+    },
+    "agent": {
+      "request_expired": "Denne forbindelsesanmodning er udløbet. Start igen fra din assistent.",
+      "scope_not_requested": "Assistenten bad ikke om skriveadgang.",
+      "connection_not_found": "Den forbindelse findes ikke længere."
+    }
+  },
+  "billing": {
+    "status": {
+      "active": "Aktiv",
+      "trialing": "Prøveperiode",
+      "cancelled": "Aflyst",
+      "frozen": "Frosset",
+      "pending": "Afventer",
+      "none": "Ingen plan valgt",
+      "expired": "Prøveperiode afsluttet"
+    },
+    "pageTitle": "Abonnement",
+    "pageDescription": "Dit nuværende abonnement, resterende kreditter og opgraderinger.",
+    "currentPlan": "Nuværende plan",
+    "creditsRemaining": "{{remaining}} af {{total}} kreditter tilbage",
+    "creditsExhausted": "Du har brugt alle kreditter i denne periode. Vælg et abonnement for at fortsætte.",
+    "perMonth": "/ måned",
+    "perYear": "/ år",
+    "current": "Nuværende",
+    "choose": "Vælg",
+    "monthlyImpressions": "{{count}} kreditter / måned",
+    "activating": "Opdaterer plan",
+    "activateFailed": "Planen kunne ikke opdateres. Prøv igen.",
+    "interval": {
+      "monthly": "Månedlig",
+      "annual": "Årlig"
+    },
+    "features": {
+      "one_active_popup": "1 aktiv popup",
+      "all_layout_types": "Alle layouts og AI-popups",
+      "advanced_targeting": "Avanceret målretning og personalisering",
+      "unlimited_popups": "Ubegrænsede popups og AI-popups",
+      "all_builder_features": "Alle builder-funktioner",
+      "all_integrations": "Alle integrationer",
+      "priority_support": "Prioriteret support",
+      "branding": "“Powered by Kairopop”-badge på popups",
+      "unique_codes": "Unik kode pr. kunde",
+      "ab_tests": "A/B-tests",
+      "lift_measurement": "Effektmåling (ekstra ordrer)",
+      "credit_packs": "Ekstra kreditter, når de slipper op"
+    },
+    "renewsOn": "Kreditter fornyes den {{date}}.",
+    "quotaLow": "{{percent}} % af periodens kreditter er brugt. Popups stopper, når de er opbrugt; de fornyes den {{date}}.",
+    "quotaExhausted": "Dine popups er sat på pause: periodens kreditter er opbrugt. De fortsætter den {{date}}, eller opgrader for at holde dem kørende nu.",
+    "planInactive": "Dit abonnement er ikke aktivt, så popups vises ikke. Vælg et abonnement for at fortsætte.",
+    "viewPlans": "Se abonnementer",
+    "trialName": "Gratis prøveperiode",
+    "trialLength": "{{count}} dage",
+    "trialImpressions": "{{count}} kreditter i alt",
+    "trialEndsOn": "Din prøveperiode slutter den {{date}}.",
+    "trialEnded": "Din gratis prøveperiode er slut, så popups vises ikke. Vælg et abonnement for at fortsætte.",
+    "trialOnce": "Én gang pr. butik. Integrationer følger med et betalt abonnement.",
+    "quotaLowTrial": "{{percent}} % af dine prøvekreditter er brugt. Popups stopper, når de er opbrugt; din prøveperiode slutter den {{date}}.",
+    "quotaExhaustedTrial": "Dine popups er sat på pause: dine prøvekreditter er opbrugt. Vælg et abonnement for at holde dem kørende.",
+    "recommended": "Anbefalet",
+    "billingPeriod": "Faktureringsperiode",
+    "annualSavings": "Omkring 2 måneder gratis",
+    "annualNote": "Faktureres årligt. Kreditter fornyes hver måned.",
+    "credits": {
+      "title": "Ekstra kreditter",
+      "description": "Er dine kreditter brugt op før fornyelsen? Tilføj en pakke. Ekstra kreditter udløber aldrig og bruges efter dit abonnements månedlige kreditter.",
+      "remaining": "{{count}} ekstra kreditter tilbage",
+      "added": "{{count}} ekstra kreditter tilføjet. Popups kører videre.",
+      "unavailablePlan": "Ekstra kreditter fås på månedlige betalte abonnementer.",
+      "unavailableAnnual": "Shopify kan ikke tilføje ekstra kreditter til årsabonnementer. Skift til et månedligt abonnement for at købe dem.",
+      "packCredits": "{{count}} kreditter",
+      "buy": "Køb ekstra kreditter",
+      "confirmTitle": "Købe {{count}} ekstra kreditter?",
+      "confirmAction": "Køb for {{price}}",
+      "cancel": "Annuller",
+      "confirmBody": "{{price}} lægges på din næste Shopify-regning. De {{count}} kreditter tilføjes med det samme, udløber aldrig og bruges efter dit abonnements månedlige kreditter.",
+      "failed": "Købet gik ikke igennem. Prøv igen; du bliver ikke opkrævet to gange."
+    }
+  },
+  "help": {
+    "pageTitle": "Hjælp",
+    "pageDescription": "Hurtige svar på de mest almindelige spørgsmål.",
+    "search": "Søg i spørgsmål",
+    "filterLabel": "Filtrer efter emne",
+    "filters": {
+      "all": "Alle",
+      "popups": "Popups og Companion",
+      "offers": "Tilbud og rabatter",
+      "emails": "E-mails og integrationer",
+      "billing": "Abonnementer og fakturering"
+    },
+    "empty": "Intet hurtigt svar fundet. Se hele Hjælpecenteret.",
+    "readGuide": "Læs hele vejledningen",
+    "helpCenter": {
+      "title": "Kairopop Hjælpecenter",
+      "description": "Trin-for-trin-vejledninger til alle funktioner, fra opsætning til aflæsning af dine resultater.",
+      "visit": "Besøg Hjælpecenteret",
+      "gettingStarted": "Kom godt i gang"
+    },
+    "support": {
+      "title": "Har du stadig brug for hjælp?",
+      "description": "Angiv din butiksadresse og kampagnenummeret, så vi kan hjælpe dig hurtigere.",
+      "contact": "Kontakt support"
+    },
+    "faq": {
+      "popupNotShowing": {
+        "question": "Min popup vises ikke i min butik",
+        "intro": "Tjek disse punkter i rækkefølge:",
+        "checks": {
+          "embed": "App-integrationen Kairopop er slået til i dit live tema (Temaeditor → App-integrationer).",
+          "active": "Kampagnen er aktiv og ikke en kladde eller sat på pause.",
+          "plan": "Du har kreditter tilbage, og din prøveperiode eller dit abonnement er aktivt. Se <b>{{subscription}}</b>.",
+          "page": "Du er på den side, udløseren kræver, og matcher målretningen (enhed, land, tidsplan, målgruppe).",
+          "seen": "Du har ikke allerede lukket eller brugt denne popup. Kairopop skjuler den i et stykke tid, så test i et nyt privat vindue."
+        }
+      },
+      "fewOpportunities": {
+        "question": "Hvorfor viser Companion få eller ingen muligheder?",
+        "answer": "Nye butikker med få ordrer udløser endnu ikke de fleste regler. Companion foreslår så næste skridt og sæsonkampagner, og du kan altid starte fra et mål."
+      },
+      "numbersDiffer": {
+        "question": "Hvorfor afviger mine tal fra Shopify Analytics?",
+        "answer": "Kairopop tæller visninger af popups og krediterer kun ordrer, der er knyttet til en popup via dens rabatkode eller kurvmarkering. Shopify Analytics tæller alle sessioner og ordrer."
+      },
+      "duplicateWarning": {
+        "question": "Hvorfor advares jeg om, at en kampagne allerede har disse indstillinger?",
+        "answer": "Udgivelse ville køre den samme popup to gange. Åbn eller genaktivér den eksisterende kampagne i stedet, eller vælg <b>{{publishAnyway}}</b>."
+      },
+      "discountNotApplied": {
+        "question": "Popuppen lover en rabat, men kunderne får den ikke",
+        "answer": "Vælg en rabatkode i planen, eller opret en automatisk rabat i Shopify. Til gavetilbud skal du oprette en automatisk „Køb X, få Y“-rabat i Shopify."
+      },
+      "discountPermissions": {
+        "question": "Rabatkoder indlæses ikke, eller jeg kan ikke oprette en rabat",
+        "answer": "Åbn appen igen fra din Shopify-administrator, og godkend de opdaterede tilladelser."
+      },
+      "codeTaken": {
+        "question": "Hvorfor er min rabatkode allerede i brug?",
+        "answer": "Rabatkoder er unikke i din Shopify-butik, så en anden rabat bruger allerede koden. Vælg en anden kode."
+      },
+      "emailsNotSyncing": {
+        "question": "E-mails når ikke frem til mit e-mailværktøj",
+        "answer": "Integrationer kræver et betalt abonnement. Tjek under <b>{{integrations}}</b>, at integrationen er slået til, og læs fejlen på dens kort. Hvis API-nøglen blev afvist, skal du klikke på <b>{{reconnect}}</b>. Kun e-mails indsamlet efter tilslutningen sendes."
+      },
+      "emailsNotInShopify": {
+        "question": "E-mails vises ikke under Shopify-kunder",
+        "answer": "Hvis kortet <b>{{shopifyCustomers}}</b> under <b>{{integrations}}</b> viser <b>{{needsPermission}}</b>, skal du godkende de opdaterede tilladelser. Ventende e-mails tilføjes automatisk."
+      },
+      "credits": {
+        "question": "Hvad bruger en kredit?",
+        "answer": "Hver visning af en popup bruger én kredit, der højst tælles én gang pr. besøgende, pr. kampagne, pr. dag. Kreditter fornyes hver måned på datoen for start af din prøveperiode, og ubrugte kreditter overføres ikke."
+      },
+      "outOfCredits": {
+        "question": "Hvad sker der, når mine kreditter slipper op?",
+        "answer": "Popups sættes på pause, indtil dine kreditter fornyes. Opgrader eller køb ekstra kreditter under <b>{{subscription}}</b> for at holde dem kørende. Der opkræves intet automatisk, og dine kampagner, indstillinger og indsamlede e-mails bevares."
+      }
+    }
+  },
+  "shell": {
+    "brand": {
+      "title": "Kairopop",
+      "subtitle": "Shopify Embedded Admin"
+    },
+    "account": {
+      "merchant": "Forhandler",
+      "plan": "Starterplan",
+      "menu": "Konto",
+      "settings": "Indstillinger",
+      "planMenu": "Abonnementsplan",
+      "billing": "Fakturering",
+      "signOut": "Log af",
+      "stub": "Kontoindstillinger åbnes her.",
+      "stubBody": "Plan- og faktureringskontroller lander i en senere fase.",
+      "sections": {
+        "settings": "Indstillinger",
+        "plan": "Abonnementsplan",
+        "billing": "Fakturering",
+        "activity": "Seneste aktivitet"
+      }
+    }
+  },
+  "settings": {
+    "titleBar": "Indstillinger",
+    "headerTitle": "Indstillinger",
+    "headerDescription": "Administrer appsprog, sidelayout og andre præferencer for denne butik.",
+    "language": {
+      "title": "Sprog",
+      "description": "Appens grænsefladesprog gemmes for denne butik. Dato- og nummerformater følger stadig din Shopify-administrationsregion.",
+      "label": "App Sprog",
+      "loading": "Indlæser sprogindstillinger",
+      "saved": "Sprog gemt",
+      "saveFailed": "Sproget kunne ikke gemmes. Prøv igen."
+    },
+    "layout": {
+      "title": "Sidelayout",
+      "description": "Vælg, hvor Companion vises på brede skærme. På smalle skærme stables panelerne lodret.",
+      "label": "Companion-placering",
+      "loading": "Indlæser layoutindstillinger",
+      "saved": "Layout gemt",
+      "saveFailed": "Layout kunne ikke gemmes. Prøv igen.",
+      "optionDefault": "Standard",
+      "optionDefaultHelp": "Companion vises over dine kampagner på startsiden. Arbejdsgange og indstillinger bruger fuld bredde.",
+      "optionLeft": "Companion til venstre",
+      "optionLeftHelp": "Hold Companion fast til venstre, mens du arbejder.",
+      "optionRight": "Companion til højre",
+      "optionRightHelp": "Hold Companion fast til højre, mens du arbejder."
+    }
+  },
+  "companion": {
+    "header": {
+      "title": "Companion AI",
+      "subtitle": "Analyserer din butik og prioriterer popup-muligheder.",
+      "neverScanned": "Ikke scannet endnu",
+      "updating": "Opdaterer",
+      "justNow": "Lige nu",
+      "minutesAgo_one": "{{count}} minut siden",
+      "minutesAgo_other": "{{count}} minutter siden",
+      "hoursAgo_one": "{{count}} time siden",
+      "hoursAgo_other": "{{count}} timer siden",
+      "daysAgo_one": "{{count}} dag siden",
+      "daysAgo_other": "{{count}} dage siden",
+      "readMore": "Læs mere",
+      "readLess": "Læs mindre",
+      "suggestions": "Forslag",
+      "chat": "Chat"
+    },
+    "intro": {
+      "fallback": "Scan din butik for at få vist behov og tilbud.",
+      "healthLabel": "Sundhedsscore",
+      "scanMeta": "Scanning · {{when}}"
+    },
+    "feed": {
+      "foundForYou": "Hvad jeg fandt til dig",
+      "findingsCount": "· {{count}}",
+      "sectionHint": "Foranalyse gennemført · efter prioritet",
+      "refresh": "Opdater",
+      "scanNow": "Scan butik",
+      "emptyTitle": "Ingen indsigt endnu",
+      "emptyBody": "Der kunne endnu ikke udtrækkes et signal.",
+      "quickPriority": "Hvilke muligheder har højeste prioritet?",
+      "quickCart": "Hjælp mig med at gendanne forladte vogne",
+      "quickGoal": "Start en kampagne fra et mål",
+      "chatHint": "Brug knappen Chat ovenfor for en detaljeret samtale."
+    },
+    "chat": {
+      "you": "Dig",
+      "assistant": "Companion",
+      "greeting": "Hej! Jeg kan guide dig gennem en popup-kampagne. Hvilken mulighed skal vi arbejde på?",
+      "signalSelectionMessage": "Lad os arbejde på \"{{title}}\".",
+      "signalAssistant": "Jeg har åbnet \"{{title}}\". Beviset er til højre — gennemgå det, eller godkend for at se matchende tilbud.",
+      "signalStatusAssistant": "Jeg har åbnet \"{{title}}\". Kampagnestatus er til højre.",
+      "approveUser": "Godkend og vis tilbud",
+      "approveAssistant": "{{need}}:{{count}} tilbyder planer klar. Vælg en for at fortsætte.",
+      "offerSelectionMessage": "Jeg vil have \"{{title}}\".",
+      "offerAssistant": "Valgt \"{{title}}\". Jeg har åbnet planen til højre — gennemgå kopi, udløser og rabat, før du offentliggør.",
+      "goalUser": "Start med et mål",
+      "goalAssistant": "Hvilket butiksmål skal vi kortlægge til tilbud?",
+      "goalMappedAssistant": "Mål kortlagt til \"{{need}}\". {{count}} tilbyder klar — vælg en.",
+      "continueUser": "Ja, lad os fortsætte.",
+      "continueAssistant": "Godt. Gennemgå planen til højre. Når du er klar, kan du forhåndsvise og offentliggøre derfra.",
+      "quickOptions": "Forstået. Fortsæt med en af de hurtige muligheder nedenfor, så vi kan gå gennem scenariet trin for trin.",
+      "catalogEmpty": "Ingen muligheder endnu. Kør en scanning, eller start fra et mål.",
+      "offersEmpty": "Der er endnu ingen matchende tilbud for denne mulighed.",
+      "goalsEmpty": "Der er endnu ingen tilgængelige manuelle mål.",
+      "choiceGoal": "Start med et mål",
+      "choiceAnother": "Vælg en anden mulighed",
+      "choiceContinue": "Ja, fortsæt",
+      "choiceRestart": "Genstartsscenarie",
+      "scenarioLabel": "Chatscenarie · opsætning af interaktiv kampagne",
+      "restart": "Genstart",
+      "typingLabel": "Ledsageren skriver",
+      "typing": "Ledsageren skriver...",
+      "fieldLabel": "Ledsagerchat",
+      "placeholder": "Spørg om en mulighed, vælg et mål, eller beskriv den kampagne, du ønsker...",
+      "send": "Send"
+    },
+    "composer": {
+      "placeholder": "Spørg ledsageren...",
+      "send": "Send"
+    },
+    "signal": {
+      "review": "Anmeldelse",
+      "approveOffers": "Godkend & tilbud",
+      "redesignOffers": "Redesign tilbud",
+      "campaignDetail": "Kampagneoplysninger",
+      "hint": "Tips",
+      "confidence": "{{percent}}% konfidens",
+      "confidenceShort": "Tillid {{percent}}%",
+      "confidenceTooltip": "Ledsagerens tillidsscore for dette forslag. Tilliden stiger, efterhånden som signalerne bliver klarere.",
+      "priority": "Prioritet {{value}}",
+      "impact": {
+        "high": "Højt udbytte",
+        "medium": "Mellem udbytte",
+        "low": "Lav indvirkning"
+      },
+      "urgency": {
+        "high": "Højt presserende",
+        "medium": "Middel presserende",
+        "low": "Lavt presserende"
+      },
+      "type": {
+        "cart_abandonment": "Dato for efterladelse af vogn",
+        "conversion": "Konvertering",
+        "aov": "Gennemsnitlig ordreværdi",
+        "list_growth": "Listetilvækst",
+        "low_stock": "Lav lagerbeholdning",
+        "retention": "Gentaget køb",
+        "margin": "Margin",
+        "campaign_status": "Kampagne status",
+        "seasonal": "Sæson"
+      },
+      "startExperiment": "Prøv som A/B-test"
+    }
+  },
+  "overview": {
+    "title": "Kampagner",
+    "contentPanelTitle": "Indholdspanel",
+    "welcome": "Velkommen til {{name}}",
+    "defaultStoreName": "Din butik",
+    "description": "Vælg et mål. Beviser, tilbudsplaner, forhåndsvisning og offentliggørelse af trin vises her.",
+    "newCampaign": "Opret ny kampagne?",
+    "campaignsHeading": "Eksisterende kampagner",
+    "deleteDraft": "Slet kladde",
+    "campaignsMeta": "{{count}} poster",
+    "pageRange": "{{start}}–{{end}} af {{total}}",
+    "emptyTitle": "Ingen kampagner endnu",
+    "emptyBody": "Når Companion finder muligheder, vises kampagner her.",
+    "archivedEmpty": "Ingen arkiverede kampagner. Sat på pause-kampagner, du arkiverer, vises her.",
+    "tabs": {
+      "current": "Alle"
+    },
+    "searchPlaceholder": "Søg efter navn, #nummer eller rabatkode",
+    "noMatches": "Ingen kampagner matcher din søgning eller dine filtre.",
+    "filters": {
+      "category": "Mål",
+      "discount": "Rabatkode",
+      "discountYes": "Med rabatkode",
+      "discountNo": "Uden rabatkode",
+      "created": "Oprettet",
+      "createdLastDays": "Seneste {{count}} dage",
+      "stale": "På pause i",
+      "staleOlderThan": "{{count}}+ dage"
+    },
+    "sort": {
+      "updated_at": "Senest opdateret",
+      "updated_atAsc": "Ældste først",
+      "updated_atDesc": "Nyeste først",
+      "created_at": "Oprettet",
+      "created_atAsc": "Ældste først",
+      "created_atDesc": "Nyeste først",
+      "name": "Navn",
+      "nameAsc": "A–Å",
+      "nameDesc": "Å–A",
+      "number": "Nummer",
+      "numberAsc": "Laveste først",
+      "numberDesc": "Højeste først"
+    },
+    "stale": {
+      "title": "Kampagner på pause i {{days}}+ dage: {{count}}",
+      "body": "Arkivér dem for at holde listen overskuelig. Resultaterne bevares, og du kan gendanne dem når som helst.",
+      "show": "Vis dem",
+      "archiveAll": "Arkivér alle ({{count}})",
+      "confirmTitle": "Arkivér kampagner på pause ({{count}})?",
+      "confirmBody": "De forsvinder fra din hovedliste. Resultater og leads bevares; gendan dem fra fanen Arkiveret.",
+      "archived": "Arkiverede kampagner: {{count}}."
+    }
+  },
+  "flow": {
+    "steps": {
+      "goal": "Mal",
+      "evidence": "Bevismateriale",
+      "offer": "Tilbud",
+      "plan": "Plan",
+      "preview": "Forhåndsvisning",
+      "publish": "Udgiv"
+    },
+    "overview": {
+      "kicker": "Ny kampagne",
+      "title": "Mal",
+      "description": "Vælg et butiksmål. Beviserne er sprunget over — du går direkte til matchende tilbud.",
+      "goalsHeading": "Mål",
+      "storeGoalsHeading": "Butiksmål",
+      "strategicGoalsHeading": "Strategiske",
+      "goalsMeta": "{{count}} muligheder",
+      "goalHelpShow": "Hvad betyder dette mål?",
+      "goalHelpHide": "Skjul forklaring"
+    },
+    "signal": {
+      "kicker": "Dokumentationsgennemgang",
+      "statusKicker": "Kampagne status",
+      "reasons": "Diagnostiske årsager",
+      "suggestion": "Forslag:",
+      "interpretation": "Tragtfortolkning",
+      "funnel": "Evidenstragt/distribution",
+      "samples": "Understøttende eksempler",
+      "samplesEmpty": "Der er endnu ingen prøverækker for dette signal.",
+      "statusHintHeading": "Næste trin",
+      "statusHintBody": "Åbn kampagnedetaljer for hele leadlisten, eller redesign, hvis tragten ser svag ud.",
+      "openCampaignDetail": "Gå til kampagnedetaljer",
+      "approve": "Godkend og vis tilbud",
+      "redesign": "Vis redesign-tilbud",
+      "updated": "Opdateret: {{when}}",
+      "status": {
+        "active": "Aktiv",
+        "paused": "Sat på pause",
+        "draft": "Kladde",
+        "archived": "Arkiveret"
+      }
+    },
+    "solutions": {
+      "kicker": "programvalg",
+      "title": "Vælg en plan",
+      "description": "Standardtilbud på: {{need}}. Vælg en for at fortsætte.",
+      "standard": "Standard",
+      "gamified": "Gamificeret",
+      "creatingDraft": "Opretter udkast fra dette tilbud..."
+    },
+    "config": {
+      "kicker": "Godkendelse af plan",
+      "title": "Her er, hvad jeg planlægger at offentliggøre",
+      "titleWithOffer": "Plan for »{{offer}}«",
+      "description": "Ledsager forududfyldte felterne. Bekræft eller rediger — udgivelsen starter ikke uden godkendelse.",
+      "missingDraft": "Intet udkast valgt. Vælg et tilbud for at fortsætte.",
+      "templateHeading": "Pop op-skabelon",
+      "templateHint": "{{count}}-eksempelskabeloner i {{category}}-kategorien",
+      "selectTemplate": "Vælg skabelon",
+      "templateEmpty": "Ingen skabelon valgt endnu",
+      "templateModalTitle": "Vælg skabelon",
+      "closeModal": "Luk",
+      "previewLabel": "Forhåndsvisning",
+      "categoryFallback": "Generelt",
+      "gamifiedBody": "Prøv lykken — du kan vinde en stor rabat.",
+      "gamifiedDismiss": "Nej tak",
+      "templateApplied": "Anvendt skabelon til \"{{name}}\".",
+      "savedAssistant": "Plan gemt for \"{{title}}\". Forhåndsvisningen er åben til højre.",
+      "continuePreview": "Fortsæt til forhåndsvisning",
+      "discountNone": "Rabatkode",
+      "discountHint": "Vælg en eksisterende Shopify-rabatkode, eller opret en ny. Rabattens indstillinger ændres aldrig.",
+      "moreInfo": "Mere info",
+      "ctaUrlPlaceholder": "/collections/gavesaet",
+      "ctaUrlHint": "Hvor knappen sender kunderne hen; en valgt rabatkode anvendes automatisk undervejs. Lad feltet stå tomt, så viser knappen koden eller lukker popup’en, hvis der ikke er nogen kode.",
+      "ctaUrlInvalid": "Angiv en sti i din butik, f.eks. /products/… eller /collections/…",
+      "ctaUrlPickProduct": "Vælg produkt",
+      "ctaUrlPickCollection": "Vælg kollektion",
+      "ctaUrlPickError": "Shopify-vælgeren kunne ikke åbnes. Skriv stien i stedet.",
+      "setLinkHint": "Vælg det sætprodukt, du har lavet med Shopify Bundles, eller en kollektion med sættets produkter. Et sæt uden størrelses- eller farvevalg lægges direkte i kurven; ellers vælger kunderne på dets side. En valgt rabatkode anvendes undervejs.",
+      "setLinkMissing": "Vælg sættet (produkt eller kollektion), før du udgiver.",
+      "setBundlesLink": "Opret et sæt med Shopify Bundles (gratis)",
+      "privacy": {
+        "heading": "Link til privatlivspolitik",
+        "hint": "Samtykkeboksen til e-mails linker til din privatlivsside. Lad feltet stå tomt for at bruge din butiks privatlivspolitik fra Shopify. Angiv en adresse, hvis du har en separat side om privatliv eller GDPR. Selve samtykketeksten er fast.",
+        "label": "Privatlivsside",
+        "placeholder": "/policies/privacy-policy eller https://…",
+        "invalid": "Angiv en side i din butik (/pages/…) eller en fuld https://-adresse.",
+        "storePolicy": "Butikkens privatlivspolitik"
+      },
+      "discountError": "Kunne ikke indlæse rabatkoder. Godkend appen igen med read_discounts, hvis det er nødvendigt.",
+      "fields": {
+        "headline": "Titel/overskrift",
+        "cta": "CTA",
+        "incentive": "Supplerende tekst",
+        "trigger": "Trigger",
+        "schedule": "Tidsfrist",
+        "audience": "Målgruppe",
+        "size": "Størrelse",
+        "position": "Position",
+        "color": "Farve",
+        "colorContainer": "Beholder",
+        "colorButton": "Knap",
+        "colorText": "Tekst",
+        "discount": "Rabatkode",
+        "ctaUrl": "Knaplink",
+        "setLink": "Sæt",
+        "threshold": "Kurvgrænse",
+        "gameSegments": "Antal felter",
+        "display": "Visning",
+        "teaser": "Behold en lille fane efter lukning"
+      },
+      "sizes": {
+        "small": "Lille",
+        "medium": "Mellemstor",
+        "large": "Stor"
+      },
+      "positions": {
+        "top_left": "Øverst til venstre",
+        "top_center": "Øverst i midten",
+        "top_right": "Øverste til højre",
+        "center_left": "Centreret til venstre",
+        "center": "Center",
+        "center_right": "Centreret til højre",
+        "bottom_left": "Nederst til venstre",
+        "bottom_center": "Nederst i midten",
+        "bottom_right": "Nederst til højre"
+      },
+      "triggers": {
+        "exit_intent_cart": "Kurv exit-intent",
+        "cart_idle_45s": "Vogn tomgang 45s",
+        "cart_page": "Varekurv side",
+        "return_visitor_cart": "Returnering · indkøbskurv",
+        "return_visitor": "Tilbagevendende besøgende",
+        "homepage_delay_8s": "Hjemmeside · 8s",
+        "homepage_delay_5s": "Hjemmeside · 5s",
+        "exit_intent": "Exit-intent",
+        "product_page": "Product page",
+        "cart_below_threshold": "Indkøbsvogn under tærsk",
+        "collection_page": "Kollektionsside"
+      },
+      "schedules": {
+        "always_on": "Altid tændt",
+        "business_hours": "I åbningstid",
+        "campaign_window": "Kampagnevindue"
+      },
+      "audiences": {
+        "all_visitors": "Alle besøgende",
+        "new_visitors": "Nye besøgende",
+        "cart_holders": "Kurvholdere",
+        "returning": "Tilbagevendende besøgende"
+      },
+      "templateError": "Kunne ikke indlæse skabeloner til dette tilbud.",
+      "thresholdHint": "Popup’en åbner kun, mens kurvens total er under dette beløb. Companion foreslog det ud fra din gennemsnitlige ordreværdi.",
+      "thresholdInvalid": "Angiv et beløb større end nul.",
+      "amountPlaceholdersHint": "Brug {remaining} for det beløb, der mangler til grænsen, og {threshold} for selve grænsen.",
+      "giftSetupHint": "Popup’en annoncerer kun gaven. For rent faktisk at give den skal du oprette en automatisk “Køb X, få Y”-rabat i Shopify med dette beløb som minimumskøb.",
+      "giftSetupLink": "Åbn Shopify-rabatter",
+      "incentiveHint": "Erstatter skabelonens første beskrivelseslinje. Hold den kort, f.eks. “Gratis fragt”.",
+      "discountRequiredWarning": "Denne popup lover en rabat, men der er ikke valgt nogen kode. Medmindre du opretter en automatisk rabat i Shopify, får kunderne den ikke.",
+      "discountAutomaticTip": "Dette tilbud fungerer normalt bedre som en automatisk rabat i Shopify: kunderne ser prisfaldet i kurven uden at skrive en kode.",
+      "gameSegmentsHint": "Hvor mange felter spillet viser (3–10). Spillet lander altid på denne popups rabatkode.",
+      "gameDiscountRequiredWarning": "Spilpopups giver altid den valgte rabatkode. Vælg en kode, før du udgiver.",
+      "newDiscount": {
+        "open": "Opret en ny rabat",
+        "title": "Ny rabat",
+        "subtitle": "Oprettes i din Shopify-administrator og vælges til denne kampagne.",
+        "kind": "Rabattype",
+        "kinds": {
+          "percentage": "Procentrabat",
+          "fixed_amount": "Fast beløb",
+          "free_shipping": "Gratis fragt"
+        },
+        "percent": "Procent (%)",
+        "amount": "Beløb ({{currency}})",
+        "code": "Kode",
+        "codeHint": "Bogstaver, tal, bindestreger eller understreger. Kunden skriver den ved betaling.",
+        "minimum": "Minimumsordre ({{currency}}, valgfri)",
+        "endsAt": "Slutdato (valgfri)",
+        "oncePerCustomer": "Én brug pr. kunde",
+        "singleUse": "Engangskoder (hver kode virker én gang)",
+        "cancel": "Annuller",
+        "create": "Opret rabat",
+        "created": "Rabatten {{code}} er oprettet og valgt til denne kampagne."
+      },
+      "uniqueCodes": {
+        "label": "Giv hver kunde sin egen kode",
+        "hint": "Koderne føjes én ad gangen til denne rabat, så ingen fælles kode kan lække til kuponsider. Ordrer knyttes til kampagnen via koden.",
+        "paid": "Unikke koder er med i betalte abonnementer.",
+        "reusableWarning": "Denne rabat har ingen engangsgrænse, så hver kode kan bruges flere gange. Opret rabatten her med “Engangskoder”, så hver kode kun virker én gang."
+      },
+      "targeting": {
+        "heading": "Målretning",
+        "hint": "Afgræns, hvem der ser denne popup. Et tomt filter gælder for alle.",
+        "devicesLabel": "Enheder",
+        "devices": {
+          "all": "Alle enheder",
+          "mobile": "Kun telefoner",
+          "desktop": "Kun computer"
+        },
+        "countriesLabel": "Lande (koder på to bogstaver)",
+        "countriesHint": "Lad stå tomt for alle lande.",
+        "countriesInvalid": "Brug landekoder på to bogstaver adskilt af kommaer, f.eks. TR, DE, NL.",
+        "countryModes": {
+          "include": "Kun disse lande",
+          "exclude": "Alle undtagen disse lande"
+        },
+        "sourcesLabel": "Trafikkilde",
+        "sources": {
+          "ai_assistant": "AI-assistenter (ChatGPT, Gemini …)",
+          "search": "Søgning",
+          "social": "Sociale medier",
+          "email": "E-mail",
+          "paid": "Betalte annoncer",
+          "referral": "Andre websites",
+          "direct": "Direkte"
+        },
+        "sourcesHint": "Bestemmes ud fra besøgets første side. Sæt ingen flueben for alle kilder.",
+        "utmSource": "UTM-kilde er",
+        "utmCampaign": "UTM-kampagne er",
+        "delay": "Forsinkelse (sekunder)",
+        "scroll": "Scrolldybde (%)",
+        "timingHint": "Uden forsinkelse bruges udløserens timing. Med scrolldybde venter popuppen, til kunden har scrollet så langt.",
+        "startsOn": "Starter",
+        "endsOn": "Slutter"
+      },
+      "holdout": {
+        "label": "Kontrolgruppe",
+        "hint": "En lille del af de relevante besøgende ser ikke popuppen, så Kairopop kan vise, hvor mange ordrer den reelt tilføjer.",
+        "options": {
+          "off": "Fra",
+          "5": "5%",
+          "10": "10%",
+          "20": "20%"
+        }
+      },
+      "secondStep": {
+        "heading": "Formular i to trin",
+        "hint": "Spørg om én ting mere efter e-mailen. Besøgende kan springe over; e-mailen er allerede gemt.",
+        "kinds": {
+          "off": "Fra",
+          "phone": "Telefonnummer til sms",
+          "question": "Ét spørgsmål"
+        },
+        "questionLabel": "Spørgsmål",
+        "questionPlaceholder": "f.eks. Hvad leder du efter?",
+        "optionsLabel": "Svar",
+        "optionAria": "Svar {{n}}",
+        "optionRequired": "Svar {{n}}",
+        "optionOptional": "Svar {{n}} (valgfrit)",
+        "optionsHint": "2–4 korte svar. Svaret gemmes på leadet og sendes til dit e-mailværktøj.",
+        "invalid": "Tilføj et spørgsmål og mindst to svar, eller slå andet trin fra."
+      },
+      "displays": {
+        "modal": "Popup",
+        "slide_in": "Slide-in (hjørne)",
+        "bar_top": "Bjælke øverst",
+        "bar_bottom": "Bjælke nederst",
+        "sheet": "Bundpanel"
+      },
+      "displayMobileHint": "Vælg, hvordan popuppen åbner på den enhed, forhåndsvisningen viser.",
+      "plan": {
+        "moreTriggers": "Andre udløsere",
+        "fewerTriggers": "Vis færre",
+        "everyone": "Alle ser den",
+        "countriesExcluded": "undtagen {{list}}",
+        "sourcesCount": "Kilder: {{n}}",
+        "delay": "{{seconds}} sek. forsinkelse",
+        "scroll": "{{percent}} % scroll"
+      }
+    },
+    "preview": {
+      "kicker": "Forhåndsvisning af butiksfacade",
+      "description": "Valider pop op-vinduet, og offentliggør det derefter live på butiksfacaden.",
+      "storefrontLabel": "Forhåndsvisning af butiksfacade",
+      "triggerLabel": "Trigger",
+      "summaryHeading": "Tilbudsoversigt",
+      "customize": "Tilpas",
+      "customizeSaved": "Popup-kopi opdateret — forhåndsvisning opdateret.",
+      "customizeModal": {
+        "title": "Tilpas popup",
+        "subtitle": "Live forhåndsvisning til venstre, detaljerede indstillinger til højre.",
+        "previewLabel": "Forhåndsvisning af pop op-vindue",
+        "cancel": "Annuller",
+        "save": "Gem",
+        "invalidColor": "Brug en gyldig hexfarve såsom #047857.",
+        "requiredField": "Dette felt må ikke være tomt."
+      },
+      "complete": "Gem udkast",
+      "publish": "Udgiv",
+      "publishing": "Udgiver…",
+      "publishError": "Kunne ikke offentliggøre denne kampagne.",
+      "publishAssistant": "Udgivet \"{{title}}\". Kontroller temaprogrammet Integrer, hvis pop op-vinduet ikke vises endnu.",
+      "completeAssistant": "Kladde klar: \"{{title}}\".",
+      "summary": {
+        "format": "Format",
+        "incentive": "Supplerende tekst",
+        "cta": "CTA",
+        "trigger": "Trigger",
+        "need": "Behov",
+        "discount": "Rabat",
+        "status": "Status",
+        "display": "Visning"
+      },
+      "screenLabel": "Visningsskærm",
+      "screenPopup": "Popup",
+      "screenSuccess": "Bekræftelsesskærm",
+      "screenStep2": "Trin 2",
+      "success": {
+        "couponTitle": "Din rabat er klar!",
+        "couponBody": "Brug koden ved betaling, eller anvend den nu og shop videre.",
+        "leadTitle": "Tak, du er på listen!",
+        "leadBodyCode": "Her er din kode. Anvend den nu, eller kopiér den til betalingen.",
+        "leadBody": "Vi sender vores bedste tilbud direkte til din indbakke.",
+        "codeLabel": "Rabatkode",
+        "copy": "Kopiér",
+        "copied": "Kopieret",
+        "apply": "Brug rabat & fortsæt",
+        "back": "Tilbage til butikken",
+        "close": "Luk"
+      },
+      "step2": {
+        "phoneTitle": "Vil du også have sms?",
+        "phoneBody": "Tilføj dit nummer for tidlig adgang og tilbud kun via sms.",
+        "phoneLabel": "Telefonnummer",
+        "smsConsent": "Jeg accepterer at modtage tilbagevendende automatiske markedsførings-sms’er fra {{shop}} på dette nummer. Samtykke er ikke en betingelse for køb. Der kan forekomme takster for beskeder og data. Svar STOP for at afmelde.",
+        "questionTitle": "Et hurtigt spørgsmål",
+        "submit": "Fortsæt",
+        "skip": "Nej tak"
+      },
+      "deviceLabel": "Forhåndsvisningsenhed",
+      "devices": {
+        "desktop": "Computer",
+        "mobile": "Telefon"
+      },
+      "emailConsent": "Jeg accepterer at modtage e-mails fra {{shop}} om tilbud og nyheder. Jeg kan til enhver tid afmelde mig.",
+      "privacyLink": "Privatlivspolitik"
+    },
+    "result": {
+      "kicker": "Offentliggjort",
+      "title": "Kampagnen er live",
+      "descriptionLive": "Pop op-vinduet er aktivt. Besøgende vil se det i henhold til udløseren.",
+      "descriptionEmbed": "Kampagnen er aktiv. Aktivér temaprogrammet Integrer, så det kan vises på din butiksfacade.",
+      "statusLabel": "Status",
+      "codeLabel": "Kode",
+      "embedHint": "Slå Kairopop til i temaeditoren — dette er det sidste trin i udgivelsen, ikke en separat opsætningsguide.",
+      "openThemeEditor": "Åbn temaeditor",
+      "done": "Færdig",
+      "stepsAria": "Udgivelsestrin",
+      "success": "Kampagnen er oprettet. Held og lykke!",
+      "steps": {
+        "validate": {
+          "title": "Validerer konfigurationen",
+          "detail": "Tjekker overskrift, CTA og trigger"
+        },
+        "assets": {
+          "title": "Forbereder materialer",
+          "detail": "Samler popup-materialer"
+        },
+        "rules": {
+          "title": "Skriver målgrupperegler",
+          "detail": "Gemmer målgruppe og tidsplan"
+        },
+        "sync": {
+          "title": "Synkroniserer med Shopify",
+          "detail": "Sender kampagnen til butikken"
+        },
+        "activate": {
+          "title": "Aktiverer kampagnen",
+          "detail": "Markerer kampagnen som klar"
+        },
+        "done": {
+          "title": "Udgivelse fuldført",
+          "detail": "Kampagnen er klar til at blive vist"
+        }
+      }
+    },
+    "detail": {
+      "kicker": "Kampagne",
+      "description": "Leads indsamlet fra butiksfacade-popupen samt vis/afvis tragt.",
+      "status": "Status",
+      "trigger": "Trigger",
+      "funnelHeading": "Konverteringstragt",
+      "settingsHeading": "Popup-indstillinger",
+      "viewSettings": "Se alle indstillinger",
+      "design": "Design",
+      "stats": {
+        "shown": "Vist",
+        "dismissed": "Afvist Afskediget",
+        "leads": "Potentielle kunder",
+        "clicks": "Klik",
+        "orders": "Ordrer",
+        "cvr": "Leadrate",
+        "secondStep": "Andet trin",
+        "secondStepValue": "{{completed}} ({{rate}} %)",
+        "uniqueCodes": "Personlige koder",
+        "uniqueCodesValue": "{{issued}} udleveret · {{redeemed}} brugt · {{available}} på lager"
+      },
+      "leadsHeading": "Indsamlede e-mails",
+      "leadsMeta": "{{count}} poster",
+      "leadsEmpty": "Ingen kundeemner endnu. Når besøgende har indsendt popup-vinduet, vises e-mails her.",
+      "exportLeads": "Hent Excel",
+      "col": {
+        "email": "E-mail",
+        "source": "Kilde",
+        "created": "Tjent",
+        "secondStep": "Telefon / svar"
+      },
+      "pause": "Sæt kampagnen på pause",
+      "resume": "Genoptag kampagne",
+      "actionError": "Kunne ikke opdatere kampagnestatus.",
+      "pausedAssistant": "\"{{title}}\" er sat på pause. Det vil ikke længere blive vist på butiksfacaden.",
+      "resumedAssistant": "Genoptaget \"{{title}}\". Den er aktiv på butiksfacaden igen.",
+      "rename": "Omdøb",
+      "renameLabel": "Kampagnenavn",
+      "renameSave": "Gem",
+      "renameCancel": "Annuller",
+      "archive": "Arkivér",
+      "unarchive": "Gendan",
+      "archiveHint": "Sæt kampagnen på pause for at arkivere den.",
+      "archivedNotice": "Denne kampagne er arkiveret. Resultaterne bevares; gendan den for at fortsætte.",
+      "archivedAssistant": "“{{title}}” er arkiveret. Du finder den under arkiverede kampagner.",
+      "unarchivedAssistant": "“{{title}}” er gendannet som sat på pause. Genoptag den for at vise den i butikken igen.",
+      "copy": "Duplikér",
+      "copiedAssistant": "Kladdekopien “{{title}}” er oprettet. Tilpas den, og udgiv den, når den er klar."
+    },
+    "duplicate": {
+      "title": "#{{number}} “{{name}}” har allerede disse indstillinger ({{status}}).",
+      "body": "Hvis du udgiver denne, kører den samme popup to gange. Du kan bruge den eksisterende kampagne i stedet.",
+      "reactivate": "Genaktivér #{{number}}",
+      "open": "Åbn #{{number}}",
+      "publishAnyway": "Udgiv alligevel"
+    },
+    "experiment": {
+      "started": "A/B-test for “{{title}}”: vælg en ny version. Den deler trafikken med den aktive kampagne.",
+      "heading": "A/B-test",
+      "arms": {
+        "control": "Original",
+        "challenger": "Ny version"
+      },
+      "thisCampaign": "denne kampagne",
+      "armMeta": "{{conversions}} af {{shown}} visninger",
+      "kept": "{{arm}} er beholdt; den anden version er sat på pause.",
+      "stopped": "Testen er stoppet; den nye version er sat på pause.",
+      "winner": "{{arm}} fører med {{lift}}. Behold den for at sætte den anden på pause.",
+      "noDifference": "Efter {{days}} dage er der ingen klar forskel. Behold en af dem.",
+      "collecting": "Indsamler data: {{shown}} af {{target}} visninger pr. version.",
+      "metrics": {
+        "leads": "Tilmeldingsrate",
+        "engagement": "Engagementsrate",
+        "orders": "Ordrerate"
+      },
+      "keepChallenger": "Behold ny version",
+      "keepControl": "Behold original",
+      "stop": "Stop test",
+      "publishNote": "Udgivelse starter en A/B-test: denne version og den aktive kampagne deler trafikken 50/50."
+    },
+    "lift": {
+      "heading": "Effekt (ekstra ordrer)",
+      "groups": {
+        "exposed": "Så popuppen",
+        "holdout": "Kontrolgruppe"
+      },
+      "groupMeta": "{{ordering}} af {{visitors}} besøgende bestilte",
+      "off": "Løftmåling er slået fra. Slå en kontrolgruppe til i kampagneindstillingerne for at se, hvor mange ordrer pop-up'en reelt giver. (Kampagner i en A/B-test måles ikke.)",
+      "collecting": "Indsamler data: {{visitors}} af {{target}} besøgende i kontrolgruppen ({{percent}} % af de relevante besøgende ser ikke popuppen).",
+      "positive": "Denne popup gav cirka {{orders}} ekstra ordrer (≈ {{revenue}}): {{points}} procentpoint flere besøgende bestilte end i kontrolgruppen.",
+      "negative": "Besøgende, der så popuppen, bestilte mindre end kontrolgruppen ({{points}} point). Prøv et andet tilbud.",
+      "unclear": "Endnu ingen klar effekt: forskellen ligger mellem {{low}} og {{high}} point.",
+      "share": "{{percent}} % i kontrolgruppe"
+    }
+  },
+  "integrations": {
+    "pageTitle": "Integrationer",
+    "pageDescription": "Send nye popup-e-mails til de marketingværktøjer, du allerede bruger.",
+    "lockedTitle": "Integrationer kræver en betalt plan",
+    "lockedBody": "Opgrader for at forbinde Klaviyo, Brevo, ActiveCampaign eller Mailchimp. Indtil da bliver popup-e-mails i denne app.",
+    "upgrade": "Se planer",
+    "new": "Ny",
+    "emptyTitle": "Ingen integrationer endnu",
+    "emptyBody": "Forbind et marketingværktøj, så vises det her.",
+    "modalTitle": "Ny integration",
+    "modalTitleUpdate": "Opdater API-nøgle",
+    "provider": "Udbyder",
+    "cancel": "Annuller",
+    "apiKey": "API-nøgle",
+    "apiUrl": "API-URL",
+    "verify": "Test forbindelse",
+    "list": "Liste",
+    "save": "Gem",
+    "enabled": "Til",
+    "disabled": "Fra",
+    "notConnected": "Ikke forbundet",
+    "turnOff": "Slå fra",
+    "turnOn": "Slå til",
+    "disconnect": "Afbryd forbindelse",
+    "reconnect": "Opdater nøgle",
+    "providers": {
+      "klaviyo": "Klaviyo",
+      "brevo": "Brevo",
+      "activecampaign": "ActiveCampaign",
+      "mailchimp": "Mailchimp"
+    },
+    "failureKind": {
+      "temporary": "Midlertidig fejl hos udbyderen",
+      "rate_limited": "Hastighedsbegrænset",
+      "auth": "API-nøgle afvist",
+      "validation": "Kontakt afvist",
+      "provider_error": "Uventet fejl hos udbyderen"
+    },
+    "shopifyCustomers": {
+      "title": "Shopify-kunder",
+      "description": "Hver e-mail, som en popup indsamler, føjes til dine Shopify-kunder med samtykke til e-mailmarketing og tagget “kairopop”. Inkluderet i alle abonnementer.",
+      "active": "Aktiv",
+      "needsPermission": "Kræver tilladelse",
+      "permissionTitle": "Godkend adgang til kunder",
+      "permissionBody": "Kairopop skal have tilladelse til at tilføje kunder. Åbn appen igen fra din Shopify-administrator, og godkend de opdaterede tilladelser. E-mails, der indsamles i mellemtiden, gemmes og tilføjes bagefter.",
+      "stats": "{{sent}} tilføjet · {{pending}} venter · {{failed}} mislykkedes",
+      "lastSynced": "Senest tilføjet {{date}}",
+      "lastError": "Seneste fejl: {{error}}"
+    }
+  },
+  "amounts": {
+    "remaining": "lidt",
+    "threshold": "målbeløbet"
+  },
+  "assistants": {
+    "title": "AI-assistenter",
+    "description": "Lad ChatGPT, Claude, Gemini, Cursor eller din egen agent læse Companions diagnose, lave kampagnekladder og hente resultater. Shopify Sidekick virker uden opsætning.",
+    "serverUrl": "MCP-serverens URL",
+    "serverUrlHelp": "Tilføj denne URL som en connector i din assistent. Du godkender forbindelsen her i Kairopop.",
+    "copy": "Kopiér",
+    "copied": "Kopieret",
+    "createToken": "Opret API-token",
+    "empty": "Ingen assistenter tilknyttet endnu.",
+    "kindAssistant": "Assistent",
+    "kindToken": "API-token",
+    "scopeRead": "Kun læsning",
+    "scopeWrite": "Læse og skrive",
+    "lastUsed": "Sidst brugt {{date}}",
+    "neverUsed": "Ikke brugt endnu",
+    "revoke": "Tilbagekald",
+    "unnamedAssistant": "AI-assistent",
+    "createTitle": "Opret API-token",
+    "create": "Opret",
+    "done": "Færdig",
+    "tokenName": "Navn",
+    "tokenNamePlaceholder": "f.eks. Vores marketingagent",
+    "allowWrite": "Tillad oprettelse, udgivelse og pause af kampagner",
+    "allowWriteHelp": "Uden dette kan assistenten kun læse signaler, tilbud og resultater.",
+    "tokenOnce": "Kopiér dette token nu. Det vises ikke igen.",
+    "token": "API-token",
+    "tokenUsage": "Send det som “Authorization: Bearer <token>” til MCP-serveren eller til /api/v1/agent/tools.",
+    "consent": {
+      "title": "Forbind {{client}} med Kairopop",
+      "body": "{{client}} vil have adgang til Kairopop for {{shop}}.",
+      "read": "Læse butikkens signaler, tilbud, kampagner og resultater",
+      "write": "Oprette, udgive og sætte kampagner på pause",
+      "redirect": "Når du har svaret, vender du tilbage til {{host}}.",
+      "approve": "Tillad",
+      "deny": "Afvis",
+      "backToApp": "Tilbage til Kairopop"
+    }
+  }
+}

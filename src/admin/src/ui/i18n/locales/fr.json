@@ -1,0 +1,142 @@
+{
+	"wordpress": {
+		"companionPanel": {
+			"companionCouldNotLoadCheck": "Impossible de charger Companion. Vérifiez la connexion et réessayez."
+		},
+		"createCouponModal": {
+			"percentageDiscount": "Remise en pourcentage",
+			"fixedCartDiscount": "Remise fixe sur le panier",
+			"newCoupon": "Nouveau code promo",
+			"createdInWoocommerceMarketingCoupons": "Créé dans WooCommerce → Marketing → Codes promo et sélectionné pour cette campagne.",
+			"amount": "Montant",
+			"theCouponOnlyTakesEffect": "Le code promo ne s’applique qu’avec un mode d’expédition qui autorise la livraison gratuite par code promo (WooCommerce → Réglages → Expédition).",
+			"couponCode": "Code promo",
+			"lettersDigitsDashesOrUnderscores": "Lettres, chiffres, tirets ou traits de soulignement. Les clients le saisissent lors de la validation de la commande.",
+			"minimumSpendOptional": "Dépense minimale (facultatif)",
+			"couponExpiryDateOptional": "Date d’expiration du code promo (facultatif)",
+			"singleUseTheCodeWorks": "Usage unique (le code ne fonctionne qu’une fois)",
+			"createCoupon": "Créer le code promo",
+			"createdTheCouponAndSelected": "Code promo {{value}} créé et sélectionné pour cette campagne."
+		},
+		"customizeModal": {
+			"numberOfSlicesInThe": "Nombre de segments du jeu (3–10). La récompense est toujours le code promo que vous avez choisi."
+		},
+		"homeView": {
+			"removeFilter": "Retirer le filtre {{value}}",
+			"campaignPages": "Pages des campagnes",
+			"previous": "Précédent",
+			"next": "Suivant",
+			"searchCampaigns": "Rechercher des campagnes",
+			"searchAndFilterCampaigns": "Rechercher et filtrer les campagnes",
+			"sortBy": "Trier par",
+			"sortCampaigns": "Trier les campagnes",
+			"clearAll": "Tout effacer"
+		},
+		"pathPicker": {
+			"nothingFound": "Aucun résultat."
+		},
+		"targetingFields": {
+			"countriesRule": "Règle de pays"
+		},
+		"campaignDetailView": {
+			"coupon": "Code promo",
+			"noCoupon": "Aucun code promo",
+			"showingTheLatestOfLead_many": "Affichage des {{value1}} derniers leads sur {{value2}}. Téléchargez le fichier Excel pour les obtenir tous.",
+			"showingTheLatestOfLead_one": "Affichage des {{value1}} derniers sur {{value2}} lead. Téléchargez le fichier Excel pour les obtenir tous.",
+			"showingTheLatestOfLead_other": "Affichage des {{value1}} derniers leads sur {{value2}}. Téléchargez le fichier Excel pour les obtenir tous."
+		},
+		"configView": {
+			"pickTheSetProductOr": "Choisissez le produit du lot, ou une catégorie contenant les produits du lot. Un produit simple est ajouté directement au panier ; sinon, les clients choisissent les options sur sa page. Le code promo sélectionné est appliqué au passage.",
+			"thePageTheButtonOpens": "La page qu’ouvre le bouton ; le code promo sélectionné est appliqué au passage. Si ce champ est vide, le bouton affiche le code, ou ferme le popup s’il n’y en a pas.",
+			"chooseCategory": "Choisir une catégorie",
+			"enterAPathOnYour": "Saisissez un chemin de votre boutique, par exemple /product/… ou /product-category/…",
+			"pickTheSetAProduct": "Choisissez le lot (un produit ou une catégorie) avant de publier.",
+			"thePopupOnlyAnnouncesThe": "Le popup ne fait qu’annoncer le cadeau. Pour l’offrir réellement, configurez dans WooCommerce un code promo ou une règle de cadeau avec ce montant comme dépense minimale.",
+			"openCoupons": "Ouvrir les codes promo",
+			"theEmailConsentBoxLinks": "La case de consentement e-mail renvoie vers votre page de confidentialité. Si ce champ est vide, la page de politique de confidentialité définie dans WordPress est utilisée. Le texte de consentement lui-même est fixe.",
+			"enterAPathOnYour2": "Saisissez un chemin de votre boutique ou une adresse https:// complète.",
+			"pickAnExistingWoocommerceCoupon": "Choisissez un code promo WooCommerce existant ou créez-en un nouveau. Les réglages d’un code promo existant ne sont jamais modifiés.",
+			"createANewCoupon": "Créer un nouveau code promo",
+			"manageCoupons": "Gérer les codes promo",
+			"eachVisitorGetsASingle": "Chaque visiteur reçoit un code à usage unique copié depuis ce code promo : un code partagé ne peut donc pas fuiter sur les sites de codes promo.",
+			"thisCouponHasNoSingle": "Ce code promo n’a pas de limite d’usage unique : chaque code peut donc être utilisé plusieurs fois. Créez le code promo ici avec « Usage unique » pour que chaque code ne fonctionne qu’une fois.",
+			"gamePopupsAlwaysRevealThe": "Les popups de jeu révèlent toujours le code promo sélectionné. Choisissez un code promo avant de publier.",
+			"thisPopupPromisesADiscount": "Ce popup promet une remise, mais aucun code promo n’est sélectionné : les clients ne la recevront pas.",
+			"couldNotLoadYourCoupons": "Impossible de charger vos codes promo."
+		},
+		"previewView": {
+			"published": "« {{value}} » publiée."
+		},
+		"resultView": {
+			"syncingToYourStore": "Synchronisation avec votre boutique",
+			"publishProgress": "Progression de la publication",
+			"kairopopCouldNotConfirmThe": "Kairopop n’a pas pu confirmer le script du popup sur votre boutique. Vérifiez que votre thème affiche les scripts de pied de page (wp_footer) et qu’aucune extension d’optimisation ne le supprime."
+		},
+		"helpPage": {
+			"offersCoupons": "Offres et codes promo",
+			"yourThemePrintsTheWp": "Votre thème affiche le hook wp_footer. C’est le cas de presque tous les thèmes ; Kairopop vous avertit après la publication s’il ne le trouve pas.",
+			"whyDoMyNumbersDiffer": "Pourquoi mes chiffres diffèrent-ils de WooCommerce Analytics ?",
+			"kairopopCountsPopupViewsAnd": "Kairopop compte les affichages de popups et n’attribue que les commandes liées à un popup par son code promo ou le marquage du panier. WooCommerce Analytics compte toutes les commandes.",
+			"thePopupPromisesADiscount": "Le popup promet une remise, mais les clients ne la reçoivent pas",
+			"selectACouponInThe": "Sélectionnez un code promo dans le plan de campagne, ou créez-en un depuis celui-ci. Vous pouvez aussi créer des codes promo dans WooCommerce → Marketing → Codes promo et les choisir dans le plan.",
+			"whyIsMyCouponCode": "Pourquoi mon code promo est-il déjà utilisé ?",
+			"couponCodesAreUniqueAcross": "Les codes promo sont uniques dans toute votre boutique WooCommerce : un autre code promo utilise donc déjà ce code. Choisissez un code différent.",
+			"integrationsRequireAPaidPlan": "Les intégrations nécessitent un forfait payant. Dans <b>{{value}}</b>, vérifiez que l’intégration est activée et lisez l’erreur sur sa carte. Si la clé API a été refusée, cliquez sur Mettre à jour la clé. Seuls les e-mails collectés après la connexion sont envoyés."
+		},
+		"assistantsCard": {
+			"letChatgptClaudeCursorOr": "Permettez à ChatGPT, Claude, Cursor ou à votre propre agent de lire le diagnostic de Companion, de préparer des brouillons de campagne et de rendre compte des résultats.",
+			"addThisUrlAsA": "Ajoutez cette URL comme connecteur dans votre assistant et fournissez-lui un jeton API depuis cette page.",
+			"revokeAnythingUsingItLoses": "Révoquer « {{value}} » ? Tout ce qui l’utilise perd immédiatement l’accès."
+		},
+		"integrationsPage": {
+			"emailMarketingIntegrationsArePart": "Les intégrations de marketing par e-mail font partie des forfaits payants, bientôt disponibles pour WooCommerce. En attendant, les e-mails restent dans Kairopop : téléchargez-les depuis chaque campagne.",
+			"disconnectNewEmailsStopGoing": "Déconnecter {{value}} ? Les nouveaux e-mails n’y seront plus envoyés ; ceux déjà envoyés y restent.",
+			"theKeyWorksButThe": "La clé fonctionne, mais le compte n’a aucune liste. Créez-en une chez le fournisseur, puis testez à nouveau."
+		},
+		"banner": {
+			"dismiss": "Ignorer"
+		},
+		"accountSettingsSections": {
+			"companionSFindingsAndOffers": "Les constats et offres de Companion, les noms des nouvelles campagnes et les textes par défaut des popups sont rédigés dans cette langue. Elle correspond d’abord à la langue de votre site ; reconnecter la boutique la rétablit sur la langue du site.",
+			"connection": "Connexion",
+			"yourStoreIsConnectedTo": "Votre boutique est connectée à Kairopop. La déconnecter arrête les popups jusqu’à ce que vous la reconnectiez ; les campagnes et les e-mails collectés sont conservés.",
+			"store": "Boutique",
+			"pluginVersion": "Version de l’extension",
+			"disconnectYourStoreFromKairopop": "Déconnecter votre boutique de Kairopop ? Les popups ne s’affichent plus tant que vous ne la reconnectez pas.",
+			"disconnectStore": "Déconnecter la boutique"
+		},
+		"appShell": {
+			"aiCompanion": "Companion IA"
+		},
+		"subscriptionPage": {
+			"paymentReceivedYourExtraCredits": "Paiement reçu. Vos crédits supplémentaires apparaîtront ici dans un instant.",
+			"checkoutWasCancelledYouWere": "Le paiement a été annulé. Aucun montant ne vous a été facturé.",
+			"paymentReceivedYourPlanIs": "Paiement reçu. Votre forfait sera mis à jour ici dans un instant.",
+			"creditsUsed": "Crédits utilisés",
+			"yourPlanIsCancelledAnd": "Votre forfait est résilié et prend fin le {{value}}.",
+			"manageBilling": "Gérer la facturation",
+			"paidPlansAndExtraCredits": "Les forfaits payants et les crédits supplémentaires pour les boutiques WooCommerce arrivent bientôt.",
+			"extraCreditsAreAvailableOn": "Les crédits supplémentaires sont disponibles avec les forfaits payants.",
+			"comingSoon": "Bientôt disponible"
+		}
+	},
+	"errors": {
+		"shopify502": "Impossible de joindre Kairopop. Réessayez dans un instant.",
+		"tunnel530": "Impossible de joindre Kairopop. Réessayez dans un instant.",
+		"store": {
+			"reauth_required": "Kairopop ne peut plus accéder à votre boutique. Déconnectez-la puis reconnectez-la.",
+			"scope_missing": "Kairopop ne peut plus accéder à votre boutique. Déconnectez-la puis reconnectez-la."
+		},
+		"discount": {
+			"code_taken": "Ce code est déjà utilisé par un autre code promo. Choisissez un code différent.",
+			"rejected": "WooCommerce n’a pas accepté le code promo : {{message}}"
+		}
+	},
+	"flow": {
+		"config": {
+			"triggers": {
+				"collection_page": "Page de catégorie"
+			}
+		}
+	}
+}

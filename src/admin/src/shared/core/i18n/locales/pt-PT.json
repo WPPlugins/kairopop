@@ -1,0 +1,1017 @@
+{
+  "app": {
+    "title": "Kairopop"
+  },
+  "nav": {
+    "home": "Início",
+    "settings": "Definições",
+    "subscription": "Subscrição",
+    "integrations": "Integrações",
+    "help": "Ajuda"
+  },
+  "common": {
+    "back": "Voltar",
+    "loading": "A carregar",
+    "retry": "Tentar de novo"
+  },
+  "errors": {
+    "requestFailed": "Falha no pedido",
+    "invalidRequest": "Pedido inválido",
+    "httpStatus": "{{prefix}} com o estado {{status}}",
+    "shopify502": "A ligação à Shopify falhou (502). Atualize a app e tente novamente. Se o problema persistir, volte a autorizar a loja.",
+    "tunnel530": "O túnel de desenvolvimento está offline (HTTP 530). Reinicie a sessão de desenvolvimento da app Shopify e abra o URL de pré-visualização mais recente.",
+    "generic": "Ocorreu um erro. Tente novamente.",
+    "store": {
+      "not_found": "Loja não encontrada.",
+      "invalid_locale": "Preferência de idioma não suportada.",
+      "reauth_required": "É necessário voltar a autenticar a loja. Volte a autorizar a app.",
+      "scope_missing": "Aprove a nova permissão de descontos: volte a abrir a app a partir da Shopify e aceite as permissões atualizadas."
+    },
+    "billing": {
+      "integrations_locked": "As integrações estão disponíveis nos planos pagos."
+    },
+    "integrations": {
+      "verify_failed": "Não foi possível ligar. Verifique a chave de API e tente novamente.",
+      "unknown_destination": "Escolha uma lista da conta ligada.",
+      "not_found": "Essa integração não está ligada.",
+      "unknown_provider": "Integração desconhecida.",
+      "missing_api_url": "O ActiveCampaign requer um URL de API."
+    },
+    "campaign": {
+      "threshold_required": "Defina um limite do carrinho antes de publicar esta campanha.",
+      "invalid_threshold": "O limite do carrinho tem de ser um valor positivo.",
+      "invalid_cta_url": "A ligação do botão tem de ser um caminho da sua loja.",
+      "invalid_privacy_url": "A ligação de privacidade deve ser uma página da sua loja ou um endereço https://.",
+      "set_requires_link": "As ofertas de conjunto precisam de uma ligação para o conjunto: escolha o produto conjunto ou uma coleção antes de publicar.",
+      "discount_not_allowed": "Esta oferta não usa código de desconto. Remova o código e tente novamente.",
+      "create_failed": "Não foi possível criar um rascunho para esta oferta. Tente novamente; se continuar a acontecer, contacte o suporte.",
+      "invalid_trigger": "Este plano usa um acionador de apresentação que a app não suporta. Escolha outro acionador e guarde novamente.",
+      "invalid_schedule": "A programação selecionada não é suportada. Escolha outra.",
+      "invalid_audience": "O público selecionado não é suportado. Escolha outro.",
+      "invalid_size": "O tamanho de popup selecionado não é suportado.",
+      "invalid_position": "A posição de popup selecionada não é suportada.",
+      "invalid_color": "Uma das cores não é um código hex válido (por exemplo, #047857).",
+      "unknown_offer": "Esta oferta já não está disponível. Escolha outra.",
+      "unsupported_format": "O formato desta oferta ainda não pode ser usado numa campanha.",
+      "unknown_template": "Este modelo não está disponível. Escolha outro.",
+      "unknown_design": "Este modelo não pode ser usado com esta oferta. Escolha outro.",
+      "not_draft": "Só é possível editar rascunhos de campanha.",
+      "not_publishable": "Só é possível publicar rascunhos ou campanhas em pausa.",
+      "game_requires_discount": "Os pop-ups de jogo precisam de um código de desconto. Escolha um antes de publicar.",
+      "invalid_game_segments": "O número de fatias deve estar entre 3 e 10.",
+      "not_paused": "Só as campanhas em pausa podem ser arquivadas. Coloque primeiro a campanha em pausa.",
+      "not_archived": "Só as campanhas arquivadas podem ser restauradas.",
+      "name_required": "Introduza um nome para a campanha.",
+      "duplicate": "Já existe uma campanha com as mesmas definições (#{{number}}).",
+      "unique_codes_need_discount": "Os códigos únicos precisam de um desconto. Escolha ou crie um primeiro.",
+      "unique_codes_plan": "Os códigos únicos estão nos planos pagos. Faça upgrade ou desative-os para publicar.",
+      "invalid_unique_codes": "A definição de códigos únicos deve estar ativada ou desativada.",
+      "ab_tests_plan": "Os testes A/B estão nos planos pagos.",
+      "experiment_control_inactive": "A campanha de comparação já não está ativa. Volte a publicá-la ou crie uma campanha normal.",
+      "experiment_running": "Esta campanha já está num teste A/B. Termine esse teste primeiro.",
+      "experiment_not_found": "Este teste A/B já não existe.",
+      "experiment_ended": "Este teste A/B já terminou.",
+      "experiment_invalid_arm": "Escolha que versão manter.",
+      "invalid_targeting": "Uma definição de segmentação é inválida. Verifique {{field}} e tente novamente.",
+      "invalid_second_step": "Reveja o segundo passo: uma pergunta e 2 a 4 respostas.",
+      "invalid_display": "Esta apresentação não é suportada. Escolha outra.",
+      "game_display_unsupported": "Os pop-ups de jogo não podem ser apresentados como barra. Escolha pop-up ou painel deslizante.",
+      "invalid_teaser": "A definição do separador deve estar ativada ou desativada."
+    },
+    "discount": {
+      "invalid_code": "Use 3 a 40 letras, algarismos, hífenes ou sublinhados.",
+      "invalid_value": "Introduza um valor superior a 0 (até 100 para percentagem).",
+      "code_taken": "Esse código já é usado por outro desconto. Escolha outro.",
+      "rejected": "A Shopify não aceitou o desconto: {{message}}"
+    },
+    "agent": {
+      "request_expired": "Este pedido de ligação expirou. Comece de novo no seu assistente.",
+      "scope_not_requested": "O assistente não pediu acesso de escrita.",
+      "connection_not_found": "Essa ligação já não existe."
+    }
+  },
+  "billing": {
+    "status": {
+      "active": "Ativo",
+      "trialing": "Período experimental",
+      "cancelled": "Cancelado",
+      "frozen": "Congelado",
+      "pending": "Pendente",
+      "none": "Nenhum plano selecionado",
+      "expired": "Avaliação terminada"
+    },
+    "pageTitle": "Subscrição",
+    "pageDescription": "O seu plano atual, os créditos restantes e as atualizações.",
+    "currentPlan": "Plano atual",
+    "creditsRemaining": "Restam {{remaining}} de {{total}} créditos",
+    "creditsExhausted": "Utilizou todos os créditos deste período. Escolha um plano para continuar.",
+    "perMonth": "/ mês",
+    "perYear": "/ ano",
+    "current": "Atual",
+    "choose": "Escolher",
+    "monthlyImpressions": "{{count}} créditos / mês",
+    "activating": "A atualizar o plano",
+    "activateFailed": "Não foi possível atualizar o plano. Tente novamente.",
+    "interval": {
+      "monthly": "Mensal",
+      "annual": "Anual"
+    },
+    "features": {
+      "one_active_popup": "1 pop-up ativo",
+      "all_layout_types": "Todos os layouts e pop-ups de IA",
+      "advanced_targeting": "Segmentação avançada e personalização",
+      "unlimited_popups": "Pop-ups e pop-ups de IA ilimitados",
+      "all_builder_features": "Todas as funcionalidades do editor",
+      "all_integrations": "Todas as integrações",
+      "priority_support": "Suporte prioritário",
+      "branding": "Selo “Powered by Kairopop” nos pop-ups",
+      "unique_codes": "Código único por cliente",
+      "ab_tests": "Testes A/B",
+      "lift_measurement": "Medição de impacto (encomendas extra)",
+      "credit_packs": "Créditos extra quando acabarem"
+    },
+    "renewsOn": "Os créditos renovam-se a {{date}}.",
+    "quotaLow": "{{percent}}% dos créditos deste período foram utilizados. Os pop-ups param quando acabarem; renovam-se a {{date}}.",
+    "quotaExhausted": "Os seus pop-ups estão em pausa: os créditos deste período esgotaram-se. Retomam a {{date}}, ou atualize o plano para os manter ativos já.",
+    "planInactive": "O seu plano não está ativo, por isso os pop-ups não são apresentados. Escolha um plano para continuar.",
+    "viewPlans": "Ver planos",
+    "trialName": "Avaliação gratuita",
+    "trialLength": "{{count}} dias",
+    "trialImpressions": "{{count}} créditos no total",
+    "trialEndsOn": "A sua avaliação termina a {{date}}.",
+    "trialEnded": "A sua avaliação gratuita terminou, por isso os pop-ups não são apresentados. Escolha um plano para continuar.",
+    "trialOnce": "Uma vez por loja. As integrações estão incluídas num plano pago.",
+    "quotaLowTrial": "{{percent}}% dos seus créditos de avaliação foram utilizados. Os pop-ups param quando acabarem; a sua avaliação termina a {{date}}.",
+    "quotaExhaustedTrial": "Os seus pop-ups estão em pausa: os créditos de avaliação esgotaram-se. Escolha um plano para os manter ativos.",
+    "recommended": "Recomendado",
+    "billingPeriod": "Período de faturação",
+    "annualSavings": "Cerca de 2 meses grátis",
+    "annualNote": "Faturação anual. Os créditos renovam-se todos os meses.",
+    "credits": {
+      "title": "Créditos extra",
+      "description": "Os seus créditos acabaram antes da renovação? Adicione um pacote. Os créditos extra não expiram e são usados depois dos créditos mensais do seu plano.",
+      "remaining": "Restam {{count}} créditos extra",
+      "added": "Foram adicionados {{count}} créditos extra. Os pop-ups continuam ativos.",
+      "unavailablePlan": "Os créditos extra estão disponíveis nos planos mensais pagos.",
+      "unavailableAnnual": "A Shopify não pode adicionar créditos extra a planos anuais. Mude para um plano mensal para os comprar.",
+      "packCredits": "{{count}} créditos",
+      "buy": "Comprar créditos extra",
+      "confirmTitle": "Comprar {{count}} créditos extra?",
+      "confirmAction": "Comprar por {{price}}",
+      "cancel": "Cancelar",
+      "confirmBody": "{{price}} é adicionado à sua próxima fatura da Shopify. Os {{count}} créditos são adicionados de imediato, não expiram e são usados depois dos créditos mensais do seu plano.",
+      "failed": "A compra não foi concluída. Tente novamente; não será cobrado duas vezes."
+    }
+  },
+  "help": {
+    "pageTitle": "Ajuda",
+    "pageDescription": "Respostas rápidas às perguntas mais frequentes.",
+    "search": "Pesquisar perguntas",
+    "filterLabel": "Filtrar por tema",
+    "filters": {
+      "all": "Todos",
+      "popups": "Pop-ups e Companion",
+      "offers": "Ofertas e descontos",
+      "emails": "E-mails e integrações",
+      "billing": "Planos e faturação"
+    },
+    "empty": "Não foi encontrada uma resposta rápida. Consulte o Centro de Ajuda completo.",
+    "readGuide": "Ler o guia completo",
+    "helpCenter": {
+      "title": "Centro de Ajuda do Kairopop",
+      "description": "Guias passo a passo para cada funcionalidade, da configuração à leitura dos seus resultados.",
+      "visit": "Visitar o Centro de Ajuda",
+      "gettingStarted": "Guia de introdução"
+    },
+    "support": {
+      "title": "Ainda precisa de ajuda?",
+      "description": "Indique o endereço da sua loja e o número da campanha para que possamos ajudar mais depressa.",
+      "contact": "Contactar o suporte"
+    },
+    "faq": {
+      "popupNotShowing": {
+        "question": "O meu pop-up não aparece na loja",
+        "intro": "Verifique estes pontos por ordem:",
+        "checks": {
+          "embed": "A incorporação da aplicação Kairopop está ativada no seu tema publicado (Editor de temas → Incorporações de aplicações).",
+          "active": "A campanha está ativa, não é um rascunho nem está em pausa.",
+          "plan": "Ainda tem créditos e o seu período experimental ou plano está ativo. Consulte <b>{{subscription}}</b>.",
+          "page": "Está na página exigida pelo acionador e corresponde à segmentação (dispositivo, país, agendamento, público).",
+          "seen": "Ainda não fechou nem utilizou este pop-up. O Kairopop oculta-o durante algum tempo, por isso teste numa nova janela privada."
+        }
+      },
+      "fewOpportunities": {
+        "question": "Porque é que o Companion mostra poucas ou nenhumas oportunidades?",
+        "answer": "Lojas novas com poucas encomendas ainda não acionam a maioria das regras. O Companion sugere então próximos passos e campanhas sazonais, e pode sempre começar a partir de um objetivo."
+      },
+      "numbersDiffer": {
+        "question": "Porque é que os meus números diferem do Shopify Analytics?",
+        "answer": "O Kairopop conta as visualizações de pop-ups e só atribui encomendas associadas a um pop-up através do código de desconto ou da marcação do carrinho. O Shopify Analytics conta todas as sessões e encomendas."
+      },
+      "duplicateWarning": {
+        "question": "Porque recebo um aviso de que uma campanha já tem estas definições?",
+        "answer": "Publicar faria o mesmo pop-up ser executado duas vezes. Abra ou reative a campanha existente, ou escolha <b>{{publishAnyway}}</b>."
+      },
+      "discountNotApplied": {
+        "question": "O pop-up promete um desconto, mas os clientes não o recebem",
+        "answer": "Selecione um código de desconto no plano ou configure um desconto automático na Shopify. Para ofertas de brinde, crie um desconto automático \"Compre X, leve Y\" na Shopify."
+      },
+      "discountPermissions": {
+        "question": "Os códigos de desconto não carregam ou não consigo criar um desconto",
+        "answer": "Volte a abrir a aplicação a partir do admin da Shopify e aceite as permissões atualizadas."
+      },
+      "codeTaken": {
+        "question": "Porque é que o meu código de desconto já está a ser utilizado?",
+        "answer": "Os códigos de desconto são únicos na sua loja Shopify, por isso outro desconto já utiliza este código. Escolha um código diferente."
+      },
+      "emailsNotSyncing": {
+        "question": "Os e-mails não chegam à minha ferramenta de e-mail",
+        "answer": "As integrações requerem um plano pago. Em <b>{{integrations}}</b>, verifique se a integração está ativada e leia o erro no respetivo cartão. Se a chave de API foi rejeitada, clique em <b>{{reconnect}}</b>. Só são enviados os e-mails recolhidos após a ligação."
+      },
+      "emailsNotInShopify": {
+        "question": "Os e-mails não aparecem nos clientes da Shopify",
+        "answer": "Se o cartão <b>{{shopifyCustomers}}</b> em <b>{{integrations}}</b> mostrar <b>{{needsPermission}}</b>, aprove as permissões atualizadas. Os e-mails pendentes são adicionados automaticamente."
+      },
+      "credits": {
+        "question": "O que consome um crédito?",
+        "answer": "Cada visualização de pop-up consome um crédito, contado no máximo uma vez por visitante, por campanha, por dia. Os créditos renovam-se todos os meses na data de aniversário do início do período experimental e os créditos não utilizados não transitam."
+      },
+      "outOfCredits": {
+        "question": "O que acontece quando os créditos acabam?",
+        "answer": "Os pop-ups ficam em pausa até os créditos serem renovados. Para os manter ativos, faça upgrade ou compre créditos adicionais em <b>{{subscription}}</b>. Nada é cobrado automaticamente e as suas campanhas, definições e e-mails recolhidos são mantidos."
+      }
+    }
+  },
+  "shell": {
+    "brand": {
+      "title": "Kairopop",
+      "subtitle": "Shopify Embedded Admin"
+    },
+    "account": {
+      "merchant": "Comerciante",
+      "plan": "Plano inicial",
+      "menu": "Conta",
+      "settings": "Definições",
+      "planMenu": "Plano de subscrição",
+      "billing": "Faturação",
+      "signOut": "Sair",
+      "stub": "As preferências da conta abrem aqui.",
+      "stubBody": "Os controlos de plano e faturação chegam numa fase posterior.",
+      "sections": {
+        "settings": "Definições",
+        "plan": "Plano de subscrição",
+        "billing": "Faturação",
+        "activity": "Atividade recente"
+      }
+    }
+  },
+  "settings": {
+    "titleBar": "Definições",
+    "headerTitle": "Definições",
+    "headerDescription": "Gira o idioma da app, o esquema da página e outras preferências desta loja.",
+    "language": {
+      "title": "Idioma",
+      "description": "O idioma da interface da app é guardado para esta loja. Os formatos de data e número continuam a seguir a região do admin da Shopify.",
+      "label": "Idioma da app",
+      "loading": "A carregar definições de idioma",
+      "saved": "Idioma guardado",
+      "saveFailed": "Não foi possível guardar o idioma. Tente novamente."
+    },
+    "layout": {
+      "title": "Esquema da página",
+      "description": "Escolha onde o Companion aparece em ecrãs largos. Em ecrãs estreitos, os painéis empilham na vertical.",
+      "label": "Posição do Companion",
+      "loading": "A carregar definições de esquema",
+      "saved": "Esquema guardado",
+      "saveFailed": "Não foi possível guardar o esquema. Tente novamente.",
+      "optionDefault": "Predefinição",
+      "optionDefaultHelp": "No ecrã inicial, o Companion fica acima das campanhas. Fluxos e definições usam a largura total.",
+      "optionLeft": "Companion à esquerda",
+      "optionLeftHelp": "Mantenha o Companion fixo à esquerda enquanto trabalha.",
+      "optionRight": "Companion à direita",
+      "optionRightHelp": "Mantenha o Companion fixo à direita enquanto trabalha."
+    }
+  },
+  "companion": {
+    "header": {
+      "title": "Companion AI",
+      "subtitle": "Analisa a sua loja e prioriza oportunidades de popup.",
+      "neverScanned": "Ainda não analisada",
+      "updating": "A atualizar",
+      "justNow": "Agora mesmo",
+      "minutesAgo_one": "Há {{count}} minuto",
+      "minutesAgo_other": "Há {{count}} minutos",
+      "hoursAgo_one": "Há {{count}} hora",
+      "hoursAgo_other": "Há {{count}} horas",
+      "daysAgo_one": "Há {{count}} dia",
+      "daysAgo_other": "Há {{count}} dias",
+      "readMore": "Ler mais",
+      "readLess": "Ler menos",
+      "suggestions": "Sugestões",
+      "chat": "Chat"
+    },
+    "intro": {
+      "fallback": "Analise a sua loja para identificar necessidades e ofertas.",
+      "healthLabel": "Pontuação de saúde",
+      "scanMeta": "Análise · {{when}}"
+    },
+    "feed": {
+      "foundForYou": "O que encontrei para si",
+      "findingsCount": " · {{count}}",
+      "sectionHint": "Pré-análise concluída · por prioridade",
+      "refresh": "Atualizar",
+      "scanNow": "Analisar loja",
+      "emptyTitle": "Ainda sem conclusões",
+      "emptyBody": "Ainda não foi possível extrair um sinal.",
+      "quickPriority": "Que oportunidades têm maior prioridade?",
+      "quickCart": "Ajude-me a recuperar carrinhos abandonados",
+      "quickGoal": "Criar uma campanha a partir de um objetivo",
+      "chatHint": "Use o botão Chat acima para uma conversa detalhada."
+    },
+    "chat": {
+      "you": "Você",
+      "assistant": "Companion",
+      "greeting": "Olá! Posso orientá-lo na criação de uma campanha de popup. Em que oportunidade vamos trabalhar?",
+      "signalSelectionMessage": "Vamos trabalhar em “{{title}}”.",
+      "signalAssistant": "Abri “{{title}}”. As evidências estão à direita — reveja-as ou aprove para ver as ofertas correspondentes.",
+      "signalStatusAssistant": "Abri “{{title}}”. O estado da campanha está à direita.",
+      "approveUser": "Aprovar e mostrar ofertas",
+      "approveAssistant": "{{need}}: {{count}} planos de oferta prontos. Escolha um para continuar.",
+      "offerSelectionMessage": "Quero “{{title}}”.",
+      "offerAssistant": "“{{title}}” selecionado. Abri o plano à direita — reveja o texto, o gatilho e o desconto antes de publicar.",
+      "goalUser": "Começar por um objetivo",
+      "goalAssistant": "Que objetivo da loja devemos associar às ofertas?",
+      "goalMappedAssistant": "Objetivo associado a “{{need}}”. {{count}} ofertas prontas — escolha uma.",
+      "continueUser": "Sim, vamos continuar.",
+      "continueAssistant": "Ótimo. Reveja o plano à direita. Quando estiver pronto, pré-visualize e publique a partir daí.",
+      "quickOptions": "Entendido. Continue com uma das opções rápidas abaixo para avançarmos no cenário passo a passo.",
+      "catalogEmpty": "Ainda não há oportunidades. Execute uma análise ou comece por um objetivo.",
+      "offersEmpty": "Ainda não há ofertas correspondentes para esta oportunidade.",
+      "goalsEmpty": "Ainda não há objetivos manuais disponíveis.",
+      "choiceGoal": "Começar por um objetivo",
+      "choiceAnother": "Escolher outra oportunidade",
+      "choiceContinue": "Sim, continuar",
+      "choiceRestart": "Reiniciar cenário",
+      "scenarioLabel": "Cenário de chat · configuração interativa de campanha",
+      "restart": "Reiniciar",
+      "typingLabel": "O Companion está a escrever",
+      "typing": "O Companion está a escrever…",
+      "fieldLabel": "Chat do Companion",
+      "placeholder": "Pergunte sobre uma oportunidade, escolha um objetivo ou descreva a campanha que pretende…",
+      "send": "Enviar"
+    },
+    "composer": {
+      "placeholder": "Pergunte ao Companion…",
+      "send": "Enviar"
+    },
+    "signal": {
+      "review": "Rever",
+      "approveOffers": "Aprovar e ver ofertas",
+      "redesignOffers": "Ofertas de redesenho",
+      "campaignDetail": "Detalhes da campanha",
+      "hint": "Dica",
+      "confidence": "{{percent}}% de confiança",
+      "confidenceShort": "Confiança {{percent}}%",
+      "confidenceTooltip": "Pontuação de confiança do Companion para esta sugestão. A confiança aumenta à medida que os sinais se tornam mais claros.",
+      "priority": "Prioridade {{value}}",
+      "impact": {
+        "high": "Impacto elevado",
+        "medium": "Impacto médio",
+        "low": "Impacto reduzido"
+      },
+      "urgency": {
+        "high": "Urgência elevada",
+        "medium": "Urgência média",
+        "low": "Urgência reduzida"
+      },
+      "type": {
+        "cart_abandonment": "Abandono de carrinho",
+        "conversion": "Conversão",
+        "aov": "Valor médio da encomenda",
+        "list_growth": "Crescimento da lista",
+        "low_stock": "Stock baixo",
+        "retention": "Compra repetida",
+        "margin": "Margem",
+        "campaign_status": "Estado da campanha",
+        "seasonal": "Sazonal"
+      },
+      "startExperiment": "Experimentar como teste A/B"
+    }
+  },
+  "overview": {
+    "title": "Campanhas",
+    "contentPanelTitle": "Painel de conteúdo",
+    "welcome": "Bem-vindo a {{name}}",
+    "defaultStoreName": "a sua loja",
+    "description": "Escolha um objetivo. As evidências, os planos de oferta, a pré-visualização e os passos de publicação aparecem aqui.",
+    "newCampaign": "Criar nova campanha",
+    "campaignsHeading": "Campanhas existentes",
+    "deleteDraft": "Eliminar rascunho",
+    "campaignsMeta": "{{count}} registos",
+    "pageRange": "{{start}}–{{end}} de {{total}}",
+    "emptyTitle": "Ainda sem campanhas",
+    "emptyBody": "Quando o Companion encontrar oportunidades, as campanhas aparecerão aqui.",
+    "archivedEmpty": "Sem campanhas arquivadas. As campanhas em pausa que arquivar aparecem aqui.",
+    "tabs": {
+      "current": "Todas"
+    },
+    "searchPlaceholder": "Pesquisar por nome, #número ou código de desconto",
+    "noMatches": "Nenhuma campanha corresponde à pesquisa ou aos filtros.",
+    "filters": {
+      "category": "Objetivo",
+      "discount": "Código de desconto",
+      "discountYes": "Com código de desconto",
+      "discountNo": "Sem código de desconto",
+      "created": "Criação",
+      "createdLastDays": "Últimos {{count}} dias",
+      "stale": "Em pausa há",
+      "staleOlderThan": "{{count}}+ dias"
+    },
+    "sort": {
+      "updated_at": "Última atualização",
+      "updated_atAsc": "Mais antigas primeiro",
+      "updated_atDesc": "Mais recentes primeiro",
+      "created_at": "Criação",
+      "created_atAsc": "Mais antigas primeiro",
+      "created_atDesc": "Mais recentes primeiro",
+      "name": "Nome",
+      "nameAsc": "A–Z",
+      "nameDesc": "Z–A",
+      "number": "Número",
+      "numberAsc": "Menor primeiro",
+      "numberDesc": "Maior primeiro"
+    },
+    "stale": {
+      "title": "Campanhas em pausa há {{days}}+ dias: {{count}}",
+      "body": "Arquive-as para manter a lista organizada. Os resultados são mantidos e pode restaurá-las a qualquer momento.",
+      "show": "Mostrar",
+      "archiveAll": "Arquivar todas ({{count}})",
+      "confirmTitle": "Arquivar campanhas em pausa ({{count}})?",
+      "confirmBody": "Saem da lista principal. Resultados e leads são mantidos; restaure-as no separador Arquivadas.",
+      "archived": "Campanhas arquivadas: {{count}}."
+    }
+  },
+  "flow": {
+    "steps": {
+      "goal": "Objetivo",
+      "evidence": "Evidências",
+      "offer": "Oferta",
+      "plan": "Plano",
+      "preview": "Pré-visualização",
+      "publish": "Publicar"
+    },
+    "overview": {
+      "kicker": "Nova campanha",
+      "title": "Objetivo",
+      "description": "Escolha um objetivo da loja. O passo das evidências é ignorado — segue diretamente para as ofertas correspondentes.",
+      "goalsHeading": "Objetivos",
+      "storeGoalsHeading": "Objetivos da loja",
+      "strategicGoalsHeading": "Estratégicos",
+      "goalsMeta": "{{count}} opções",
+      "goalHelpShow": "O que significa este objetivo?",
+      "goalHelpHide": "Ocultar explicação"
+    },
+    "signal": {
+      "kicker": "Revisão das evidências",
+      "statusKicker": "Estado da campanha",
+      "reasons": "Motivos do diagnóstico",
+      "suggestion": "Sugestão:",
+      "interpretation": "Interpretação do funil",
+      "funnel": "Funil / distribuição das evidências",
+      "samples": "Exemplos de apoio",
+      "samplesEmpty": "Ainda não há linhas de exemplo para este sinal.",
+      "statusHintHeading": "Próximo passo",
+      "statusHintBody": "Abra os detalhes da campanha para ver a lista completa de leads ou redesenhe se o funil parecer fraco.",
+      "openCampaignDetail": "Ir para os detalhes da campanha",
+      "approve": "Aprovar e mostrar ofertas",
+      "redesign": "Mostrar ofertas de redesenho",
+      "updated": "Atualizado: {{when}}",
+      "status": {
+        "active": "Ativa",
+        "paused": "Em pausa",
+        "draft": "Rascunho",
+        "archived": "Arquivada"
+      }
+    },
+    "solutions": {
+      "kicker": "Seleção do plano",
+      "title": "Escolha um plano",
+      "description": "Ofertas padrão para: {{need}}. Escolha uma para continuar.",
+      "standard": "Padrão",
+      "gamified": "Gamificado",
+      "creatingDraft": "A criar rascunho a partir desta oferta…"
+    },
+    "config": {
+      "kicker": "Aprovação do plano",
+      "title": "Eis o que pretendo publicar",
+      "titleWithOffer": "Plano para “{{offer}}”",
+      "description": "O Companion preencheu os campos. Confirme ou edite — a publicação não começa sem aprovação.",
+      "missingDraft": "Nenhum rascunho selecionado. Escolha uma oferta para continuar.",
+      "templateHeading": "Modelo de popup",
+      "templateHint": "{{count}} visuais para esta oferta",
+      "selectTemplate": "Selecionar modelo",
+      "templateEmpty": "Ainda não foi selecionado nenhum modelo",
+      "templateModalTitle": "Selecionar modelo",
+      "closeModal": "Fechar",
+      "previewLabel": "Pré-visualização",
+      "categoryFallback": "Geral",
+      "gamifiedBody": "Tente a sua sorte — pode ganhar um grande desconto.",
+      "gamifiedDismiss": "Não, obrigado",
+      "templateApplied": "Visual “{{name}}” aplicado.",
+      "savedAssistant": "Plano guardado para “{{title}}”. A pré-visualização está aberta à direita.",
+      "continuePreview": "Continuar para a pré-visualização",
+      "discountNone": "Sem código de desconto",
+      "discountHint": "Selecione um código de desconto existente do Shopify ou crie um novo. As definições do desconto nunca são alteradas.",
+      "moreInfo": "Mais informações",
+      "ctaUrlPlaceholder": "/collections/conjuntos-de-oferta",
+      "ctaUrlHint": "Para onde o botão leva os clientes; o código de desconto selecionado é aplicado automaticamente no redirecionamento. Se ficar vazio, o botão mostra o código ou, sem código, apenas fecha o popup.",
+      "ctaUrlInvalid": "Introduza um caminho da sua loja, como /products/… ou /collections/…",
+      "ctaUrlPickProduct": "Escolher produto",
+      "ctaUrlPickCollection": "Escolher coleção",
+      "ctaUrlPickError": "Não foi possível abrir o seletor do Shopify. Escreva o caminho manualmente.",
+      "setLinkHint": "Escolha o produto conjunto criado com o Shopify Bundles ou uma coleção com os produtos do conjunto. Um conjunto sem opções de tamanho ou cor vai diretamente para o carrinho; caso contrário, os clientes escolhem na respetiva página. O código de desconto selecionado é aplicado pelo caminho.",
+      "setLinkMissing": "Escolha o conjunto (produto ou coleção) antes de publicar.",
+      "setBundlesLink": "Criar um conjunto com o Shopify Bundles (gratuito)",
+      "privacy": {
+        "heading": "Ligação de privacidade",
+        "hint": "A caixa de consentimento de e-mail liga à sua página de privacidade. Se ficar vazio, é usada a política de privacidade da sua loja no Shopify. Indique um endereço se tiver uma página de privacidade ou RGPD separada. O texto do consentimento é fixo.",
+        "label": "Página de privacidade",
+        "placeholder": "/policies/privacy-policy ou https://…",
+        "invalid": "Indique uma página da sua loja (/pages/…) ou um endereço https:// completo.",
+        "storePolicy": "Política de privacidade da loja"
+      },
+      "discountError": "Não foi possível carregar os códigos de desconto. Volte a autorizar com read_discounts, se necessário.",
+      "fields": {
+        "headline": "Título / destaque",
+        "cta": "CTA",
+        "incentive": "Texto de apoio",
+        "trigger": "Gatilho",
+        "schedule": "Programação",
+        "audience": "Audiência",
+        "size": "Tamanho",
+        "position": "Posição",
+        "color": "Cor",
+        "colorContainer": "Contentor",
+        "colorButton": "Botão",
+        "colorText": "Texto",
+        "discount": "Código de desconto",
+        "ctaUrl": "Ligação do botão",
+        "setLink": "Conjunto",
+        "threshold": "Limite do carrinho",
+        "gameSegments": "Número de fatias",
+        "display": "Apresentação",
+        "teaser": "Manter um pequeno separador após fechar"
+      },
+      "sizes": {
+        "small": "Pequeno",
+        "medium": "Médio",
+        "large": "Grande"
+      },
+      "positions": {
+        "top_left": "Superior esquerdo",
+        "top_center": "Superior central",
+        "top_right": "Superior direito",
+        "center_left": "Centro à esquerda",
+        "center": "Centro",
+        "center_right": "Centro à direita",
+        "bottom_left": "Inferior esquerdo",
+        "bottom_center": "Inferior central",
+        "bottom_right": "Inferior direito"
+      },
+      "triggers": {
+        "exit_intent_cart": "Exit-intent no carrinho",
+        "cart_idle_45s": "Carrinho inativo 45s",
+        "cart_page": "Página do carrinho",
+        "return_visitor_cart": "Recorrente · carrinho",
+        "return_visitor": "Visitante recorrente",
+        "homepage_delay_8s": "Página inicial · 8s",
+        "homepage_delay_5s": "Página inicial · 5s",
+        "exit_intent": "Exit-intent",
+        "product_page": "Página do produto",
+        "cart_below_threshold": "Carrinho abaixo do limite",
+        "collection_page": "Página da coleção"
+      },
+      "schedules": {
+        "always_on": "Sempre ativo",
+        "business_hours": "Horário de expediente",
+        "campaign_window": "Janela da campanha"
+      },
+      "audiences": {
+        "all_visitors": "Todos os visitantes",
+        "new_visitors": "Novos visitantes",
+        "cart_holders": "Com artigos no carrinho",
+        "returning": "Visitantes recorrentes"
+      },
+      "templateError": "Não foi possível carregar os modelos desta oferta.",
+      "thresholdHint": "O popup só abre enquanto o total do carrinho estiver abaixo deste valor. O Companion sugeriu-o com base no seu valor médio de encomenda.",
+      "thresholdInvalid": "Introduza um valor superior a zero.",
+      "amountPlaceholdersHint": "Use {remaining} para o valor que falta até ao limite e {threshold} para o próprio limite.",
+      "giftSetupHint": "O popup apenas anuncia a oferta. Para a dar realmente, crie no Shopify um desconto automático “Compre X, receba Y” com este valor como compra mínima.",
+      "giftSetupLink": "Abrir descontos do Shopify",
+      "incentiveHint": "Substitui a primeira linha de descrição do modelo. Mantenha-o curto, por exemplo “Portes grátis”.",
+      "discountRequiredWarning": "Este popup promete um desconto, mas nenhum código foi selecionado. Se não configurar um desconto automático no Shopify, os clientes não o receberão.",
+      "discountAutomaticTip": "Esta oferta costuma funcionar melhor como desconto automático no Shopify: os clientes veem o preço reduzido no carrinho sem introduzir um código.",
+      "gameSegmentsHint": "Quantas fatias o jogo mostra (3–10). O jogo calha sempre no código de desconto deste pop-up.",
+      "gameDiscountRequiredWarning": "Os pop-ups de jogo revelam sempre o código de desconto selecionado. Escolha um código antes de publicar.",
+      "newDiscount": {
+        "open": "Criar novo desconto",
+        "title": "Novo desconto",
+        "subtitle": "Criado no seu admin da Shopify e selecionado para esta campanha.",
+        "kind": "Tipo de desconto",
+        "kinds": {
+          "percentage": "Percentagem",
+          "fixed_amount": "Valor fixo",
+          "free_shipping": "Envio gratuito"
+        },
+        "percent": "Percentagem (%)",
+        "amount": "Valor ({{currency}})",
+        "code": "Código",
+        "codeHint": "Letras, algarismos, hífenes ou sublinhados. O cliente escreve-o no checkout.",
+        "minimum": "Encomenda mínima ({{currency}}, opcional)",
+        "endsAt": "Data de fim (opcional)",
+        "oncePerCustomer": "Uma utilização por cliente",
+        "singleUse": "Códigos de utilização única (cada código vale uma vez)",
+        "cancel": "Cancelar",
+        "create": "Criar desconto",
+        "created": "O desconto {{code}} foi criado e selecionado para esta campanha."
+      },
+      "uniqueCodes": {
+        "label": "Dar a cada cliente o seu próprio código",
+        "hint": "Os códigos são adicionados um a um a este desconto, por isso nenhum código partilhado chega a sites de cupões. As encomendas são associadas à campanha pelo código.",
+        "paid": "Os códigos únicos estão nos planos pagos.",
+        "reusableWarning": "Este desconto não tem limite de utilização única, por isso cada código pode ser usado várias vezes. Crie o desconto aqui com “Códigos de utilização única” para que cada código valha uma vez."
+      },
+      "targeting": {
+        "heading": "Segmentação",
+        "hint": "Defina quem vê este pop-up. Deixe um filtro vazio para mostrar a todos.",
+        "devicesLabel": "Dispositivos",
+        "devices": {
+          "all": "Todos os dispositivos",
+          "mobile": "Só telemóveis",
+          "desktop": "Só computador"
+        },
+        "countriesLabel": "Países (códigos de duas letras)",
+        "countriesHint": "Deixe vazio para todos os países.",
+        "countriesInvalid": "Use códigos de país de duas letras separados por vírgulas, p. ex. TR, DE, NL.",
+        "countryModes": {
+          "include": "Só estes países",
+          "exclude": "Todos exceto estes países"
+        },
+        "sourcesLabel": "Origem do tráfego",
+        "sources": {
+          "ai_assistant": "Assistentes de IA (ChatGPT, Gemini…)",
+          "search": "Pesquisa",
+          "social": "Redes sociais",
+          "email": "E-mail",
+          "paid": "Anúncios pagos",
+          "referral": "Outros sites",
+          "direct": "Direto"
+        },
+        "sourcesHint": "Definida na primeira página da visita. Não assinale nada para todas as origens.",
+        "utmSource": "Fonte UTM igual a",
+        "utmCampaign": "Campanha UTM igual a",
+        "delay": "Atraso (segundos)",
+        "scroll": "Profundidade de deslocamento (%)",
+        "timingHint": "Sem atraso, aplica-se o tempo do acionador. Com profundidade, o pop-up espera que o cliente desloque até lá.",
+        "startsOn": "Começa a",
+        "endsOn": "Termina a"
+      },
+      "holdout": {
+        "label": "Grupo de controlo",
+        "hint": "Uma pequena parte dos visitantes elegíveis não vê o pop-up, para que o Kairopop mostre quantas encomendas ele realmente traz.",
+        "options": {
+          "off": "Desativado",
+          "5": "5%",
+          "10": "10%",
+          "20": "20%"
+        }
+      },
+      "secondStep": {
+        "heading": "Formulário em dois passos",
+        "hint": "Depois do email, peça mais uma coisa. O visitante pode saltar; o email já está guardado.",
+        "kinds": {
+          "off": "Desativado",
+          "phone": "Telefone para SMS",
+          "question": "Uma pergunta"
+        },
+        "questionLabel": "Pergunta",
+        "questionPlaceholder": "p. ex. O que procura?",
+        "optionsLabel": "Respostas",
+        "optionAria": "Resposta {{n}}",
+        "optionRequired": "Resposta {{n}}",
+        "optionOptional": "Resposta {{n}} (opcional)",
+        "optionsHint": "De 2 a 4 respostas curtas. A resposta fica guardada no contacto e é enviada para a sua ferramenta de email.",
+        "invalid": "Adicione uma pergunta e pelo menos duas respostas, ou desative o segundo passo."
+      },
+      "displays": {
+        "modal": "Pop-up",
+        "slide_in": "Painel deslizante (canto)",
+        "bar_top": "Barra no topo",
+        "bar_bottom": "Barra no rodapé",
+        "sheet": "Painel inferior"
+      },
+      "displayMobileHint": "Escolha como o popup abre no dispositivo mostrado na pré-visualização.",
+      "plan": {
+        "moreTriggers": "Outros acionadores",
+        "fewerTriggers": "Mostrar menos",
+        "everyone": "Todos veem",
+        "countriesExcluded": "exceto {{list}}",
+        "sourcesCount": "Fontes: {{n}}",
+        "delay": "atraso de {{seconds}} s",
+        "scroll": "deslocamento de {{percent}}%"
+      }
+    },
+    "preview": {
+      "kicker": "Pré-visualização da loja online",
+      "description": "Valide o popup e depois publique-o na loja online.",
+      "storefrontLabel": "Pré-visualização da loja online",
+      "triggerLabel": "Gatilho",
+      "summaryHeading": "Resumo da oferta",
+      "customize": "Personalizar",
+      "customizeSaved": "Texto do popup atualizado — pré-visualização atualizada.",
+      "customizeModal": {
+        "title": "Personalizar popup",
+        "subtitle": "Pré-visualização em direto à esquerda, definições detalhadas à direita.",
+        "previewLabel": "Pré-visualização do popup",
+        "cancel": "Cancelar",
+        "save": "Guardar",
+        "invalidColor": "Use uma cor hex válida, como #047857.",
+        "requiredField": "Este campo não pode ficar em branco."
+      },
+      "complete": "Guardar rascunho",
+      "publish": "Publicar",
+      "publishing": "A publicar…",
+      "publishError": "Não foi possível publicar esta campanha.",
+      "publishAssistant": "“{{title}}” publicada. Verifique o Theme App Embed se o popup ainda não aparecer.",
+      "completeAssistant": "Rascunho pronto: “{{title}}”.",
+      "summary": {
+        "format": "Formato",
+        "incentive": "Texto de apoio",
+        "cta": "CTA",
+        "trigger": "Gatilho",
+        "need": "Necessidade",
+        "discount": "Desconto",
+        "status": "Estado",
+        "display": "Apresentação"
+      },
+      "screenLabel": "Ecrã de pré-visualização",
+      "screenPopup": "Popup",
+      "screenSuccess": "Ecrã de sucesso",
+      "screenStep2": "Passo 2",
+      "success": {
+        "couponTitle": "O teu desconto está pronto!",
+        "couponBody": "Usa este código no checkout, ou aplica-o já e continua a comprar.",
+        "leadTitle": "Obrigado, já estás na lista!",
+        "leadBodyCode": "Aqui está o teu código. Aplica-o já ou copia-o para o checkout.",
+        "leadBody": "Vamos enviar as nossas melhores ofertas diretamente para o teu email.",
+        "codeLabel": "Código de desconto",
+        "copy": "Copiar",
+        "copied": "Copiado",
+        "apply": "Aplicar desconto e continuar",
+        "back": "Voltar às compras",
+        "close": "Fechar"
+      },
+      "step2": {
+        "phoneTitle": "Quer receber SMS também?",
+        "phoneBody": "Adicione o seu número para ter acesso antecipado e ofertas exclusivas por SMS.",
+        "phoneLabel": "Número de telefone",
+        "smsConsent": "Aceito receber de {{shop}} mensagens de texto de marketing automáticas e recorrentes neste número. O consentimento não é condição de compra. Podem aplicar-se tarifas de mensagens e dados. Responda STOP para cancelar.",
+        "questionTitle": "Uma pergunta rápida",
+        "submit": "Continuar",
+        "skip": "Não, obrigado"
+      },
+      "deviceLabel": "Dispositivo de pré-visualização",
+      "devices": {
+        "desktop": "Computador",
+        "mobile": "Telemóvel"
+      },
+      "emailConsent": "Aceito receber e-mails de {{shop}} sobre ofertas e novidades. Posso cancelar a subscrição a qualquer momento.",
+      "privacyLink": "Política de privacidade"
+    },
+    "result": {
+      "kicker": "Publicada",
+      "title": "A campanha está ativa",
+      "descriptionLive": "O popup está ativo. Os visitantes vão vê-lo de acordo com o gatilho.",
+      "descriptionEmbed": "A campanha está ativa. Ative o Theme App Embed para que apareça na sua loja online.",
+      "statusLabel": "Estado",
+      "codeLabel": "Código",
+      "embedHint": "Ative o Kairopop no editor de temas — este é o último passo da publicação, não um assistente de configuração separado.",
+      "openThemeEditor": "Abrir editor de temas",
+      "done": "Concluído",
+      "stepsAria": "Passos de publicação",
+      "success": "Campanha criada com sucesso. Boa sorte!",
+      "steps": {
+        "validate": {
+          "title": "A validar a configuração",
+          "detail": "A verificar título, CTA e gatilho"
+        },
+        "assets": {
+          "title": "A preparar os recursos",
+          "detail": "A compilar os recursos do popup"
+        },
+        "rules": {
+          "title": "A escrever as regras de audiência",
+          "detail": "A guardar audiência e agenda"
+        },
+        "sync": {
+          "title": "A sincronizar com a Shopify",
+          "detail": "A enviar a campanha para a loja"
+        },
+        "activate": {
+          "title": "A ativar a campanha",
+          "detail": "A marcar a campanha como pronta"
+        },
+        "done": {
+          "title": "Publicação concluída",
+          "detail": "A campanha está pronta para ser mostrada"
+        }
+      }
+    },
+    "detail": {
+      "kicker": "Campanha",
+      "description": "Leads recolhidos pelo popup da loja, além do funil de apresentação / dispensa.",
+      "status": "Estado",
+      "trigger": "Gatilho",
+      "funnelHeading": "Funil de conversão",
+      "settingsHeading": "Definições do popup",
+      "viewSettings": "Ver todas as definições",
+      "design": "Design",
+      "stats": {
+        "shown": "Exibido",
+        "dismissed": "Dispensado",
+        "leads": "Leads",
+        "clicks": "Cliques",
+        "orders": "Encomendas",
+        "cvr": "Taxa de leads",
+        "secondStep": "Segundo passo",
+        "secondStepValue": "{{completed}} ({{rate}}%)",
+        "uniqueCodes": "Códigos pessoais",
+        "uniqueCodesValue": "{{issued}} atribuídos · {{redeemed}} usados · {{available}} disponíveis"
+      },
+      "leadsHeading": "E-mails recolhidos",
+      "leadsMeta": "{{count}} registos",
+      "leadsEmpty": "Ainda sem leads. Quando os visitantes submeterem o popup, os e-mails aparecerão aqui.",
+      "exportLeads": "Transferir Excel",
+      "col": {
+        "email": "E-mail",
+        "source": "Origem",
+        "created": "Recolhido em",
+        "secondStep": "Telefone / resposta"
+      },
+      "pause": "Pausar campanha",
+      "resume": "Retomar campanha",
+      "actionError": "Não foi possível atualizar o estado da campanha.",
+      "pausedAssistant": "“{{title}}” em pausa. Deixará de ser mostrada na loja.",
+      "resumedAssistant": "“{{title}}” retomada. Está novamente ativa na loja.",
+      "rename": "Mudar o nome",
+      "renameLabel": "Nome da campanha",
+      "renameSave": "Guardar",
+      "renameCancel": "Cancelar",
+      "archive": "Arquivar",
+      "unarchive": "Restaurar",
+      "archiveHint": "Coloque a campanha em pausa para a arquivar.",
+      "archivedNotice": "Esta campanha está arquivada. Os resultados são mantidos; restaure-a para a retomar.",
+      "archivedAssistant": "“{{title}}” arquivada. Encontra-a nas campanhas arquivadas.",
+      "unarchivedAssistant": "“{{title}}” restaurada em pausa. Retome-a para voltar a mostrá-la na loja.",
+      "copy": "Duplicar",
+      "copiedAssistant": "Cópia em rascunho “{{title}}” criada. Ajuste-a e publique quando estiver pronta."
+    },
+    "duplicate": {
+      "title": "A #{{number}} “{{name}}” já tem estas definições ({{status}}).",
+      "body": "Publicar esta faria o mesmo pop-up aparecer duas vezes. Pode usar a campanha existente.",
+      "reactivate": "Reativar #{{number}}",
+      "open": "Abrir #{{number}}",
+      "publishAnyway": "Publicar mesmo assim"
+    },
+    "experiment": {
+      "started": "Teste A/B para “{{title}}”: escolha uma nova versão. Vai partilhar o tráfego com a campanha ativa.",
+      "heading": "Teste A/B",
+      "arms": {
+        "control": "Original",
+        "challenger": "Nova versão"
+      },
+      "thisCampaign": "esta campanha",
+      "armMeta": "{{conversions}} de {{shown}} visualizações",
+      "kept": "{{arm}} mantida; a outra versão está em pausa.",
+      "stopped": "Teste parado; a nova versão está em pausa.",
+      "winner": "{{arm}} está à frente por {{lift}}. Mantenha-a para pausar a outra versão.",
+      "noDifference": "Após {{days}} dias não há diferença clara. Mantenha qualquer uma.",
+      "collecting": "A recolher dados: {{shown}} de {{target}} visualizações por versão.",
+      "metrics": {
+        "leads": "Taxa de subscrição",
+        "engagement": "Taxa de interação",
+        "orders": "Taxa de encomendas"
+      },
+      "keepChallenger": "Manter nova versão",
+      "keepControl": "Manter original",
+      "stop": "Parar teste",
+      "publishNote": "Publicar inicia um teste A/B: esta versão e a campanha ativa partilham o tráfego 50/50."
+    },
+    "lift": {
+      "heading": "Impacto (encomendas extra)",
+      "groups": {
+        "exposed": "Viram o pop-up",
+        "holdout": "Grupo de controlo"
+      },
+      "groupMeta": "{{ordering}} de {{visitors}} visitantes encomendaram",
+      "off": "A medição de impacto está desativada. Ative um grupo de controlo nas definições da campanha para ver quantas encomendas este pop-up traz realmente. (Campanhas em teste A/B não são medidas.)",
+      "collecting": "A recolher dados: {{visitors}} de {{target}} visitantes do grupo de controlo ({{percent}}% dos visitantes elegíveis não veem o pop-up).",
+      "positive": "Este pop-up trouxe cerca de {{orders}} encomendas extra (≈ {{revenue}}): {{points}} pontos percentuais a mais de visitantes encomendaram do que no grupo de controlo.",
+      "negative": "Quem viu o pop-up encomendou menos do que o grupo de controlo ({{points}} pontos). Experimente outra oferta.",
+      "unclear": "Ainda sem efeito claro: a diferença está entre {{low}} e {{high}} pontos.",
+      "share": "{{percent}}% no grupo de controlo"
+    }
+  },
+  "integrations": {
+    "pageTitle": "Integrações",
+    "pageDescription": "Envie os novos e-mails dos popups para as ferramentas de marketing que já utiliza.",
+    "lockedTitle": "As integrações estão disponíveis nos planos pagos",
+    "lockedBody": "Mude de plano para ligar Klaviyo, Brevo, ActiveCampaign ou Mailchimp. Até lá, os e-mails dos popups ficam nesta app.",
+    "upgrade": "Ver planos",
+    "new": "Nova",
+    "emptyTitle": "Ainda sem integrações",
+    "emptyBody": "Ligue uma ferramenta de marketing e ela aparecerá aqui.",
+    "modalTitle": "Nova integração",
+    "modalTitleUpdate": "Atualizar chave de API",
+    "provider": "Fornecedor",
+    "cancel": "Cancelar",
+    "apiKey": "Chave de API",
+    "apiUrl": "URL da API",
+    "verify": "Testar ligação",
+    "list": "Lista",
+    "save": "Guardar",
+    "enabled": "Ativada",
+    "disabled": "Desativada",
+    "notConnected": "Não ligada",
+    "turnOff": "Desativar",
+    "turnOn": "Ativar",
+    "disconnect": "Desligar",
+    "reconnect": "Atualizar chave",
+    "providers": {
+      "klaviyo": "Klaviyo",
+      "brevo": "Brevo",
+      "activecampaign": "ActiveCampaign",
+      "mailchimp": "Mailchimp"
+    },
+    "failureKind": {
+      "temporary": "Erro temporário do fornecedor",
+      "rate_limited": "Limite de pedidos atingido",
+      "auth": "Chave de API rejeitada",
+      "validation": "Contacto rejeitado",
+      "provider_error": "Erro inesperado do fornecedor"
+    },
+    "shopifyCustomers": {
+      "title": "Clientes da Shopify",
+      "description": "Cada e-mail recolhido por um pop-up é adicionado aos seus clientes da Shopify com consentimento de marketing por e-mail e a etiqueta “kairopop”. Incluído em todos os planos.",
+      "active": "Ativo",
+      "needsPermission": "Requer permissão",
+      "permissionTitle": "Aprovar acesso a clientes",
+      "permissionBody": "O Kairopop precisa de permissão para adicionar clientes. Volte a abrir a app a partir do admin da Shopify e aprove as permissões atualizadas. Os e-mails recolhidos entretanto são guardados e adicionados depois.",
+      "stats": "{{sent}} adicionados · {{pending}} em espera · {{failed}} com falha",
+      "lastSynced": "Última adição {{date}}",
+      "lastError": "Último erro: {{error}}"
+    }
+  },
+  "amounts": {
+    "remaining": "um pouco",
+    "threshold": "o valor-alvo"
+  },
+  "assistants": {
+    "title": "Assistentes de IA",
+    "description": "Permita que o ChatGPT, Claude, Gemini, Cursor ou o seu próprio agente leiam o diagnóstico do Companion, criem rascunhos de campanhas e consultem resultados. O Shopify Sidekick funciona sem configuração.",
+    "serverUrl": "URL do servidor MCP",
+    "serverUrlHelp": "Adicione este URL como conector no seu assistente. Aprova a ligação aqui, no Kairopop.",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "createToken": "Criar token de API",
+    "empty": "Ainda não há assistentes ligados.",
+    "kindAssistant": "Assistente",
+    "kindToken": "Token de API",
+    "scopeRead": "Apenas leitura",
+    "scopeWrite": "Leitura e escrita",
+    "lastUsed": "Última utilização {{date}}",
+    "neverUsed": "Ainda não utilizado",
+    "revoke": "Revogar",
+    "unnamedAssistant": "Assistente de IA",
+    "createTitle": "Criar token de API",
+    "create": "Criar",
+    "done": "Concluído",
+    "tokenName": "Nome",
+    "tokenNamePlaceholder": "p. ex. O nosso agente de marketing",
+    "allowWrite": "Permitir criar, publicar e pausar campanhas",
+    "allowWriteHelp": "Sem esta permissão, o assistente só pode ler sinais, ofertas e resultados.",
+    "tokenOnce": "Copie este token agora. Não voltará a ser mostrado.",
+    "token": "Token de API",
+    "tokenUsage": "Envie-o como “Authorization: Bearer <token>” para o servidor MCP ou para /api/v1/agent/tools.",
+    "consent": {
+      "title": "Ligar {{client}} ao Kairopop",
+      "body": "{{client}} pretende aceder ao Kairopop para {{shop}}.",
+      "read": "Ler sinais da loja, ofertas, campanhas e resultados",
+      "write": "Criar, publicar e pausar campanhas",
+      "redirect": "Depois de responder, regressa a {{host}}.",
+      "approve": "Permitir",
+      "deny": "Recusar",
+      "backToApp": "Voltar ao Kairopop"
+    }
+  }
+}

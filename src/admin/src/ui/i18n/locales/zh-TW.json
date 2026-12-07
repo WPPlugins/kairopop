@@ -1,0 +1,140 @@
+{
+	"wordpress": {
+		"companionPanel": {
+			"companionCouldNotLoadCheck": "無法載入 Companion。請檢查連線後再試一次。"
+		},
+		"createCouponModal": {
+			"percentageDiscount": "百分比折扣",
+			"fixedCartDiscount": "固定購物車折扣",
+			"newCoupon": "新優惠券",
+			"createdInWoocommerceMarketingCoupons": "已在 WooCommerce → 行銷 → 優惠券中建立，並為此活動選取。",
+			"amount": "金額",
+			"theCouponOnlyTakesEffect": "只有在運送方式允許使用優惠券免運費時，此優惠券才會生效（WooCommerce → 設定 → 運送）。",
+			"couponCode": "優惠券代碼",
+			"lettersDigitsDashesOrUnderscores": "可使用英文字母、數字、連字號或底線。顧客會在結帳時輸入此代碼。",
+			"minimumSpendOptional": "最低消費（選填）",
+			"couponExpiryDateOptional": "優惠券到期日（選填）",
+			"singleUseTheCodeWorks": "單次使用（代碼只能使用一次）",
+			"createCoupon": "建立優惠券",
+			"createdTheCouponAndSelected": "已建立優惠券 {{value}}，並為此活動選取。"
+		},
+		"customizeModal": {
+			"numberOfSlicesInThe": "遊戲的分區數量（3–10）。獎品一律是您選擇的優惠券。"
+		},
+		"homeView": {
+			"removeFilter": "移除 {{value}} 篩選條件",
+			"campaignPages": "活動分頁",
+			"previous": "上一頁",
+			"next": "下一頁",
+			"searchCampaigns": "搜尋活動",
+			"searchAndFilterCampaigns": "搜尋和篩選活動",
+			"sortBy": "排序依據",
+			"sortCampaigns": "排序活動",
+			"clearAll": "全部清除"
+		},
+		"pathPicker": {
+			"nothingFound": "找不到任何內容。"
+		},
+		"targetingFields": {
+			"countriesRule": "國家/地區規則"
+		},
+		"campaignDetailView": {
+			"coupon": "優惠券",
+			"noCoupon": "不使用優惠券",
+			"showingTheLatestOfLead_other": "顯示 {{value2}} 位潛在客戶中最新的 {{value1}} 位。下載 Excel 檔即可查看全部。"
+		},
+		"configView": {
+			"pickTheSetProductOr": "選擇組合商品，或包含組合商品的分類。簡單商品會直接加入購物車；其他商品則由顧客在商品頁面選擇選項。過程中會套用所選優惠券。",
+			"thePageTheButtonOpens": "按鈕開啟的頁面；過程中會套用所選優惠券。留空時，按鈕會顯示代碼；若沒有代碼，則關閉彈出視窗。",
+			"chooseCategory": "選擇分類",
+			"enterAPathOnYour": "輸入您商店上的路徑，例如 /product/… 或 /product-category/…",
+			"pickTheSetAProduct": "發布前請選擇組合（商品或分類）。",
+			"thePopupOnlyAnnouncesThe": "彈出視窗只負責宣傳贈品。若要實際送出贈品，請在 WooCommerce 中設定優惠券或贈品規則，並將此金額設為最低消費。",
+			"openCoupons": "開啟優惠券",
+			"theEmailConsentBoxLinks": "電子郵件同意核取方塊會連結至您的隱私權頁面。留空時會使用 WordPress 中設定的隱私權政策頁面。同意文字本身為固定內容。",
+			"enterAPathOnYour2": "輸入您商店上的路徑或完整的 https:// 網址。",
+			"pickAnExistingWoocommerceCoupon": "選擇現有的 WooCommerce 優惠券或建立新的優惠券。現有優惠券的設定絕不會被更改。",
+			"createANewCoupon": "建立新的優惠券",
+			"manageCoupons": "管理優惠券",
+			"eachVisitorGetsASingle": "每位訪客都會取得一組從此優惠券複製的單次使用代碼，因此共用代碼不會外流到優惠券網站。",
+			"thisCouponHasNoSingle": "此優惠券沒有單次使用限制，因此每個代碼都能使用多次。請在這裡以「單次使用」建立優惠券，讓每個代碼只能使用一次。",
+			"gamePopupsAlwaysRevealThe": "遊戲彈出視窗一律會揭曉所選優惠券。發布前請選擇優惠券。",
+			"thisPopupPromisesADiscount": "此彈出視窗承諾提供折扣，但尚未選擇優惠券，因此顧客不會獲得折扣。",
+			"couldNotLoadYourCoupons": "無法載入您的優惠券。"
+		},
+		"previewView": {
+			"published": "已發布「{{value}}」。"
+		},
+		"resultView": {
+			"syncingToYourStore": "正在同步至您的商店",
+			"publishProgress": "發布進度",
+			"kairopopCouldNotConfirmThe": "Kairopop 無法確認您的商店前台有彈出視窗指令碼。請確認您的佈景主題會輸出頁尾指令碼（wp_footer），且沒有最佳化外掛將其移除。"
+		},
+		"helpPage": {
+			"offersCoupons": "優惠與優惠券",
+			"yourThemePrintsTheWp": "您的佈景主題會輸出 wp_footer 掛鉤。幾乎所有佈景主題都會這麼做；如果 Kairopop 找不到它，會在發布後發出警告。",
+			"whyDoMyNumbersDiffer": "為什麼我的數據與 WooCommerce Analytics 不同？",
+			"kairopopCountsPopupViewsAnd": "Kairopop 會計算彈出視窗瀏覽次數，且只將透過優惠券或購物車標記與彈出視窗連結的訂單歸因於彈出視窗。WooCommerce Analytics 則計算所有訂單。",
+			"thePopupPromisesADiscount": "彈出視窗承諾提供折扣，但顧客沒有拿到",
+			"selectACouponInThe": "請在活動計畫中選取優惠券，或在那裡建立一張。您也可以在 WooCommerce → 行銷 → 優惠券中建立優惠券，再於計畫中選取。",
+			"whyIsMyCouponCode": "為什麼我的優惠券代碼已被使用？",
+			"couponCodesAreUniqueAcross": "優惠券代碼在整個 WooCommerce 商店中是唯一的，因此已有其他優惠券使用此代碼。請選擇其他代碼。",
+			"integrationsRequireAPaidPlan": "整合功能需要付費方案。請在<b>{{value}}</b>中確認整合已開啟，並查看其卡片上的錯誤訊息。若 API 金鑰遭拒，請點擊「更新金鑰」。只會傳送連線後收集的電子郵件。"
+		},
+		"assistantsCard": {
+			"letChatgptClaudeCursorOr": "讓 ChatGPT、Claude、Cursor 或您自己的代理程式讀取 Companion 的診斷、建立活動草稿並回報成效。",
+			"addThisUrlAsA": "在您的助理中將此網址新增為連接器，並提供此頁面上的 API 權杖給它。",
+			"revokeAnythingUsingItLoses": "要撤銷「{{value}}」嗎？使用它的任何項目都會立即失去存取權。"
+		},
+		"integrationsPage": {
+			"emailMarketingIntegrationsArePart": "電子郵件行銷整合屬於付費方案，WooCommerce 版即將推出。在此之前，電子郵件會保留在 Kairopop 中：可從各個活動下載。",
+			"disconnectNewEmailsStopGoing": "要中斷與 {{value}} 的連線嗎？新的電子郵件將不再傳送至該處；已傳送的會保留。",
+			"theKeyWorksButThe": "金鑰有效，但此帳戶沒有任何名單。請在服務供應商中建立名單，然後再測試一次。"
+		},
+		"banner": {
+			"dismiss": "關閉"
+		},
+		"accountSettingsSections": {
+			"companionSFindingsAndOffers": "Companion 的發現與優惠、新活動名稱以及預設彈出視窗文字都會以此語言撰寫。初始為您的網站語言；重新連線商店會將其重設為網站語言。",
+			"connection": "連線",
+			"yourStoreIsConnectedTo": "您的商店已連線至 Kairopop。中斷連線後，彈出視窗會停止顯示，直到您重新連線；活動和收集到的電子郵件會保留。",
+			"store": "商店",
+			"pluginVersion": "外掛版本",
+			"disconnectYourStoreFromKairopop": "要中斷商店與 Kairopop 的連線嗎？重新連線前，彈出視窗將停止顯示。",
+			"disconnectStore": "中斷商店連線"
+		},
+		"appShell": {
+			"aiCompanion": "AI Companion"
+		},
+		"subscriptionPage": {
+			"paymentReceivedYourExtraCredits": "已收到付款。您的額外額度稍後會顯示在這裡。",
+			"checkoutWasCancelledYouWere": "付款已取消，未向您收取任何費用。",
+			"paymentReceivedYourPlanIs": "已收到付款。您的方案稍後會在這裡更新。",
+			"creditsUsed": "已用額度",
+			"yourPlanIsCancelledAnd": "您的方案已取消，將於 {{value}} 結束。",
+			"manageBilling": "管理帳單",
+			"paidPlansAndExtraCredits": "適用於 WooCommerce 商店的付費方案與額外額度即將推出。",
+			"extraCreditsAreAvailableOn": "付費方案可購買額外額度。",
+			"comingSoon": "即將推出"
+		}
+	},
+	"errors": {
+		"shopify502": "無法連上 Kairopop。請稍後再試。",
+		"tunnel530": "無法連上 Kairopop。請稍後再試。",
+		"store": {
+			"reauth_required": "Kairopop 已無法存取您的商店。請中斷連線後重新連線。",
+			"scope_missing": "Kairopop 已無法存取您的商店。請中斷連線後重新連線。"
+		},
+		"discount": {
+			"code_taken": "此代碼已被另一張優惠券使用。請改用其他代碼。",
+			"rejected": "WooCommerce 未接受此優惠券：{{message}}"
+		}
+	},
+	"flow": {
+		"config": {
+			"triggers": {
+				"collection_page": "分類頁面"
+			}
+		}
+	}
+}

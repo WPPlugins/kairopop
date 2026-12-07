@@ -1,0 +1,1017 @@
+{
+  "app": {
+    "title": "[!! Véspér ÁÍ Pópúp Çómpáñíóñ ········ !!]"
+  },
+  "nav": {
+    "home": "[!! Hómé ·· !!]",
+    "settings": "[!! Séttíñgs ··· !!]",
+    "integrations": "[!! Íñtégrátíóñs ···· !!]",
+    "subscription": "[!! Súbsçríptíóñ ···· !!]",
+    "help": "[!! Hélp ·· !!]"
+  },
+  "common": {
+    "back": "[!! Báçk ·· !!]",
+    "loading": "[!! Lóádíñg ··· !!]",
+    "retry": "[!! Rétry ·· !!]"
+  },
+  "errors": {
+    "requestFailed": "[!! Réqúést fáíléd ····· !!]",
+    "invalidRequest": "[!! Íñválíd réqúést ····· !!]",
+    "httpStatus": "[!! {{prefix}} wíth státús {{status}} ·········· !!]",
+    "shopify502": "[!! Thé Shópífy çóññéçtíóñ fáíléd (502). Réfrésh thé ápp áñd try ágáíñ. Íf thé íssúé çóñtíñúés, réáúthórízé thé stóré. ··································· !!]",
+    "tunnel530": "[!! Thé dévélópméñt túññél ís ófflíñé (HTTP 530). Réstárt thé Shópífy ápp dévélópméñt séssíóñ áñd ópéñ thé látést Prévíéw ÚRL. ····································· !!]",
+    "generic": "[!! Sóméthíñg wéñt wróñg. Pléásé try ágáíñ. ············ !!]",
+    "billing": {
+      "integrations_locked": "[!! Íñtégrátíóñs áré áváíláblé óñ á páíd pláñ. ············· !!]"
+    },
+    "integrations": {
+      "verify_failed": "[!! Çóúld ñót çóññéçt. Çhéçk thé ÁPÍ kéy áñd try ágáíñ. ················ !!]",
+      "unknown_destination": "[!! Çhóósé á líst fróm thé çóññéçtéd áççóúñt. ············· !!]",
+      "not_found": "[!! Thát íñtégrátíóñ ís ñót çóññéçtéd. ··········· !!]",
+      "unknown_provider": "[!! Úñkñówñ íñtégrátíóñ. ······ !!]",
+      "missing_api_url": "[!! ÁçtívéÇámpáígñ réqúírés áñ ÁPÍ ÚRL. ··········· !!]"
+    },
+    "store": {
+      "not_found": "[!! Stóré ñót fóúñd. ····· !!]",
+      "invalid_locale": "[!! Úñsúppórtéd láñgúágé préféréñçé. ·········· !!]",
+      "reauth_required": "[!! Stóré ré-áúthéñtíçátíóñ ís réqúíréd. Pléásé réáúthórízé thé ápp. ···················· !!]",
+      "scope_missing": "[!! Áppróvé thé ñéw dísçóúñt pérmíssíóñ: réópéñ thé ápp fróm yóúr Shópífy ádmíñ áñd áççépt thé úpdátéd pérmíssíóñs. ·································· !!]"
+    },
+    "campaign": {
+      "threshold_required": "[!! Sét á çárt thréshóld béfóré públíshíñg thís çámpáígñ. ················ !!]",
+      "invalid_threshold": "[!! Thé çárt thréshóld múst bé á pósítívé ámóúñt. ·············· !!]",
+      "invalid_cta_url": "[!! Thé búttóñ líñk múst bé á páth óñ yóúr stóré. ·············· !!]",
+      "invalid_privacy_url": "[!! Thé príváçy líñk múst bé á págé óñ yóúr stóré ór áñ https:// áddréss. ····················· !!]",
+      "set_requires_link": "[!! Sét ófférs ñééd á líñk tó thé sét: píçk thé sét pródúçt ór á çólléçtíóñ béfóré públíshíñg. ··························· !!]",
+      "discount_not_allowed": "[!! Thís óffér dóésñ’t úsé á dísçóúñt çódé. Rémóvé thé çódé áñd try ágáíñ. ····················· !!]",
+      "create_failed": "[!! Çóúldñ’t çréáté á dráft fór thís óffér. Pléásé try ágáíñ; íf ít kééps háppéñíñg, çóñtáçt súppórt. ······························ !!]",
+      "invalid_trigger": "[!! Thís pláñ úsés á díspláy tríggér thé ápp dóésñ’t súppórt. Çhóósé áñóthér tríggér áñd sávé ágáíñ. ····························· !!]",
+      "invalid_schedule": "[!! Thé séléçtéd sçhédúlé ísñ’t súppórtéd. Çhóósé áñóthér sçhédúlé. ··················· !!]",
+      "invalid_audience": "[!! Thé séléçtéd áúdíéñçé ísñ’t súppórtéd. Çhóósé áñóthér áúdíéñçé. ··················· !!]",
+      "invalid_size": "[!! Thé séléçtéd pópúp sízé ísñ’t súppórtéd. ············ !!]",
+      "invalid_position": "[!! Thé séléçtéd pópúp pósítíóñ ísñ’t súppórtéd. ·············· !!]",
+      "invalid_color": "[!! Óñé óf thé çólórs ísñ’t á válíd héx çódé (é.g. #047857). ················· !!]",
+      "unknown_offer": "[!! Thís óffér ís ñó lóñgér áváíláblé. Píçk áñóthér óffér. ················· !!]",
+      "unsupported_format": "[!! Thís óffér’s fórmát çáñ’t bé úséd fór á çámpáígñ yét. ················ !!]",
+      "unknown_template": "[!! Thís témpláté ísñ’t áváíláblé. Píçk áñóthér témpláté. ················ !!]",
+      "unknown_design": "[!! Thís témpláté çáñ’t bé úséd wíth thís óffér. Píçk áñóthér témpláté. ····················· !!]",
+      "not_draft": "[!! Óñly dráft çámpáígñs çáñ bé édítéd. ··········· !!]",
+      "not_publishable": "[!! Óñly dráft ór páúséd çámpáígñs çáñ bé públíshéd. ··············· !!]",
+      "game_requires_discount": "[!! Gámé pópúps ñééd á dísçóúñt çódé. Çhóósé óñé béfóré públíshíñg. ··················· !!]",
+      "invalid_game_segments": "[!! Thé slíçé çóúñt múst bé bétwééñ 3 áñd 10. ············· !!]",
+      "not_paused": "[!! Óñly páúséd çámpáígñs çáñ bé árçhívéd. Páúsé thé çámpáígñ fírst. ···················· !!]",
+      "not_archived": "[!! Óñly árçhívéd çámpáígñs çáñ bé réstóréd. ············ !!]",
+      "name_required": "[!! Éñtér á çámpáígñ ñámé. ······· !!]",
+      "duplicate": "[!! Á çámpáígñ wíth thé sámé séttíñgs álréády éxísts (#{{number}}). ··················· !!]",
+      "unique_codes_need_discount": "[!! Úñíqúé çódés ñééd á dísçóúñt. Píçk ór çréáté óñé fírst. ················· !!]",
+      "unique_codes_plan": "[!! Úñíqúé çódés áré óñ páíd pláñs. Úpgrádé ór túrñ thém óff tó públísh. ····················· !!]",
+      "invalid_unique_codes": "[!! Úñíqúé çódés múst bé óñ ór óff. ·········· !!]",
+      "ab_tests_plan": "[!! Á/B tésts áré óñ páíd pláñs. ········· !!]",
+      "experiment_control_inactive": "[!! Thé çámpáígñ tó tést ágáíñst ís ñó lóñgér lívé. Públísh ít ágáíñ ór çréáté á régúlár çámpáígñ. ····························· !!]",
+      "experiment_running": "[!! Thís çámpáígñ ís álréády íñ áñ Á/B tést. Éñd thát tést fírst. ··················· !!]",
+      "experiment_not_found": "[!! Thís Á/B tést ñó lóñgér éxísts. ·········· !!]",
+      "experiment_ended": "[!! Thís Á/B tést hás álréády éñdéd. ·········· !!]",
+      "experiment_invalid_arm": "[!! Çhóósé whíçh vérsíóñ tó kéép. ········· !!]",
+      "invalid_targeting": "[!! Óñé óf thé tárgétíñg séttíñgs ísñ’t válíd. Çhéçk {{field}} áñd try ágáíñ. ······················ !!]",
+      "invalid_second_step": "[!! Çhéçk thé séçóñd stép: ádd á qúéstíóñ áñd 2–4 áñswérs. ················· !!]",
+      "invalid_display": "[!! Thís díspláy ísñ’t súppórtéd. Çhóósé áñóthér óñé. ··············· !!]",
+      "game_display_unsupported": "[!! Gámé pópúps çáñ’t bé shówñ ás á bár. Çhóósé pópúp ór slídé-íñ. ··················· !!]",
+      "invalid_teaser": "[!! Thé téásér séttíñg múst bé óñ ór óff. ············ !!]"
+    },
+    "discount": {
+      "invalid_code": "[!! Úsé 3–40 léttérs, dígíts, dáshés ór úñdérsçórés. ··············· !!]",
+      "invalid_value": "[!! Éñtér á válúé ábóvé 0 (úp tó 100 fór á pérçéñtágé). ················ !!]",
+      "code_taken": "[!! Thát çódé ís álréády úséd by áñóthér dísçóúñt. Píçk á dífféréñt çódé. ····················· !!]",
+      "rejected": "[!! Shópífy dídñ’t áççépt thé dísçóúñt: {{message}} ··············· !!]"
+    },
+    "agent": {
+      "request_expired": "[!! Thís çóññéçtíóñ réqúést éxpíréd. Stárt ágáíñ fróm yóúr ássístáñt. ···················· !!]",
+      "scope_not_requested": "[!! Thé ássístáñt díd ñót ásk fór wríté áççéss. ············· !!]",
+      "connection_not_found": "[!! Thát çóññéçtíóñ ñó lóñgér éxísts. ·········· !!]"
+    }
+  },
+  "integrations": {
+    "pageTitle": "[!! Íñtégrátíóñs ···· !!]",
+    "pageDescription": "[!! Séñd ñéw pópúp émáíls tó thé márkétíñg tóóls yóú álréády úsé. ··················· !!]",
+    "lockedTitle": "[!! Íñtégrátíóñs áré óñ páíd pláñs ········· !!]",
+    "lockedBody": "[!! Úpgrádé tó çóññéçt Klávíyó, Brévó, ÁçtívéÇámpáígñ, ór Máílçhímp. Pópúp émáíls stáy íñ thís ápp úñtíl yóú dó. ································· !!]",
+    "upgrade": "[!! Víéw pláñs ··· !!]",
+    "new": "[!! Ñéw ·· !!]",
+    "emptyTitle": "[!! Ñó íñtégrátíóñs yét ······ !!]",
+    "emptyBody": "[!! Çóññéçt á márkétíñg tóól áñd ít wíll shów úp héré. ··············· !!]",
+    "modalTitle": "[!! Ñéw íñtégrátíóñ ····· !!]",
+    "modalTitleUpdate": "[!! Úpdáté ÁPÍ kéy ····· !!]",
+    "provider": "[!! Próvídér ··· !!]",
+    "cancel": "[!! Çáñçél ·· !!]",
+    "apiKey": "[!! ÁPÍ kéy ··· !!]",
+    "apiUrl": "[!! ÁPÍ ÚRL ··· !!]",
+    "verify": "[!! Tést çóññéçtíóñ ····· !!]",
+    "list": "[!! Líst ·· !!]",
+    "save": "[!! Sávé ·· !!]",
+    "enabled": "[!! Óñ ·· !!]",
+    "disabled": "[!! Óff ·· !!]",
+    "notConnected": "[!! Ñót çóññéçtéd ···· !!]",
+    "turnOff": "[!! Túrñ óff ··· !!]",
+    "turnOn": "[!! Túrñ óñ ··· !!]",
+    "disconnect": "[!! Dísçóññéçt ··· !!]",
+    "reconnect": "[!! Úpdáté kéy ··· !!]",
+    "providers": {
+      "klaviyo": "[!! Klávíyó ··· !!]",
+      "brevo": "[!! Brévó ·· !!]",
+      "activecampaign": "[!! ÁçtívéÇámpáígñ ····· !!]",
+      "mailchimp": "[!! Máílçhímp ··· !!]"
+    },
+    "failureKind": {
+      "temporary": "[!! Témpóráry próvídér érrór ········ !!]",
+      "rate_limited": "[!! Ráté límítéd ···· !!]",
+      "auth": "[!! ÁPÍ kéy réjéçtéd ····· !!]",
+      "validation": "[!! Çóñtáçt réjéçtéd ····· !!]",
+      "provider_error": "[!! Úñéxpéçtéd próvídér érrór ········ !!]"
+    },
+    "shopifyCustomers": {
+      "title": "[!! Shópífy çústómérs ······ !!]",
+      "description": "[!! Évéry émáíl á pópúp çólléçts ís áddéd tó yóúr Shópífy çústómérs wíth émáíl márkétíñg çóñséñt áñd thé tág “véspér”. Íñçlúdéd óñ évéry pláñ. ·········································· !!]",
+      "active": "[!! Áçtívé ·· !!]",
+      "needsPermission": "[!! Ñééds pérmíssíóñ ····· !!]",
+      "permissionTitle": "[!! Áppróvé çústómér áççéss ······· !!]",
+      "permissionBody": "[!! Véspér ñééds pérmíssíóñ tó ádd çústómérs. Réópéñ thé ápp fróm yóúr Shópífy ádmíñ áñd áppróvé thé úpdátéd pérmíssíóñs. Émáíls çólléçtéd íñ thé méáñtímé áré képt áñd áddéd áftérwárds. ······················································· !!]",
+      "stats": "[!! {{sent}} áddéd · {{pending}} wáítíñg · {{failed}} fáíléd ················· !!]",
+      "lastSynced": "[!! Lást áddéd {{date}} ······ !!]",
+      "lastError": "[!! Lást érrór: {{error}} ······· !!]"
+    }
+  },
+  "billing": {
+    "status": {
+      "active": "[!! Áçtívé ·· !!]",
+      "trialing": "[!! Tríál ·· !!]",
+      "cancelled": "[!! Çáñçélléd ··· !!]",
+      "frozen": "[!! Frózéñ ·· !!]",
+      "pending": "[!! Péñdíñg ··· !!]",
+      "none": "[!! Ñó pláñ séléçtéd ····· !!]",
+      "expired": "[!! Tríál éñdéd ···· !!]"
+    },
+    "pageTitle": "[!! Súbsçríptíóñ ···· !!]",
+    "pageDescription": "[!! Yóúr çúrréñt pláñ, rémáíñíñg çrédíts, áñd úpgrádés. ················ !!]",
+    "currentPlan": "[!! Çúrréñt pláñ ···· !!]",
+    "creditsRemaining": "[!! {{remaining}} óf {{total}} çrédíts léft ············ !!]",
+    "creditsExhausted": "[!! Yóú hávé úséd áll çrédíts fór thís péríód. Çhóósé á pláñ tó çóñtíñúé. ····················· !!]",
+    "perMonth": "[!! / móñth ··· !!]",
+    "perYear": "[!! / yéár ·· !!]",
+    "current": "[!! Çúrréñt ··· !!]",
+    "choose": "[!! Çhóósé ·· !!]",
+    "monthlyImpressions": "[!! {{count}} çrédíts / móñth ········ !!]",
+    "activating": "[!! Úpdátíñg pláñ ···· !!]",
+    "activateFailed": "[!! Thé pláñ çóúld ñót bé úpdátéd. Pléásé try ágáíñ. ··············· !!]",
+    "interval": {
+      "monthly": "[!! Móñthly ··· !!]",
+      "annual": "[!! Áññúál ·· !!]"
+    },
+    "features": {
+      "one_active_popup": "[!! 1 áçtívé pópúp ····· !!]",
+      "all_layout_types": "[!! Áll láyóút typés áñd ÁÍ pópúps ········· !!]",
+      "advanced_targeting": "[!! Ádváñçéd tárgétíñg áñd pérsóñálízátíóñ ············ !!]",
+      "unlimited_popups": "[!! Úñlímítéd pópúps áñd ÁÍ pópúps ········· !!]",
+      "all_builder_features": "[!! Áll búíldér féátúrés ······ !!]",
+      "all_integrations": "[!! Áll íñtégrátíóñs ····· !!]",
+      "priority_support": "[!! Príóríty súppórt ····· !!]",
+      "branding": "[!! “Pówéréd by Véspér” bádgé óñ pópúps ··········· !!]",
+      "unique_codes": "[!! Úñíqúé çódé pér shóppér ······· !!]",
+      "ab_tests": "[!! Á/B tésts ··· !!]",
+      "lift_measurement": "[!! Líft méásúréméñt (éxtrá órdérs) ·········· !!]",
+      "credit_packs": "[!! Éxtrá çrédíts whéñ yóú rúñ óút ········· !!]"
+    },
+    "renewsOn": "[!! Çrédíts réñéw óñ {{date}}. ········ !!]",
+    "quotaLow": "[!! {{percent}}% óf thís péríód’s çrédíts áré úséd. Pópúps stóp whéñ théy rúñ óút; çrédíts réñéw óñ {{date}}. ································ !!]",
+    "quotaExhausted": "[!! Yóúr pópúps áré páúséd: thís péríód’s çrédíts áré úséd úp. Théy résúmé óñ {{date}}, ór úpgrádé tó kéép thém rúññíñg ñów. ···································· !!]",
+    "planInactive": "[!! Yóúr pláñ ísñ’t áçtívé, só pópúps áréñ’t shówíñg. Çhóósé á pláñ tó çóñtíñúé. ······················· !!]",
+    "viewPlans": "[!! Víéw pláñs ··· !!]",
+    "trialName": "[!! Fréé tríál ··· !!]",
+    "trialLength": "[!! {{count}} dáys ····· !!]",
+    "trialImpressions": "[!! {{count}} çrédíts íñ tótál ········ !!]",
+    "trialEndsOn": "[!! Yóúr tríál éñds óñ {{date}}. ········· !!]",
+    "trialEnded": "[!! Yóúr fréé tríál hás éñdéd, só pópúps áréñ’t shówíñg. Çhóósé á pláñ tó çóñtíñúé. ························ !!]",
+    "trialOnce": "[!! Óñçé pér stóré. Íñtégrátíóñs çómé wíth á páíd pláñ. ················ !!]",
+    "quotaLowTrial": "[!! {{percent}}% óf yóúr tríál çrédíts áré úséd. Pópúps stóp whéñ théy rúñ óút; yóúr tríál éñds óñ {{date}}. ································ !!]",
+    "quotaExhaustedTrial": "[!! Yóúr pópúps áré páúséd: yóúr tríál çrédíts áré úséd úp. Çhóósé á pláñ tó kéép thém rúññíñg. ···························· !!]",
+    "recommended": "[!! Réçómméñdéd ···· !!]",
+    "billingPeriod": "[!! Bíllíñg péríód ····· !!]",
+    "annualSavings": "[!! Ábóút 2 móñths fréé ······ !!]",
+    "annualNote": "[!! Bílléd yéárly. Çrédíts réñéw évéry móñth. ············· !!]",
+    "credits": {
+      "title": "[!! Éxtrá çrédíts ···· !!]",
+      "description": "[!! Ráñ óút béfóré yóúr çrédíts réñéw? Ádd á páçk. Éxtrá çrédíts ñévér éxpíré áñd áré úséd áftér yóúr pláñ’s móñthly çrédíts. ····································· !!]",
+      "remaining": "[!! {{count}} éxtrá çrédíts léft ········· !!]",
+      "added": "[!! {{count}} éxtrá çrédíts áddéd. Pópúps kéép rúññíñg. ················ !!]",
+      "unavailablePlan": "[!! Éxtrá çrédíts áré áváíláblé óñ móñthly páíd pláñs. ··············· !!]",
+      "unavailableAnnual": "[!! Shópífy çáñ’t ádd éxtrá çrédíts tó áññúál pláñs. Swítçh tó á móñthly pláñ tó búy thém. ·························· !!]",
+      "packCredits": "[!! {{count}} çrédíts ······ !!]",
+      "buy": "[!! Búy éxtrá çrédíts ······ !!]",
+      "confirmTitle": "[!! Búy {{count}} éxtrá çrédíts? ········· !!]",
+      "confirmAction": "[!! Búy fór {{price}} ······ !!]",
+      "cancel": "[!! Çáñçél ·· !!]",
+      "confirmBody": "[!! {{price}} ís áddéd tó yóúr ñéxt Shópífy bíll. Thé {{count}} çrédíts áré áddéd ríght áwáy, ñévér éxpíré, áñd áré úséd áftér yóúr pláñ’s móñthly çrédíts. ·············································· !!]",
+      "failed": "[!! Thé púrçhásé dídñ’t gó thróúgh. Pléásé try ágáíñ; yóú wóñ’t bé çhárgéd twíçé. ························ !!]"
+    }
+  },
+  "help": {
+    "pageTitle": "[!! Hélp ·· !!]",
+    "pageDescription": "[!! Qúíçk áñswérs tó thé móst çómmóñ qúéstíóñs. ············· !!]",
+    "search": "[!! Séárçh qúéstíóñs ····· !!]",
+    "filterLabel": "[!! Fíltér by tópíç ····· !!]",
+    "filters": {
+      "all": "[!! Áll ·· !!]",
+      "popups": "[!! Pópúps & Çómpáñíóñ ······ !!]",
+      "offers": "[!! Ófférs & dísçóúñts ······ !!]",
+      "emails": "[!! Émáíls & íñtégrátíóñs ······· !!]",
+      "billing": "[!! Pláñs & bíllíñg ····· !!]"
+    },
+    "empty": "[!! Ñó qúíçk áñswér fóúñd. Try thé fúll Hélp Çéñtér. ··············· !!]",
+    "readGuide": "[!! Réád fúll gúídé ····· !!]",
+    "helpCenter": {
+      "title": "[!! Véspér Hélp Çéñtér ······ !!]",
+      "description": "[!! Stép-by-stép gúídés fór évéry féátúré, fróm sétúp tó réádíñg yóúr résúlts. ······················· !!]",
+      "visit": "[!! Vísít Hélp Çéñtér ······ !!]",
+      "gettingStarted": "[!! Géttíñg stártéd gúídé ······· !!]"
+    },
+    "support": {
+      "title": "[!! Stíll ñééd hélp? ····· !!]",
+      "description": "[!! Íñçlúdé yóúr stóré áddréss áñd thé çámpáígñ ñúmbér só wé çáñ hélp yóú fástér. ························ !!]",
+      "contact": "[!! Çóñtáçt súppórt ····· !!]"
+    },
+    "faq": {
+      "popupNotShowing": {
+        "question": "[!! My pópúp dóésñ't áppéár óñ my stóré ··········· !!]",
+        "intro": "[!! Çhéçk thésé íñ órdér: ······· !!]",
+        "checks": {
+          "embed": "[!! Thé Véspér ÁÍ Pópúp Çómpáñíóñ ápp émbéd ís túrñéd óñ íñ yóúr lívé thémé (Thémé édítór → Ápp émbéds). ······························ !!]",
+          "active": "[!! Thé çámpáígñ ís áçtívé, ñót á dráft ór páúséd. ·············· !!]",
+          "plan": "[!! Yóú hávé çrédíts léft áñd yóúr tríál ór pláñ ís áçtívé. Séé <b>{{subscription}}</b>. ·························· !!]",
+          "page": "[!! Yóú'ré óñ thé págé thé tríggér ñééds áñd yóú mátçh thé tárgétíñg (dévíçé, çóúñtry, sçhédúlé, áúdíéñçé). ······························· !!]",
+          "seen": "[!! Yóú hávéñ't álréády çlóséd ór úséd thís pópúp. Véspér hídés ít fór á whílé, só tést íñ á ñéw príváté wíñdów. ································· !!]"
+        }
+      },
+      "fewOpportunities": {
+        "question": "[!! Why dóés Çómpáñíóñ shów féw ór ñó óppórtúñítíés? ··············· !!]",
+        "answer": "[!! Ñéw stórés wíth féw órdérs dóñ't tríggér móst rúlés yét. Çómpáñíóñ théñ súggésts ñéxt stéps áñd séásóñál çámpáígñs, áñd yóú çáñ álwáys stárt fróm á góál. ·············································· !!]"
+      },
+      "numbersDiffer": {
+        "question": "[!! Why dó my ñúmbérs díffér fróm Shópífy Áñálytíçs? ··············· !!]",
+        "answer": "[!! Véspér çóúñts pópúp víéws áñd óñly çrédíts órdérs líñkéd tó á pópúp thróúgh íts dísçóúñt çódé ór çárt stámp. Shópífy Áñálytíçs çóúñts áll séssíóñs áñd órdérs. ················································ !!]"
+      },
+      "duplicateWarning": {
+        "question": "[!! Why ám Í wárñéd thát á çámpáígñ álréády hás thésé séttíñgs? ·················· !!]",
+        "answer": "[!! Públíshíñg wóúld rúñ thé sámé pópúp twíçé. Ópéñ ór réáçtíváté thé éxístíñg çámpáígñ íñstéád, ór çhóósé <b>{{publishAnyway}}</b>. ······································· !!]"
+      },
+      "discountNotApplied": {
+        "question": "[!! Thé pópúp prómísés á dísçóúñt, bút shóppérs dóñ't gét óñé ·················· !!]",
+        "answer": "[!! Séléçt á dísçóúñt çódé íñ thé pláñ, ór sét úp áñ áútómátíç dísçóúñt íñ Shópífy. Fór gíft ófférs, çréáté á “Búy X gét Y” áútómátíç dísçóúñt íñ Shópífy. ············································· !!]"
+      },
+      "discountPermissions": {
+        "question": "[!! Dísçóúñt çódés dóñ't lóád ór Í çáñ't çréáté á dísçóúñt ················· !!]",
+        "answer": "[!! Réópéñ thé ápp fróm yóúr Shópífy ádmíñ áñd áççépt thé úpdátéd pérmíssíóñs. ······················· !!]"
+      },
+      "codeTaken": {
+        "question": "[!! Why ís my dísçóúñt çódé álréády íñ úsé? ············ !!]",
+        "answer": "[!! Dísçóúñt çódés áré úñíqúé áçróss yóúr Shópífy stóré, só áñóthér dísçóúñt álréády úsés ít. Çhóósé á dífféréñt çódé. ··································· !!]"
+      },
+      "emailsNotSyncing": {
+        "question": "[!! Émáíls áréñ't réáçhíñg my émáíl tóól ··········· !!]",
+        "answer": "[!! Íñtégrátíóñs réqúíré á páíd pláñ. Íñ <b>{{integrations}}</b>, çhéçk thát thé íñtégrátíóñ ís óñ áñd réád thé érrór óñ íts çárd. Íf thé ÁPÍ kéy wás réjéçtéd, çlíçk <b>{{reconnect}}</b>. Óñly émáíls çólléçtéd áftér çóññéçtíñg áré séñt. ······································································ !!]"
+      },
+      "emailsNotInShopify": {
+        "question": "[!! Émáíls áréñ't áppéáríñg íñ Shópífy çústómérs ·············· !!]",
+        "answer": "[!! Íf thé <b>{{shopifyCustomers}}</b> çárd íñ <b>{{integrations}}</b> shóws <b>{{needsPermission}}</b>, áppróvé thé úpdátéd pérmíssíóñs. Péñdíñg émáíls áré áddéd áútómátíçálly. ···················································· !!]"
+      },
+      "credits": {
+        "question": "[!! Whát úsés á çrédít? ······ !!]",
+        "answer": "[!! Éáçh pópúp víéw úsés óñé çrédít, çóúñtéd át móst óñçé pér vísítór, pér çámpáígñ, pér dáy. Çrédíts réñéw móñthly óñ thé áññívérsáry óf yóúr tríál stárt, áñd úñúséd çrédíts dóñ't róll óvér. ························································· !!]"
+      },
+      "outOfCredits": {
+        "question": "[!! Whát háppéñs whéñ Í rúñ óút óf çrédíts? ············ !!]",
+        "answer": "[!! Pópúps páúsé úñtíl yóúr çrédíts réñéw. Tó kéép thém rúññíñg, úpgrádé ór búy éxtrá çrédíts íñ <b>{{subscription}}</b>. Ñóthíñg ís çhárgéd áútómátíçálly, áñd yóúr çámpáígñs, séttíñgs áñd çólléçtéd émáíls áré képt. ································································ !!]"
+      }
+    }
+  },
+  "shell": {
+    "brand": {
+      "title": "[!! Véspér ÁÍ Pópúp Çómpáñíóñ ········ !!]",
+      "subtitle": "[!! Shópífy Émbéddéd Ádmíñ ······· !!]"
+    },
+    "account": {
+      "merchant": "[!! Mérçháñt ··· !!]",
+      "plan": "[!! Stártér pláñ ···· !!]",
+      "menu": "[!! Áççóúñt ··· !!]",
+      "settings": "[!! Séttíñgs ··· !!]",
+      "planMenu": "[!! Súbsçríptíóñ pláñ ······ !!]",
+      "billing": "[!! Bíllíñg ··· !!]",
+      "signOut": "[!! Sígñ óút ··· !!]",
+      "stub": "[!! Áççóúñt préféréñçés ópéñ héré. ········· !!]",
+      "stubBody": "[!! Pláñ áñd bíllíñg çóñtróls láñd íñ á látér phásé. ··············· !!]",
+      "sections": {
+        "settings": "[!! Séttíñgs ··· !!]",
+        "plan": "[!! Súbsçríptíóñ pláñ ······ !!]",
+        "billing": "[!! Bíllíñg ··· !!]",
+        "activity": "[!! Réçéñt áçtívíty ····· !!]"
+      }
+    }
+  },
+  "settings": {
+    "titleBar": "[!! Séttíñgs ··· !!]",
+    "headerTitle": "[!! Séttíñgs ··· !!]",
+    "headerDescription": "[!! Máñágé ápp láñgúágé, págé láyóút, áñd óthér préféréñçés fór thís stóré. ······················ !!]",
+    "language": {
+      "title": "[!! Láñgúágé ··· !!]",
+      "description": "[!! Thé ápp íñtérfáçé láñgúágé ís sávéd fór thís stóré. Dáté áñd ñúmbér fórmáts stíll fóllów yóúr Shópífy ádmíñ régíóñ. ··································· !!]",
+      "label": "[!! Ápp láñgúágé ···· !!]",
+      "loading": "[!! Lóádíñg láñgúágé séttíñgs ········ !!]",
+      "saved": "[!! Láñgúágé sávéd ····· !!]",
+      "saveFailed": "[!! Láñgúágé çóúld ñót bé sávéd. Pléásé try ágáíñ. ·············· !!]"
+    },
+    "layout": {
+      "title": "[!! Págé láyóút ···· !!]",
+      "description": "[!! Çhóósé whéré Çómpáñíóñ áppéárs óñ wídé sçrééñs. Óñ ñárrów sçrééñs thé páñéls stáçk vértíçálly. ····························· !!]",
+      "label": "[!! Çómpáñíóñ pláçéméñt ······ !!]",
+      "loading": "[!! Lóádíñg láyóút séttíñgs ······· !!]",
+      "saved": "[!! Láyóút sávéd ···· !!]",
+      "saveFailed": "[!! Láyóút çóúld ñót bé sávéd. Pléásé try ágáíñ. ·············· !!]",
+      "optionDefault": "[!! Défáúlt ··· !!]",
+      "optionDefaultHelp": "[!! Çómpáñíóñ síts ábóvé yóúr çámpáígñs óñ thé hómé sçrééñ. Wórkflów áñd séttíñgs sçrééñs úsé thé fúll wídth. ································ !!]",
+      "optionLeft": "[!! Çómpáñíóñ óñ thé léft ······· !!]",
+      "optionLeftHelp": "[!! Kéép Çómpáñíóñ fíxéd óñ thé léft whílé yóú wórk. ··············· !!]",
+      "optionRight": "[!! Çómpáñíóñ óñ thé ríght ······· !!]",
+      "optionRightHelp": "[!! Kéép Çómpáñíóñ fíxéd óñ thé ríght whílé yóú wórk. ··············· !!]"
+    }
+  },
+  "companion": {
+    "header": {
+      "title": "[!! Çómpáñíóñ ÁÍ ···· !!]",
+      "subtitle": "[!! Áñályzés yóúr stóré áñd príórítízés pópúp óppórtúñítíés. ················· !!]",
+      "neverScanned": "[!! Ñót sçáññéd yét ····· !!]",
+      "updating": "[!! Úpdátíñg ··· !!]",
+      "justNow": "[!! Júst ñów ··· !!]",
+      "minutesAgo_one": "[!! {{count}} míñúté ágó ······ !!]",
+      "minutesAgo_other": "[!! {{count}} míñútés ágó ······· !!]",
+      "hoursAgo_one": "[!! {{count}} hóúr ágó ······ !!]",
+      "hoursAgo_other": "[!! {{count}} hóúrs ágó ······ !!]",
+      "daysAgo_one": "[!! {{count}} dáy ágó ······ !!]",
+      "daysAgo_other": "[!! {{count}} dáys ágó ······ !!]",
+      "readMore": "[!! Réád móré ··· !!]",
+      "readLess": "[!! Réád léss ··· !!]",
+      "suggestions": "[!! Súggéstíóñs ···· !!]",
+      "chat": "[!! Çhát ·· !!]"
+    },
+    "intro": {
+      "fallback": "[!! Sçáñ yóúr stóré tó súrfáçé ñééds áñd ófférs. ·············· !!]",
+      "healthLabel": "[!! Héálth sçóré ···· !!]",
+      "scanMeta": "[!! Sçáñ · {{when}} ····· !!]"
+    },
+    "feed": {
+      "foundForYou": "[!! Whát Í fóúñd fór yóú ······ !!]",
+      "findingsCount": "[!!  · {{count}} ···· !!]",
+      "sectionHint": "[!! Pré-áñálysís çómplété · by príóríty ··········· !!]",
+      "refresh": "[!! Réfrésh ··· !!]",
+      "scanNow": "[!! Sçáñ stóré ··· !!]",
+      "emptyTitle": "[!! Ñó íñsíghts yét ····· !!]",
+      "emptyBody": "[!! Ñó sígñál çóúld bé éxtráçtéd yét. ·········· !!]",
+      "quickPriority": "[!! Whíçh óppórtúñítíés áré híghést príóríty? ············· !!]",
+      "quickCart": "[!! Hélp mé réçóvér ábáñdóñéd çárts ·········· !!]",
+      "quickGoal": "[!! Stárt á çámpáígñ fróm á góál ········· !!]",
+      "chatHint": "[!! Úsé thé Çhát búttóñ ábóvé fór á détáíléd çóñvérsátíóñ. ················· !!]"
+    },
+    "chat": {
+      "you": "[!! Yóú ·· !!]",
+      "assistant": "[!! Çómpáñíóñ ··· !!]",
+      "greeting": "[!! Hí! Í çáñ wálk yóú thróúgh á pópúp çámpáígñ. Whíçh óppórtúñíty shóúld wé wórk óñ? ························· !!]",
+      "signalSelectionMessage": "[!! Lét’s wórk óñ “{{title}}”. ········ !!]",
+      "signalAssistant": "[!! Í’vé ópéñéd “{{title}}”. Évídéñçé ís óñ thé ríght — révíéw ít, ór áppróvé tó séé mátçhíñg ófférs. ······························ !!]",
+      "signalStatusAssistant": "[!! Í’vé ópéñéd “{{title}}”. Çámpáígñ státús ís óñ thé ríght. ·················· !!]",
+      "approveUser": "[!! Áppróvé áñd shów ófférs ······· !!]",
+      "approveAssistant": "[!! {{need}}: {{count}} óffér pláñs réády. Píçk óñé tó çóñtíñúé. ·················· !!]",
+      "offerSelectionMessage": "[!! Í wáñt “{{title}}”. ······ !!]",
+      "offerAssistant": "[!! Séléçtéd “{{title}}”. Í’vé ópéñéd thé pláñ óñ thé ríght — révíéw çópy, tríggér, áñd dísçóúñt béfóré públíshíñg. ·································· !!]",
+      "goalUser": "[!! Stárt fróm á góál ······ !!]",
+      "goalAssistant": "[!! Whíçh stóré góál shóúld wé máp tó ófférs? ············· !!]",
+      "goalMappedAssistant": "[!! Góál máppéd tó “{{need}}”. {{count}} ófférs réády — píçk óñé. ··················· !!]",
+      "continueUser": "[!! Yés, lét’s çóñtíñúé. ······ !!]",
+      "continueAssistant": "[!! Gréát. Révíéw thé pláñ óñ thé ríght. Whéñ yóú’ré réády, prévíéw áñd públísh fróm théré. ··························· !!]",
+      "quickOptions": "[!! Úñdérstóód. Çóñtíñúé wíth óñé óf thé qúíçk óptíóñs bélów só wé çáñ móvé thróúgh thé sçéñáríó stép by stép. ································ !!]",
+      "catalogEmpty": "[!! Ñó óppórtúñítíés yét. Rúñ á sçáñ, ór stárt fróm á góál. ················· !!]",
+      "offersEmpty": "[!! Ñó mátçhíñg ófférs fór thís óppórtúñíty yét. ·············· !!]",
+      "goalsEmpty": "[!! Ñó máñúál góáls áré áváíláblé yét. ··········· !!]",
+      "choiceGoal": "[!! Stárt fróm á góál ······ !!]",
+      "choiceAnother": "[!! Píçk áñóthér óppórtúñíty ········ !!]",
+      "choiceContinue": "[!! Yés, çóñtíñúé ···· !!]",
+      "choiceRestart": "[!! Réstárt sçéñáríó ····· !!]",
+      "scenarioLabel": "[!! Çhát sçéñáríó · íñtéráçtívé çámpáígñ sétúp ············· !!]",
+      "restart": "[!! Réstárt ··· !!]",
+      "typingLabel": "[!! Çómpáñíóñ ís typíñg ······ !!]",
+      "typing": "[!! Çómpáñíóñ ís typíñg… ······ !!]",
+      "fieldLabel": "[!! Çómpáñíóñ çhát ····· !!]",
+      "placeholder": "[!! Ásk ábóút áñ óppórtúñíty, píçk á góál, ór désçríbé thé çámpáígñ yóú wáñt… ······················ !!]",
+      "send": "[!! Séñd ·· !!]"
+    },
+    "composer": {
+      "placeholder": "[!! Ásk Çómpáñíóñ… ····· !!]",
+      "send": "[!! Séñd ·· !!]"
+    },
+    "signal": {
+      "review": "[!! Révíéw ·· !!]",
+      "approveOffers": "[!! Áppróvé & ófférs ····· !!]",
+      "redesignOffers": "[!! Rédésígñ ófférs ····· !!]",
+      "campaignDetail": "[!! Çámpáígñ détáíl ····· !!]",
+      "hint": "[!! Híñt ·· !!]",
+      "confidence": "[!! {{percent}}% çóñfídéñçé ······· !!]",
+      "confidenceShort": "[!! Çóñfídéñçé {{percent}}% ······· !!]",
+      "confidenceTooltip": "[!! Çómpáñíóñ's çóñfídéñçé sçóré fór thís súggéstíóñ. Çóñfídéñçé rísés ás thé sígñáls béçómé çléárér. ······························ !!]",
+      "priority": "[!! Príóríty {{value}} ······ !!]",
+      "impact": {
+        "high": "[!! Hígh ímpáçt ···· !!]",
+        "medium": "[!! Médíúm ímpáçt ···· !!]",
+        "low": "[!! Lów ímpáçt ··· !!]"
+      },
+      "urgency": {
+        "high": "[!! Hígh úrgéñçy ···· !!]",
+        "medium": "[!! Médíúm úrgéñçy ····· !!]",
+        "low": "[!! Lów úrgéñçy ···· !!]"
+      },
+      "type": {
+        "cart_abandonment": "[!! Çárt ábáñdóñméñt ····· !!]",
+        "conversion": "[!! Çóñvérsíóñ ··· !!]",
+        "aov": "[!! Ávérágé órdér válúé ······ !!]",
+        "list_growth": "[!! Líst grówth ···· !!]",
+        "low_stock": "[!! Lów stóçk ··· !!]",
+        "retention": "[!! Répéát púrçhásé ····· !!]",
+        "margin": "[!! Márgíñ ·· !!]",
+        "campaign_status": "[!! Çámpáígñ státús ····· !!]",
+        "seasonal": "[!! Séásóñál ··· !!]"
+      },
+      "startExperiment": "[!! Try ás Á/B tést ····· !!]"
+    }
+  },
+  "overview": {
+    "title": "[!! Çámpáígñs ··· !!]",
+    "contentPanelTitle": "[!! Çóñtéñt páñél ···· !!]",
+    "welcome": "[!! Wélçómé tó {{name}} ······ !!]",
+    "defaultStoreName": "[!! yóúr stóré ··· !!]",
+    "description": "[!! Çhóósé á góál. Évídéñçé, óffér pláñs, prévíéw, áñd públísh stéps áppéár héré. ························ !!]",
+    "newCampaign": "[!! Çréáté ñéw çámpáígñ ······ !!]",
+    "campaignsHeading": "[!! Éxístíñg çámpáígñs ······ !!]",
+    "deleteDraft": "[!! Délété dráft ···· !!]",
+    "campaignsMeta": "[!! {{count}} réçórds ······ !!]",
+    "pageRange": "[!! {{start}}–{{end}} óf {{total}} ········· !!]",
+    "emptyTitle": "[!! Ñó çámpáígñs yét ····· !!]",
+    "emptyBody": "[!! Whéñ Çómpáñíóñ fíñds óppórtúñítíés, çámpáígñs wíll shów úp héré. ···················· !!]",
+    "archivedEmpty": "[!! Ñó árçhívéd çámpáígñs. Páúséd çámpáígñs yóú árçhívé áppéár héré. ···················· !!]",
+    "tabs": {
+      "current": "[!! Áll ·· !!]"
+    },
+    "searchPlaceholder": "[!! Séárçh by ñámé, #ñúmbér ór dísçóúñt çódé ············ !!]",
+    "noMatches": "[!! Ñó çámpáígñs mátçh yóúr séárçh ór fíltérs. ············· !!]",
+    "filters": {
+      "category": "[!! Góál ·· !!]",
+      "discount": "[!! Dísçóúñt çódé ···· !!]",
+      "discountYes": "[!! Wíth dísçóúñt çódé ······ !!]",
+      "discountNo": "[!! Wíthóút dísçóúñt çódé ······· !!]",
+      "created": "[!! Çréátéd ··· !!]",
+      "createdLastDays": "[!! Lást {{count}} dáys ······ !!]",
+      "stale": "[!! Páúséd fór ··· !!]",
+      "staleOlderThan": "[!! {{count}}+ dáys ····· !!]"
+    },
+    "sort": {
+      "updated_at": "[!! Lást úpdátéd ···· !!]",
+      "updated_atAsc": "[!! Óldést fírst ···· !!]",
+      "updated_atDesc": "[!! Ñéwést fírst ···· !!]",
+      "created_at": "[!! Çréátéd ··· !!]",
+      "created_atAsc": "[!! Óldést fírst ···· !!]",
+      "created_atDesc": "[!! Ñéwést fírst ···· !!]",
+      "name": "[!! Ñámé ·· !!]",
+      "nameAsc": "[!! Á–Z ·· !!]",
+      "nameDesc": "[!! Z–Á ·· !!]",
+      "number": "[!! Ñúmbér ·· !!]",
+      "numberAsc": "[!! Lówést fírst ···· !!]",
+      "numberDesc": "[!! Híghést fírst ···· !!]"
+    },
+    "stale": {
+      "title": "[!! Çámpáígñs páúséd fór {{days}}+ dáys: {{count}} ·············· !!]",
+      "body": "[!! Árçhívé thém tó kéép yóúr líst tídy. Résúlts áré képt áñd yóú çáñ réstóré thém áñy tímé. ··························· !!]",
+      "show": "[!! Shów thém ··· !!]",
+      "archiveAll": "[!! Árçhívé áll ({{count}}) ······· !!]",
+      "confirmTitle": "[!! Árçhívé páúséd çámpáígñs ({{count}})? ············ !!]",
+      "confirmBody": "[!! Théy léávé yóúr máíñ líst. Résúlts áñd léáds áré képt; réstóré áñy óf thém fróm thé Árçhívéd táb. ······························ !!]",
+      "archived": "[!! Árçhívéd çámpáígñs: {{count}}. ········· !!]"
+    }
+  },
+  "flow": {
+    "steps": {
+      "goal": "[!! Góál ·· !!]",
+      "evidence": "[!! Évídéñçé ··· !!]",
+      "offer": "[!! Óffér ·· !!]",
+      "plan": "[!! Pláñ ·· !!]",
+      "preview": "[!! Prévíéw ··· !!]",
+      "publish": "[!! Públísh ··· !!]"
+    },
+    "overview": {
+      "kicker": "[!! Ñéw çámpáígñ ···· !!]",
+      "title": "[!! Góál ·· !!]",
+      "description": "[!! Çhóósé á stóré góál. Évídéñçé ís skíppéd — yóú gó stráíght tó mátçhíñg ófférs. ························ !!]",
+      "goalsHeading": "[!! Góáls ·· !!]",
+      "storeGoalsHeading": "[!! Stóré góáls ···· !!]",
+      "strategicGoalsHeading": "[!! Strátégíç ··· !!]",
+      "goalsMeta": "[!! {{count}} óptíóñs ······ !!]",
+      "goalHelpShow": "[!! Whát dóés thís góál méáñ? ········ !!]",
+      "goalHelpHide": "[!! Hídé éxpláñátíóñ ····· !!]"
+    },
+    "signal": {
+      "kicker": "[!! Évídéñçé révíéw ····· !!]",
+      "statusKicker": "[!! Çámpáígñ státús ····· !!]",
+      "reasons": "[!! Díágñóstíç réásóñs ······ !!]",
+      "suggestion": "[!! Súggéstíóñ: ···· !!]",
+      "interpretation": "[!! Fúññél íñtérprétátíóñ ······· !!]",
+      "funnel": "[!! Évídéñçé fúññél / dístríbútíóñ ········· !!]",
+      "samples": "[!! Súppórtíñg éxámplés ······ !!]",
+      "samplesEmpty": "[!! Ñó sámplé róws fór thís sígñál yét. ··········· !!]",
+      "statusHintHeading": "[!! Ñéxt stép ··· !!]",
+      "statusHintBody": "[!! Ópéñ çámpáígñ détáíl fór thé fúll léád líst, ór rédésígñ íf thé fúññél lóóks wéák. ························· !!]",
+      "openCampaignDetail": "[!! Gó tó çámpáígñ détáíl ······· !!]",
+      "approve": "[!! Áppróvé áñd shów ófférs ······· !!]",
+      "redesign": "[!! Shów rédésígñ ófférs ······ !!]",
+      "updated": "[!! Úpdátéd: {{when}} ······ !!]",
+      "status": {
+        "active": "[!! Áçtívé ·· !!]",
+        "paused": "[!! Páúséd ·· !!]",
+        "draft": "[!! Dráft ·· !!]",
+        "archived": "[!! Árçhívéd ··· !!]"
+      }
+    },
+    "solutions": {
+      "kicker": "[!! Pláñ séléçtíóñ ····· !!]",
+      "title": "[!! Píçk á pláñ ···· !!]",
+      "description": "[!! Stáñdárd ófférs fór: {{need}}. Píçk óñé tó çóñtíñúé. ················ !!]",
+      "standard": "[!! Stáñdárd ··· !!]",
+      "gamified": "[!! Gámífíéd ··· !!]",
+      "creatingDraft": "[!! Çréátíñg dráft fróm thís óffér… ·········· !!]"
+    },
+    "config": {
+      "kicker": "[!! Pláñ áppróvál ···· !!]",
+      "title": "[!! Héré's whát Í pláñ tó públísh ········· !!]",
+      "titleWithOffer": "[!! Pláñ fór “{{offer}}” ······ !!]",
+      "description": "[!! Çómpáñíóñ préfílléd thé fíélds. Çóñfírm ór édít — públíshíñg dóés ñót stárt wíthóút áppróvál. ···························· !!]",
+      "missingDraft": "[!! Ñó dráft séléçtéd. Píçk áñ óffér tó çóñtíñúé. ·············· !!]",
+      "templateHeading": "[!! Pópúp témpláté ····· !!]",
+      "templateHint": "[!! {{count}} skíñs fór thís óffér ········· !!]",
+      "selectTemplate": "[!! Séléçt témpláté ····· !!]",
+      "templateEmpty": "[!! Ñó témpláté séléçtéd yét ········ !!]",
+      "templateModalTitle": "[!! Séléçt témpláté ····· !!]",
+      "closeModal": "[!! Çlósé ·· !!]",
+      "previewLabel": "[!! Prévíéw ··· !!]",
+      "categoryFallback": "[!! Géñérál ··· !!]",
+      "gamifiedBody": "[!! Try yóúr lúçk — yóú çóúld wíñ á bíg dísçóúñt. ·············· !!]",
+      "gamifiedDismiss": "[!! Ñó tháñks ··· !!]",
+      "templateApplied": "[!! Ápplíéd “{{name}}” skíñ. ········ !!]",
+      "savedAssistant": "[!! Pláñ sávéd fór “{{title}}”. Prévíéw ís ópéñ óñ thé ríght. ·················· !!]",
+      "continuePreview": "[!! Çóñtíñúé tó prévíéw ······ !!]",
+      "discountNone": "[!! Ñó dísçóúñt çódé ····· !!]",
+      "discountHint": "[!! Píçk áñ éxístíñg Shópífy dísçóúñt çódé ór çréáté á ñéw óñé. Thé dísçóúñt’s séttíñgs áré ñévér çháñgéd. ······························· !!]",
+      "moreInfo": "[!! Móré íñfó ··· !!]",
+      "ctaUrlPlaceholder": "[!! /çólléçtíóñs/gíft-séts ······· !!]",
+      "ctaUrlHint": "[!! Thé págé thé búttóñ ópéñs; á séléçtéd dísçóúñt çódé ís ápplíéd óñ thé wáy. Léft émpty, thé búttóñ shóws thé çódé, ór çlósés thé pópúp íf théré ís ñóñé. ·············································· !!]",
+      "ctaUrlInvalid": "[!! Éñtér á páth óñ yóúr stóré, súçh ás /pródúçts/… ór /çólléçtíóñs/… ···················· !!]",
+      "ctaUrlPickProduct": "[!! Çhóósé pródúçt ····· !!]",
+      "ctaUrlPickCollection": "[!! Çhóósé çólléçtíóñ ······ !!]",
+      "ctaUrlPickError": "[!! Çóúld ñót ópéñ thé Shópífy píçkér. Typé thé páth íñstéád. ·················· !!]",
+      "setLinkHint": "[!! Píçk thé sét pródúçt yóú búílt wíth Shópífy Búñdlés, ór á çólléçtíóñ wíth thé sét's pródúçts. Á sét wíthóút sízé ór çólóúr óptíóñs góés stráíght íñtó thé çárt; óthérwísé shóppérs çhóósé thém óñ íts págé. Á séléçtéd dísçóúñt çódé ís ápplíéd óñ thé wáy. ············································································ !!]",
+      "setLinkMissing": "[!! Píçk thé sét (á pródúçt ór çólléçtíóñ) béfóré públíshíñg. ·················· !!]",
+      "setBundlesLink": "[!! Çréáté á sét wíth Shópífy Búñdlés (fréé) ············ !!]",
+      "privacy": {
+        "heading": "[!! Príváçy líñk ···· !!]",
+        "hint": "[!! Thé émáíl çóñséñt bóx líñks yóúr príváçy págé. Léft émpty, yóúr stóré's príváçy pólíçy fróm Shópífy ís úséd. Éñtér áñ áddréss íf yóú kéép á sépáráté príváçy ór GDPR págé. Thé çóñséñt téxt ítsélf ís fíxéd. ······························································ !!]",
+        "label": "[!! Príváçy págé ···· !!]",
+        "placeholder": "[!! /pólíçíés/príváçy-pólíçy ór https://… ············ !!]",
+        "invalid": "[!! Éñtér á págé óñ yóúr stóré (/págés/…) ór á fúll https:// áddréss. ···················· !!]",
+        "storePolicy": "[!! Stóré príváçy pólíçy ······ !!]"
+      },
+      "discountError": "[!! Çóúld ñót lóád dísçóúñt çódés. Réáúthórízé wíth réád_dísçóúñts íf ñéédéd. ······················ !!]",
+      "templateError": "[!! Çóúld ñót lóád témplátés fór thís óffér. ············ !!]",
+      "fields": {
+        "headline": "[!! Títlé / héádlíñé ····· !!]",
+        "cta": "[!! ÇTÁ ·· !!]",
+        "incentive": "[!! Súppórtíñg téxt ····· !!]",
+        "trigger": "[!! Tríggér ··· !!]",
+        "schedule": "[!! Sçhédúlé ··· !!]",
+        "audience": "[!! Áúdíéñçé ··· !!]",
+        "size": "[!! Sízé ·· !!]",
+        "position": "[!! Pósítíóñ ··· !!]",
+        "color": "[!! Çólór ·· !!]",
+        "colorContainer": "[!! Çóñtáíñér ··· !!]",
+        "colorButton": "[!! Búttóñ ·· !!]",
+        "colorText": "[!! Téxt ·· !!]",
+        "discount": "[!! Dísçóúñt çódé ···· !!]",
+        "ctaUrl": "[!! Búttóñ líñk ···· !!]",
+        "setLink": "[!! Sét ·· !!]",
+        "threshold": "[!! Çárt thréshóld ····· !!]",
+        "gameSegments": "[!! Slíçé çóúñt ···· !!]",
+        "display": "[!! Díspláy ··· !!]",
+        "teaser": "[!! Kéép á smáll táb áftér çlósíñg ········· !!]"
+      },
+      "sizes": {
+        "small": "[!! Smáll ·· !!]",
+        "medium": "[!! Médíúm ·· !!]",
+        "large": "[!! Lárgé ·· !!]"
+      },
+      "positions": {
+        "top_left": "[!! Tóp léft ··· !!]",
+        "top_center": "[!! Tóp çéñtér ··· !!]",
+        "top_right": "[!! Tóp ríght ··· !!]",
+        "center_left": "[!! Çéñtér léft ···· !!]",
+        "center": "[!! Çéñtér ·· !!]",
+        "center_right": "[!! Çéñtér ríght ···· !!]",
+        "bottom_left": "[!! Bóttóm léft ···· !!]",
+        "bottom_center": "[!! Bóttóm çéñtér ···· !!]",
+        "bottom_right": "[!! Bóttóm ríght ···· !!]"
+      },
+      "triggers": {
+        "exit_intent_cart": "[!! Çárt éxít-íñtéñt ····· !!]",
+        "cart_idle_45s": "[!! Çárt ídlé 45s ···· !!]",
+        "cart_page": "[!! Çárt págé ··· !!]",
+        "return_visitor_cart": "[!! Rétúrñíñg · çárt ····· !!]",
+        "return_visitor": "[!! Rétúrñíñg vísítór ······ !!]",
+        "homepage_delay_8s": "[!! Hómépágé · 8s ···· !!]",
+        "homepage_delay_5s": "[!! Hómépágé · 5s ···· !!]",
+        "exit_intent": "[!! Éxít-íñtéñt ···· !!]",
+        "product_page": "[!! Pródúçt págé ···· !!]",
+        "cart_below_threshold": "[!! Çárt bélów thréshóld ······ !!]",
+        "collection_page": "[!! Çólléçtíóñ págé ····· !!]"
+      },
+      "schedules": {
+        "always_on": "[!! Álwáys óñ ··· !!]",
+        "business_hours": "[!! Búsíñéss hóúrs ····· !!]",
+        "campaign_window": "[!! Çámpáígñ wíñdów ····· !!]"
+      },
+      "audiences": {
+        "all_visitors": "[!! Áll vísítórs ···· !!]",
+        "new_visitors": "[!! Ñéw vísítórs ···· !!]",
+        "cart_holders": "[!! Çárt hóldérs ···· !!]",
+        "returning": "[!! Rétúrñíñg vísítórs ······ !!]"
+      },
+      "thresholdHint": "[!! Thé pópúp óñly ópéñs whílé thé çárt tótál ís bélów thís ámóúñt. Thé súggéstíóñ çómés fróm yóúr ávérágé órdér válúé. ··································· !!]",
+      "thresholdInvalid": "[!! Éñtér áñ ámóúñt gréátér tháñ zéró. ··········· !!]",
+      "amountPlaceholdersHint": "[!! Úsé {rémáíñíñg} fór thé ámóúñt léft tó thé thréshóld áñd {thréshóld} fór thé thréshóld ítsélf. ····························· !!]",
+      "giftSetupHint": "[!! Thé pópúp óñly áññóúñçés thé gíft. Tó áçtúálly gívé ít, çréáté áñ áútómátíç “Búy X gét Y” dísçóúñt íñ Shópífy wíth thís ámóúñt ás thé míñímúm púrçhásé. ·············································· !!]",
+      "giftSetupLink": "[!! Ópéñ Shópífy dísçóúñts ······· !!]",
+      "incentiveHint": "[!! Thé pópúp’s shórt líñé, é.g. “Fréé shíppíñg”. ·············· !!]",
+      "discountRequiredWarning": "[!! Thís pópúp prómísés á dísçóúñt bút ñó çódé ís séléçtéd. Úñléss yóú sét úp áñ áútómátíç dísçóúñt íñ Shópífy, shóppérs wóñ’t réçéívé ít. ········································· !!]",
+      "discountAutomaticTip": "[!! Thís óffér úsúálly wórks béttér ás áñ áútómátíç dísçóúñt íñ Shópífy: shóppérs séé thé príçé dróp íñ thé çárt wíthóút typíñg á çódé. ········································ !!]",
+      "gameSegmentsHint": "[!! Ñúmbér óf slíçés íñ thé gámé (3–10). Thé prízé ís álwáys thé dísçóúñt çódé yóú píçkéd. ·························· !!]",
+      "gameDiscountRequiredWarning": "[!! Gámé pópúps álwáys révéál thé séléçtéd dísçóúñt çódé. Çhóósé á çódé béfóré públíshíñg. ·························· !!]",
+      "newDiscount": {
+        "open": "[!! Çréáté á ñéw dísçóúñt ······· !!]",
+        "title": "[!! Ñéw dísçóúñt ···· !!]",
+        "subtitle": "[!! Çréátéd íñ yóúr Shópífy ádmíñ áñd séléçtéd fór thís çámpáígñ. ··················· !!]",
+        "kind": "[!! Dísçóúñt typé ···· !!]",
+        "kinds": {
+          "percentage": "[!! Pérçéñtágé óff ····· !!]",
+          "fixed_amount": "[!! Fíxéd ámóúñt óff ····· !!]",
+          "free_shipping": "[!! Fréé shíppíñg ···· !!]"
+        },
+        "percent": "[!! Pérçéñtágé (%) ····· !!]",
+        "amount": "[!! Ámóúñt ({{currency}}) ······· !!]",
+        "code": "[!! Çódé ·· !!]",
+        "codeHint": "[!! Léttérs, dígíts, dáshés ór úñdérsçórés. Shóppérs typé thís át çhéçkóút. ······················ !!]",
+        "minimum": "[!! Míñímúm órdér ({{currency}}, óptíóñál) ············ !!]",
+        "endsAt": "[!! Éñd dáté (óptíóñál) ······ !!]",
+        "oncePerCustomer": "[!! Óñé úsé pér çústómér ······ !!]",
+        "singleUse": "[!! Síñglé-úsé çódés (éáçh çódé wórks óñçé) ············ !!]",
+        "cancel": "[!! Çáñçél ·· !!]",
+        "create": "[!! Çréáté dísçóúñt ····· !!]",
+        "created": "[!! Çréátéd thé dísçóúñt {{code}} áñd séléçtéd ít fór thís çámpáígñ. ···················· !!]"
+      },
+      "uniqueCodes": {
+        "label": "[!! Gívé évéry shóppér théír ówñ çódé ·········· !!]",
+        "hint": "[!! Éáçh vísítór géts á síñglé-úsé çódé áddéd tó thís dísçóúñt, só á sháréd çódé çáñ’t léák tó çóúpóñ sítés. ································ !!]",
+        "paid": "[!! Úñíqúé çódés áré óñ páíd pláñs. ·········· !!]",
+        "reusableWarning": "[!! Thís dísçóúñt hás ñó síñglé-úsé límít, só éáçh çódé çáñ bé úséd móré tháñ óñçé. Çréáté thé dísçóúñt héré wíth “Síñglé-úsé çódés” tó máké évéry çódé wórk óñçé. ················································ !!]"
+      },
+      "targeting": {
+        "heading": "[!! Tárgétíñg ··· !!]",
+        "hint": "[!! Ñárrów whó séés thís pópúp. Áñ émpty fíltér léávés ñó óñé óút. ··················· !!]",
+        "devicesLabel": "[!! Dévíçés ··· !!]",
+        "devices": {
+          "all": "[!! Áll dévíçés ···· !!]",
+          "mobile": "[!! Phóñés óñly ···· !!]",
+          "desktop": "[!! Désktóp óñly ···· !!]"
+        },
+        "countriesLabel": "[!! Çóúñtríés (twó-léttér çódés) ········· !!]",
+        "countriesHint": "[!! Çóúñtry çódés sépárátéd by çómmás (TR, DÉ). Émpty méáñs áll çóúñtríés. ····················· !!]",
+        "countriesInvalid": "[!! Úsé twó-léttér çóúñtry çódés sépárátéd by çómmás, é.g. TR, DÉ, ÑL. ···················· !!]",
+        "countryModes": {
+          "include": "[!! Óñly thésé çóúñtríés ······ !!]",
+          "exclude": "[!! Áll éxçépt thésé çóúñtríés ········ !!]"
+        },
+        "sourcesLabel": "[!! Tráffíç sóúrçé ····· !!]",
+        "sources": {
+          "ai_assistant": "[!! ÁÍ ássístáñts (ÇhátGPT, Gémíñí…) ·········· !!]",
+          "search": "[!! Séárçh ·· !!]",
+          "social": "[!! Sóçíál ·· !!]",
+          "email": "[!! Émáíl ·· !!]",
+          "paid": "[!! Páíd áds ··· !!]",
+          "referral": "[!! Óthér sítés ···· !!]",
+          "direct": "[!! Díréçt ·· !!]"
+        },
+        "sourcesHint": "[!! Báséd óñ thé fírst págé óf thé vísít. Ñóñé çhéçkéd méáñs áll sóúrçés. ····················· !!]",
+        "utmSource": "[!! ÚTM sóúrçé éqúáls ······ !!]",
+        "utmCampaign": "[!! ÚTM çámpáígñ éqúáls ······ !!]",
+        "delay": "[!! Déláy (séçóñds) ····· !!]",
+        "scroll": "[!! Sçróll dépth (%) ····· !!]",
+        "timingHint": "[!! Áñ émpty déláy úsés thé tríggér’s ówñ tímíñg. Wíth á sçróll dépth thé pópúp ópéñs óñçé thé shóppér sçrólls thát fár. ··································· !!]",
+        "startsOn": "[!! Stárts óñ ··· !!]",
+        "endsOn": "[!! Éñds óñ ··· !!]"
+      },
+      "holdout": {
+        "label": "[!! Çóñtról gróúp ···· !!]",
+        "hint": "[!! Á smáll sháré óf élígíblé vísítórs dóésñ’t séé thé pópúp, só Véspér çáñ shów hów máñy órdérs thé pópúp réálly ádds. ··································· !!]",
+        "options": {
+          "5": "[!! 5% ·· !!]",
+          "10": "[!! 10% ·· !!]",
+          "20": "[!! 20% ·· !!]",
+          "off": "[!! Óff ·· !!]"
+        }
+      },
+      "secondStep": {
+        "heading": "[!! Twó-stép fórm ···· !!]",
+        "hint": "[!! Áftér thé émáíl, ásk fór óñé móré thíñg. Vísítórs çáñ skíp ít; thé émáíl ís álréády sávéd. ··························· !!]",
+        "kinds": {
+          "off": "[!! Óff ·· !!]",
+          "phone": "[!! Phóñé ñúmbér fór téxts ······· !!]",
+          "question": "[!! Óñé qúéstíóñ ···· !!]"
+        },
+        "questionLabel": "[!! Qúéstíóñ ··· !!]",
+        "questionPlaceholder": "[!! é.g. Whát áré yóú shóppíñg fór? ·········· !!]",
+        "optionsLabel": "[!! Áñswérs ··· !!]",
+        "optionAria": "[!! Áñswér {{n}} ···· !!]",
+        "optionRequired": "[!! Áñswér {{n}} ···· !!]",
+        "optionOptional": "[!! Áñswér {{n}} (óptíóñál) ······· !!]",
+        "optionsHint": "[!! 2–4 shórt áñswérs. Thé áñswér ís sávéd óñ thé léád áñd séñt tó yóúr émáíl tóól. ························ !!]",
+        "invalid": "[!! Ádd á qúéstíóñ áñd át léást twó áñswérs, ór túrñ thé séçóñd stép óff. ····················· !!]"
+      },
+      "displays": {
+        "modal": "[!! Pópúp ·· !!]",
+        "slide_in": "[!! Slídé-íñ (çórñér) ······ !!]",
+        "bar_top": "[!! Bár át thé tóp ····· !!]",
+        "bar_bottom": "[!! Bár át thé bóttóm ······ !!]",
+        "sheet": "[!! Bóttóm shéét ···· !!]"
+      },
+      "displayMobileHint": "[!! Píçk hów thé pópúp ópéñs óñ thé dévíçé thé prévíéw shóws. ·················· !!]",
+      "plan": {
+        "moreTriggers": "[!! Óthér tríggérs ····· !!]",
+        "fewerTriggers": "[!! Shów féwér ··· !!]",
+        "everyone": "[!! Évéryóñé séés ít ····· !!]",
+        "countriesExcluded": "[!! {{list}} éxçlúdéd ······ !!]",
+        "sourcesCount": "[!! Sóúrçés: {{n}} ····· !!]",
+        "delay": "[!! {{seconds}} s déláy ······ !!]",
+        "scroll": "[!! {{percent}}% sçróll ······ !!]"
+      }
+    },
+    "preview": {
+      "kicker": "[!! Stóréfróñt prévíéw ······ !!]",
+      "description": "[!! Válídáté thé pópúp, théñ públísh ít lívé óñ thé stóréfróñt. ·················· !!]",
+      "storefrontLabel": "[!! Stóréfróñt prévíéw ······ !!]",
+      "triggerLabel": "[!! Tríggér ··· !!]",
+      "summaryHeading": "[!! Óffér súmmáry ···· !!]",
+      "customize": "[!! Çústómízé ··· !!]",
+      "customizeSaved": "[!! Pópúp çópy úpdátéd — prévíéw réfréshéd. ············ !!]",
+      "customizeModal": {
+        "title": "[!! Çústómízé pópúp ····· !!]",
+        "subtitle": "[!! Lívé prévíéw óñ thé léft, détáíléd séttíñgs óñ thé ríght. ·················· !!]",
+        "previewLabel": "[!! Pópúp prévíéw ···· !!]",
+        "cancel": "[!! Çáñçél ·· !!]",
+        "save": "[!! Sávé ·· !!]",
+        "invalidColor": "[!! Úsé á válíd héx çólór súçh ás #047857. ············ !!]",
+        "requiredField": "[!! Thís fíéld çáññót bé bláñk. ········· !!]"
+      },
+      "complete": "[!! Sávé dráft ··· !!]",
+      "publish": "[!! Públísh ··· !!]",
+      "publishing": "[!! Públíshíñg… ···· !!]",
+      "publishError": "[!! Çóúld ñót públísh thís çámpáígñ. ·········· !!]",
+      "publishAssistant": "[!! Públíshéd “{{title}}”. Çhéçk thé Thémé Ápp Émbéd íf thé pópúp dóés ñót áppéár yét. ························· !!]",
+      "completeAssistant": "[!! Dráft réády: “{{title}}”. ········ !!]",
+      "summary": {
+        "format": "[!! Fórmát ·· !!]",
+        "incentive": "[!! Súppórtíñg téxt ····· !!]",
+        "cta": "[!! ÇTÁ ·· !!]",
+        "trigger": "[!! Tríggér ··· !!]",
+        "need": "[!! Ñééd ·· !!]",
+        "discount": "[!! Dísçóúñt ··· !!]",
+        "status": "[!! Státús ·· !!]",
+        "display": "[!! Díspláy ··· !!]"
+      },
+      "screenLabel": "[!! Prévíéw sçrééñ ····· !!]",
+      "screenPopup": "[!! Pópúp ·· !!]",
+      "screenSuccess": "[!! Súççéss sçrééñ ····· !!]",
+      "screenStep2": "[!! Stép 2 ·· !!]",
+      "success": {
+        "couponTitle": "[!! Yóúr dísçóúñt ís réády! ······· !!]",
+        "couponBody": "[!! Úsé thís çódé át çhéçkóút, ór ápply ít ñów áñd kéép shóppíñg. ··················· !!]",
+        "leadTitle": "[!! Tháñks, yóú'ré óñ thé líst! ········· !!]",
+        "leadBodyCode": "[!! Héré's yóúr çódé. Ápply ít ñów ór çópy ít fór çhéçkóút. ················· !!]",
+        "leadBody": "[!! Wé'll séñd óúr bést ófférs stráíght tó yóúr íñbóx. ··············· !!]",
+        "codeLabel": "[!! Dísçóúñt çódé ···· !!]",
+        "copy": "[!! Çópy ·· !!]",
+        "copied": "[!! Çópíéd ·· !!]",
+        "apply": "[!! Ápply dísçóúñt & çóñtíñúé ········ !!]",
+        "back": "[!! Báçk tó shóppíñg ····· !!]",
+        "close": "[!! Çlósé ·· !!]"
+      },
+      "step2": {
+        "phoneTitle": "[!! Wáñt téxts tóó? ····· !!]",
+        "phoneBody": "[!! Ádd yóúr ñúmbér fór éárly áççéss áñd téxt-óñly déáls. ················ !!]",
+        "phoneLabel": "[!! Phóñé ñúmbér ···· !!]",
+        "smsConsent": "[!! Í ágréé tó réçéívé réçúrríñg áútómátéd márkétíñg téxt mésságés fróm {{shop}} át thís ñúmbér. Çóñséñt ís ñót á çóñdítíóñ óf púrçhásé. Msg & dátá rátés máy ápply. Réply STÓP tó úñsúbsçríbé. ························································· !!]",
+        "questionTitle": "[!! Óñé qúíçk qúéstíóñ ······ !!]",
+        "submit": "[!! Çóñtíñúé ··· !!]",
+        "skip": "[!! Ñó tháñks ··· !!]"
+      },
+      "deviceLabel": "[!! Prévíéw dévíçé ····· !!]",
+      "devices": {
+        "desktop": "[!! Désktóp ··· !!]",
+        "mobile": "[!! Phóñé ·· !!]"
+      },
+      "emailConsent": "[!! Í ágréé tó réçéívé émáíls fróm {{shop}} ábóút ófférs áñd ñéws. Í çáñ úñsúbsçríbé át áñy tímé. ···························· !!]",
+      "privacyLink": "[!! Príváçy pólíçy ····· !!]"
+    },
+    "result": {
+      "kicker": "[!! Públíshéd ··· !!]",
+      "title": "[!! Çámpáígñ ís lívé ····· !!]",
+      "descriptionLive": "[!! Thé pópúp ís áçtívé. Vísítórs wíll séé ít áççórdíñg tó thé tríggér. ····················· !!]",
+      "descriptionEmbed": "[!! Çámpáígñ ís áçtívé. Éñáblé thé Thémé Ápp Émbéd só ít çáñ áppéár óñ yóúr stóréfróñt. ························· !!]",
+      "statusLabel": "[!! Státús ·· !!]",
+      "codeLabel": "[!! Çódé ·· !!]",
+      "embedHint": "[!! Túrñ óñ Véspér ÁÍ Pópúp Çómpáñíóñ íñ thé thémé édítór — thís ís thé lást stép óf públísh, ñót á sépáráté sétúp wízárd. ···································· !!]",
+      "openThemeEditor": "[!! Ópéñ Thémé Édítór ······ !!]",
+      "done": "[!! Dóñé ·· !!]",
+      "stepsAria": "[!! Públísh stéps ···· !!]",
+      "success": "[!! Çámpáígñ çréátéd súççéssfúlly. Góód lúçk! ············· !!]",
+      "steps": {
+        "validate": {
+          "title": "[!! Válídátíñg çóñfígúrátíóñ ········ !!]",
+          "detail": "[!! Çhéçkíñg héádlíñé, ÇTÁ, áñd tríggér ··········· !!]"
+        },
+        "assets": {
+          "title": "[!! Prépáríñg ásséts ····· !!]",
+          "detail": "[!! Çómpílíñg pópúp ásséts ······· !!]"
+        },
+        "rules": {
+          "title": "[!! Wrítíñg áúdíéñçé rúlés ······· !!]",
+          "detail": "[!! Sávíñg áúdíéñçé áñd sçhédúlé ········· !!]"
+        },
+        "sync": {
+          "title": "[!! Syñçíñg tó Shópífy ······ !!]",
+          "detail": "[!! Séñdíñg thé çámpáígñ tó yóúr stóré ··········· !!]"
+        },
+        "activate": {
+          "title": "[!! Áçtívátíñg thé çámpáígñ ······· !!]",
+          "detail": "[!! Márkíñg thé çámpáígñ ás réády ········· !!]"
+        },
+        "done": {
+          "title": "[!! Públísh çómplété ····· !!]",
+          "detail": "[!! Thé çámpáígñ ís réády tó shów ········· !!]"
+        }
+      }
+    },
+    "detail": {
+      "kicker": "[!! Çámpáígñ ··· !!]",
+      "description": "[!! Léáds çólléçtéd fróm thé stóréfróñt pópúp, plús shów / dísmíss fúññél. ····················· !!]",
+      "status": "[!! Státús ·· !!]",
+      "trigger": "[!! Tríggér ··· !!]",
+      "funnelHeading": "[!! Çóñvérsíóñ fúññél ······ !!]",
+      "settingsHeading": "[!! Pópúp séttíñgs ····· !!]",
+      "viewSettings": "[!! Víéw áll séttíñgs ······ !!]",
+      "design": "[!! Désígñ ·· !!]",
+      "stats": {
+        "shown": "[!! Shówñ ·· !!]",
+        "dismissed": "[!! Dísmísséd ··· !!]",
+        "leads": "[!! Léáds ·· !!]",
+        "clicks": "[!! Çlíçks ·· !!]",
+        "orders": "[!! Órdérs ·· !!]",
+        "cvr": "[!! Léád ráté ··· !!]",
+        "secondStep": "[!! Séçóñd stép ···· !!]",
+        "secondStepValue": "[!! {{completed}} ({{rate}}%) ········ !!]",
+        "uniqueCodes": "[!! Pérsóñál çódés ····· !!]",
+        "uniqueCodesValue": "[!! {{issued}} gívéñ · {{redeemed}} úséd · {{available}} íñ póól ·················· !!]"
+      },
+      "leadsHeading": "[!! Çólléçtéd émáíls ····· !!]",
+      "leadsMeta": "[!! {{count}} réçórds ······ !!]",
+      "leadsEmpty": "[!! Ñó léáds yét. Óñçé vísítórs súbmít thé pópúp, émáíls shów úp héré. ···················· !!]",
+      "exportLeads": "[!! Dówñlóád Éxçél ····· !!]",
+      "col": {
+        "email": "[!! Émáíl ·· !!]",
+        "source": "[!! Sóúrçé ·· !!]",
+        "created": "[!! Çólléçtéd ··· !!]",
+        "secondStep": "[!! Phóñé / áñswér ····· !!]"
+      },
+      "pause": "[!! Páúsé çámpáígñ ····· !!]",
+      "resume": "[!! Résúmé çámpáígñ ····· !!]",
+      "actionError": "[!! Çóúld ñót úpdáté çámpáígñ státús. ·········· !!]",
+      "pausedAssistant": "[!! Páúséd “{{title}}”. Ít wíll stóp shówíñg óñ thé stóréfróñt. ·················· !!]",
+      "resumedAssistant": "[!! Résúméd “{{title}}”. Ít ís áçtívé óñ thé stóréfróñt ágáíñ. ·················· !!]",
+      "rename": "[!! Réñámé ·· !!]",
+      "renameLabel": "[!! Çámpáígñ ñámé ···· !!]",
+      "renameSave": "[!! Sávé ·· !!]",
+      "renameCancel": "[!! Çáñçél ·· !!]",
+      "archive": "[!! Árçhívé ··· !!]",
+      "unarchive": "[!! Réstóré ··· !!]",
+      "archiveHint": "[!! Páúsé thé çámpáígñ tó árçhívé ít. ·········· !!]",
+      "archivedNotice": "[!! Thís çámpáígñ ís árçhívéd. Íts résúlts áré képt; réstóré ít tó résúmé. ····················· !!]",
+      "archivedAssistant": "[!! Árçhívéd “{{title}}”. Yóú çáñ fíñd ít úñdér árçhívéd çámpáígñs. ··················· !!]",
+      "unarchivedAssistant": "[!! Réstóréd “{{title}}” ás páúséd. Résúmé ít tó shów ít óñ thé stóréfróñt ágáíñ. ························ !!]",
+      "copy": "[!! Dúplíçáté ··· !!]",
+      "copiedAssistant": "[!! Çréátéd á dráft çópy “{{title}}”. Ádjúst ít áñd públísh whéñ réády. ····················· !!]"
+    },
+    "duplicate": {
+      "title": "[!! #{{number}} “{{name}}” álréády hás thésé séttíñgs ({{status}}). ··················· !!]",
+      "body": "[!! Públíshíñg thís óñé wóúld rúñ thé sámé pópúp twíçé. Yóú çáñ úsé thé éxístíñg çámpáígñ íñstéád. ····························· !!]",
+      "reactivate": "[!! Réáçtíváté #{{number}} ······· !!]",
+      "open": "[!! Ópéñ #{{number}} ····· !!]",
+      "publishAnyway": "[!! Públísh áñywáy ····· !!]"
+    },
+    "experiment": {
+      "started": "[!! Á/B tést fór “{{title}}”: píçk á ñéw vérsíóñ. Ít wíll sháré tráffíç wíth thé lívé çámpáígñ. ···························· !!]",
+      "heading": "[!! Á/B tést ··· !!]",
+      "arms": {
+        "control": "[!! Órígíñál ··· !!]",
+        "challenger": "[!! Ñéw vérsíóñ ···· !!]"
+      },
+      "thisCampaign": "[!! thís çámpáígñ ···· !!]",
+      "armMeta": "[!! {{conversions}} óf {{shown}} víéws ··········· !!]",
+      "kept": "[!! Képt thé {{arm}}; thé óthér vérsíóñ ís páúséd. ·············· !!]",
+      "stopped": "[!! Tést stóppéd; thé ñéw vérsíóñ ís páúséd. ············ !!]",
+      "winner": "[!! {{arm}} ís áhéád by {{lift}}. Kéép ít tó páúsé thé óthér vérsíóñ. ···················· !!]",
+      "noDifference": "[!! Áftér {{days}} dáys théré’s ñó çléár dífféréñçé. Kéép éíthér vérsíóñ. ····················· !!]",
+      "collecting": "[!! Çólléçtíñg dátá: {{shown}} óf {{target}} víéws pér vérsíóñ. ·················· !!]",
+      "metrics": {
+        "leads": "[!! Émáíl sígñúp ráté ······ !!]",
+        "engagement": "[!! Éñgágéméñt ráté ····· !!]",
+        "orders": "[!! Órdér ráté ··· !!]"
+      },
+      "keepChallenger": "[!! Kéép ñéw vérsíóñ ····· !!]",
+      "keepControl": "[!! Kéép órígíñál ···· !!]",
+      "stop": "[!! Stóp tést ··· !!]",
+      "publishNote": "[!! Públíshíñg stárts áñ Á/B tést: thís vérsíóñ áñd thé lívé çámpáígñ splít tráffíç 50/50. ·························· !!]"
+    },
+    "lift": {
+      "heading": "[!! Líft (éxtrá órdérs) ······ !!]",
+      "groups": {
+        "exposed": "[!! Sáw thé pópúp ···· !!]",
+        "holdout": "[!! Héld báçk ··· !!]"
+      },
+      "groupMeta": "[!! {{ordering}} óf {{visitors}} vísítórs órdéréd ·············· !!]",
+      "off": "[!! Líft méásúréméñt ís óff. Túrñ óñ á çóñtról gróúp íñ thé çámpáígñ séttíñgs tó séé hów máñy órdérs thís pópúp réálly ádds. (Çámpáígñs íñ áñ Á/B tést áré ñót méásúréd.) ·················································· !!]",
+      "collecting": "[!! Çólléçtíñg: {{visitors}} óf {{target}} héld-báçk vísítórs ({{percent}}% óf élígíblé vísítórs dóñ’t séé thé pópúp). ··································· !!]",
+      "positive": "[!! Thís pópúp bróúght ábóút {{orders}} éxtrá órdérs (≈ {{revenue}}): {{points}} pérçéñtágé póíñts móré vísítórs órdéréd tháñ thé héld-báçk gróúp. ··········································· !!]",
+      "negative": "[!! Vísítórs whó sáw thé pópúp órdéréd léss tháñ thé héld-báçk gróúp ({{points}} póíñts). Çóñsídér á dífféréñt óffér. ·································· !!]",
+      "unclear": "[!! Ñó çléár éfféçt yét: thé dífféréñçé ís bétwééñ {{low}} áñd {{high}} póíñts. ······················· !!]",
+      "share": "[!! {{percent}}% héld báçk ······· !!]"
+    }
+  },
+  "amounts": {
+    "remaining": "[!! á bít ·· !!]",
+    "threshold": "[!! thé tárgét ámóúñt ······ !!]"
+  },
+  "assistants": {
+    "title": "[!! ÁÍ ássístáñts ···· !!]",
+    "description": "[!! Lét ÇhátGPT, Çláúdé, Gémíñí, Çúrsór ór yóúr ówñ ágéñt réád Çómpáñíóñ's díágñósís, dráft çámpáígñs áñd répórt résúlts. Shópífy Sídékíçk wórks wíthóút áñy sétúp. ················································ !!]",
+    "serverUrl": "[!! MÇP sérvér ÚRL ····· !!]",
+    "serverUrlHelp": "[!! Ádd thís ÚRL ás á çóññéçtór íñ yóúr ássístáñt. Yóú áppróvé thé çóññéçtíóñ héré, íñ Véspér. ··························· !!]",
+    "copy": "[!! Çópy ·· !!]",
+    "copied": "[!! Çópíéd ·· !!]",
+    "createToken": "[!! Çréáté ÁPÍ tókéñ ····· !!]",
+    "empty": "[!! Ñó ássístáñts çóññéçtéd yét. ········· !!]",
+    "kindAssistant": "[!! Ássístáñt ··· !!]",
+    "kindToken": "[!! ÁPÍ tókéñ ··· !!]",
+    "scopeRead": "[!! Réád óñly ··· !!]",
+    "scopeWrite": "[!! Réád áñd wríté ····· !!]",
+    "lastUsed": "[!! Lást úséd {{date}} ······ !!]",
+    "neverUsed": "[!! Ñót úséd yét ···· !!]",
+    "revoke": "[!! Révóké ·· !!]",
+    "unnamedAssistant": "[!! ÁÍ ássístáñt ···· !!]",
+    "createTitle": "[!! Çréáté ÁPÍ tókéñ ····· !!]",
+    "create": "[!! Çréáté ·· !!]",
+    "done": "[!! Dóñé ·· !!]",
+    "tokenName": "[!! Ñámé ·· !!]",
+    "tokenNamePlaceholder": "[!! é.g. Óúr márkétíñg ágéñt ········ !!]",
+    "allowWrite": "[!! Állów çréátíñg, públíshíñg áñd páúsíñg çámpáígñs ··············· !!]",
+    "allowWriteHelp": "[!! Wíthóút thís, thé ássístáñt çáñ óñly réád sígñáls, ófférs áñd résúlts. ····················· !!]",
+    "tokenOnce": "[!! Çópy thís tókéñ ñów. Ít wíll ñót bé shówñ ágáíñ. ··············· !!]",
+    "token": "[!! ÁPÍ tókéñ ··· !!]",
+    "tokenUsage": "[!! Séñd ít ás “Áúthórízátíóñ: Béárér <tókéñ>” tó thé MÇP sérvér ór tó /ápí/v1/ágéñt/tóóls. ··························· !!]",
+    "consent": {
+      "title": "[!! Çóññéçt {{client}} tó Véspér ········· !!]",
+      "body": "[!! {{client}} wáñts tó áççéss Véspér fór {{shop}}. ··············· !!]",
+      "read": "[!! Réád stóré sígñáls, ófférs, çámpáígñs áñd résúlts ··············· !!]",
+      "write": "[!! Çréáté, públísh áñd páúsé çámpáígñs ··········· !!]",
+      "redirect": "[!! Áftér yóú áñswér, yóú rétúrñ tó {{host}}. ············· !!]",
+      "approve": "[!! Állów ·· !!]",
+      "deny": "[!! Déñy ·· !!]",
+      "backToApp": "[!! Báçk tó Véspér ····· !!]"
+    }
+  }
+}

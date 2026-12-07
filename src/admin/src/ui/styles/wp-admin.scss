@@ -1,0 +1,118 @@
+/**
+ * wp-admin's look over the copied Shopify styles (admin/src/shared/styles is
+ * never edited): their buttons become .button / .button-primary, and the
+ * emerald accents they hard-code become wp-admin blue. Green stays where it
+ * means success (good metrics, done steps, active status); popup previews
+ * and template thumbnails keep their own colours.
+ */
+
+// Buttons
+.kairopop-app .popups-content__btn,
+.kairopop-app .chat-choice-chip,
+.kairopop-app .prompt-chip-action {
+	background: #f6f7f7;
+	border: 1px solid #2271b1;
+	border-radius: 3px;
+	box-shadow: none;
+	color: #2271b1;
+	font-size: 13px;
+	font-weight: 400;
+	line-height: 28px;
+	min-height: 30px;
+	padding: 0 10px;
+
+	&:hover:not(:disabled) {
+		background: #f0f0f1;
+		border-color: #0a4b78;
+		color: #0a4b78;
+		filter: none;
+	}
+
+	&:focus-visible {
+		border-color: #3582c4;
+		box-shadow: 0 0 0 1px #3582c4;
+		outline: 2px solid transparent;
+	}
+
+	&:disabled {
+		background: #f6f7f7;
+		border-color: #dcdcde;
+		color: #a7aaad;
+		opacity: 1;
+	}
+}
+
+.kairopop-app .popups-content__btn--sm,
+.kairopop-app .prompt-chip-action {
+	font-size: 11px;
+	line-height: 24px;
+	min-height: 26px;
+	padding: 0 8px;
+}
+
+.kairopop-app .popups-content__btn--primary {
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+
+	&:hover:not(:disabled) {
+		background: #135e96;
+		border-color: #135e96;
+		color: #fff;
+	}
+}
+
+.kairopop-app .popups-content__icon-btn:hover {
+	border-color: var(--popups-border);
+}
+
+// Accents
+.kairopop-app .popups-content__step.is-on {
+	box-shadow: 0 1px 2px rgba(34, 113, 177, 0.24);
+}
+
+.kairopop-app .popups-content__idle-icon {
+	background: rgba(34, 113, 177, 0.1);
+	color: #135e96;
+}
+
+.kairopop-app .popups-content__funnel-track > i {
+	background: linear-gradient(90deg, #2271b1, #72aee6);
+}
+
+.kairopop-app .popups-content__chip {
+	background: var(--popups-surface-2);
+	border-color: var(--popups-border);
+	color: #50575e;
+}
+
+.kairopop-app .popups-content__offer-card.is-selected,
+.kairopop-app .popups-content__option-item.is-selected {
+	border-color: rgba(34, 113, 177, 0.45);
+	box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.12);
+}
+
+.kairopop-app .popups-content__position-cell.is-selected {
+	box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.16);
+}
+
+.kairopop-app .popups-content__offer-visual {
+	background: var(--popups-surface-2);
+}
+
+.kairopop-app .popups-content__offer-thumb--threshold::after {
+	background: linear-gradient(90deg, #72aee6, #f0f6fc);
+}
+
+.kairopop-app .popups-content__badge--standard {
+	background: var(--popups-emerald-soft);
+	color: #0a4b78;
+}
+
+.kairopop-app .popups-content__publish-ring {
+	background: conic-gradient(from -90deg, #2271b1 calc(var(--pct) * 1%), #f0f0f1 0);
+}
+
+.kairopop-app .popups-content__publish-step.is-active .popups-content__publish-step-body {
+	background: rgba(34, 113, 177, 0.06);
+}

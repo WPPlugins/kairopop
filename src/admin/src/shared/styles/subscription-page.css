@@ -1,0 +1,43 @@
+.subscription-page {
+  box-sizing: border-box;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: absolute;
+}
+
+.subscription-page__inner {
+  box-sizing: border-box;
+  margin-inline: auto;
+  max-width: 960px;
+  padding: 20px 24px 48px;
+}
+
+.subscription-page__plans {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.subscription-page__plan--recommended {
+  border-radius: var(--p-border-radius-300);
+  box-shadow: 0 0 0 2px var(--p-color-border-magic-secondary);
+}
+
+.subscription-page__packs {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.subscription-page__pack {
+  border: 1px solid var(--p-color-border);
+  border-radius: var(--p-border-radius-200);
+  padding: 16px;
+}
+
+@media (max-width: 800px) {
+  .subscription-page__plans {
+    grid-template-columns: 1fr;
+  }
+}

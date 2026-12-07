@@ -1,0 +1,1017 @@
+{
+  "app": {
+    "title": "Kairopop"
+  },
+  "nav": {
+    "home": "Home",
+    "settings": "Settings",
+    "integrations": "Integrations",
+    "subscription": "Subscription",
+    "help": "Help"
+  },
+  "common": {
+    "back": "Back",
+    "loading": "Loading",
+    "retry": "Retry"
+  },
+  "errors": {
+    "requestFailed": "Request failed",
+    "invalidRequest": "Invalid request",
+    "httpStatus": "{{prefix}} with status {{status}}",
+    "shopify502": "The Shopify connection failed (502). Refresh the app and try again. If the issue continues, reauthorize the store.",
+    "tunnel530": "The development tunnel is offline (HTTP 530). Restart the Shopify app development session and open the latest Preview URL.",
+    "generic": "Something went wrong. Please try again.",
+    "billing": {
+      "integrations_locked": "Integrations are available on a paid plan."
+    },
+    "integrations": {
+      "verify_failed": "Could not connect. Check the API key and try again.",
+      "unknown_destination": "Choose a list from the connected account.",
+      "not_found": "That integration is not connected.",
+      "unknown_provider": "Unknown integration.",
+      "missing_api_url": "ActiveCampaign requires an API URL."
+    },
+    "store": {
+      "not_found": "Store not found.",
+      "invalid_locale": "Unsupported language preference.",
+      "reauth_required": "Store re-authentication is required. Please reauthorize the app.",
+      "scope_missing": "Approve the new discount permission: reopen the app from your Shopify admin and accept the updated permissions."
+    },
+    "campaign": {
+      "threshold_required": "Set a cart threshold before publishing this campaign.",
+      "invalid_threshold": "The cart threshold must be a positive amount.",
+      "invalid_cta_url": "The button link must be a path on your store.",
+      "invalid_privacy_url": "The privacy link must be a page on your store or an https:// address.",
+      "set_requires_link": "Set offers need a link to the set: pick the set product or a collection before publishing.",
+      "discount_not_allowed": "This offer doesn’t use a discount code. Remove the code and try again.",
+      "create_failed": "Couldn’t create a draft for this offer. Please try again; if it keeps happening, contact support.",
+      "invalid_trigger": "This plan uses a display trigger the app doesn’t support. Choose another trigger and save again.",
+      "invalid_schedule": "The selected schedule isn’t supported. Choose another schedule.",
+      "invalid_audience": "The selected audience isn’t supported. Choose another audience.",
+      "invalid_size": "The selected popup size isn’t supported.",
+      "invalid_position": "The selected popup position isn’t supported.",
+      "invalid_color": "One of the colors isn’t a valid hex code (e.g. #047857).",
+      "unknown_offer": "This offer is no longer available. Pick another offer.",
+      "unsupported_format": "This offer’s format can’t be used for a campaign yet.",
+      "unknown_template": "This template isn’t available. Pick another template.",
+      "unknown_design": "This template can’t be used with this offer. Pick another template.",
+      "not_draft": "Only draft campaigns can be edited.",
+      "not_publishable": "Only draft or paused campaigns can be published.",
+      "game_requires_discount": "Game popups need a discount code. Choose one before publishing.",
+      "invalid_game_segments": "The slice count must be between 3 and 10.",
+      "not_paused": "Only paused campaigns can be archived. Pause the campaign first.",
+      "not_archived": "Only archived campaigns can be restored.",
+      "name_required": "Enter a campaign name.",
+      "duplicate": "A campaign with the same settings already exists (#{{number}}).",
+      "unique_codes_need_discount": "Unique codes need a discount. Pick or create one first.",
+      "unique_codes_plan": "Unique codes are on paid plans. Upgrade or turn them off to publish.",
+      "invalid_unique_codes": "Unique codes must be on or off.",
+      "ab_tests_plan": "A/B tests are on paid plans.",
+      "experiment_control_inactive": "The campaign to test against is no longer live. Publish it again or create a regular campaign.",
+      "experiment_running": "This campaign is already in an A/B test. End that test first.",
+      "experiment_not_found": "This A/B test no longer exists.",
+      "experiment_ended": "This A/B test has already ended.",
+      "experiment_invalid_arm": "Choose which version to keep.",
+      "invalid_targeting": "One of the targeting settings isn’t valid. Check {{field}} and try again.",
+      "invalid_second_step": "Check the second step: add a question and 2–4 answers.",
+      "invalid_display": "This display isn’t supported. Choose another one.",
+      "game_display_unsupported": "Game popups can’t be shown as a bar. Choose popup or slide-in.",
+      "invalid_teaser": "The teaser setting must be on or off."
+    },
+    "discount": {
+      "invalid_code": "Use 3–40 letters, digits, dashes or underscores.",
+      "invalid_value": "Enter a value above 0 (up to 100 for a percentage).",
+      "code_taken": "That code is already used by another discount. Pick a different code.",
+      "rejected": "Shopify didn’t accept the discount: {{message}}"
+    },
+    "agent": {
+      "request_expired": "This connection request expired. Start again from your assistant.",
+      "scope_not_requested": "The assistant did not ask for write access.",
+      "connection_not_found": "That connection no longer exists."
+    }
+  },
+  "integrations": {
+    "pageTitle": "Integrations",
+    "pageDescription": "Send new popup emails to the marketing tools you already use.",
+    "lockedTitle": "Integrations are on paid plans",
+    "lockedBody": "Upgrade to connect Klaviyo, Brevo, ActiveCampaign, or Mailchimp. Popup emails stay in this app until you do.",
+    "upgrade": "View plans",
+    "new": "New",
+    "emptyTitle": "No integrations yet",
+    "emptyBody": "Connect a marketing tool and it will show up here.",
+    "modalTitle": "New integration",
+    "modalTitleUpdate": "Update API key",
+    "provider": "Provider",
+    "cancel": "Cancel",
+    "apiKey": "API key",
+    "apiUrl": "API URL",
+    "verify": "Test connection",
+    "list": "List",
+    "save": "Save",
+    "enabled": "On",
+    "disabled": "Off",
+    "notConnected": "Not connected",
+    "turnOff": "Turn off",
+    "turnOn": "Turn on",
+    "disconnect": "Disconnect",
+    "reconnect": "Update key",
+    "providers": {
+      "klaviyo": "Klaviyo",
+      "brevo": "Brevo",
+      "activecampaign": "ActiveCampaign",
+      "mailchimp": "Mailchimp"
+    },
+    "failureKind": {
+      "temporary": "Temporary provider error",
+      "rate_limited": "Rate limited",
+      "auth": "API key rejected",
+      "validation": "Contact rejected",
+      "provider_error": "Unexpected provider error"
+    },
+    "shopifyCustomers": {
+      "title": "Shopify customers",
+      "description": "Every email a popup collects is added to your Shopify customers with email marketing consent and the tag “kairopop”. Included on every plan.",
+      "active": "Active",
+      "needsPermission": "Needs permission",
+      "permissionTitle": "Approve customer access",
+      "permissionBody": "Kairopop needs permission to add customers. Reopen the app from your Shopify admin and approve the updated permissions. Emails collected in the meantime are kept and added afterwards.",
+      "stats": "{{sent}} added · {{pending}} waiting · {{failed}} failed",
+      "lastSynced": "Last added {{date}}",
+      "lastError": "Last error: {{error}}"
+    }
+  },
+  "billing": {
+    "status": {
+      "active": "Active",
+      "trialing": "Trial",
+      "cancelled": "Cancelled",
+      "frozen": "Frozen",
+      "pending": "Pending",
+      "none": "No plan selected",
+      "expired": "Trial ended"
+    },
+    "pageTitle": "Subscription",
+    "pageDescription": "Your current plan, remaining credits, and upgrades.",
+    "currentPlan": "Current plan",
+    "creditsRemaining": "{{remaining}} of {{total}} credits left",
+    "creditsExhausted": "You have used all credits for this period. Choose a plan to continue.",
+    "perMonth": "/ month",
+    "perYear": "/ year",
+    "current": "Current",
+    "choose": "Choose",
+    "monthlyImpressions": "{{count}} credits / month",
+    "activating": "Updating plan",
+    "activateFailed": "The plan could not be updated. Please try again.",
+    "interval": {
+      "monthly": "Monthly",
+      "annual": "Annual"
+    },
+    "features": {
+      "one_active_popup": "1 active popup",
+      "all_layout_types": "All layout types and AI popups",
+      "advanced_targeting": "Advanced targeting and personalization",
+      "unlimited_popups": "Unlimited popups and AI popups",
+      "all_builder_features": "All builder features",
+      "all_integrations": "All integrations",
+      "priority_support": "Priority support",
+      "branding": "“Powered by Kairopop” badge on popups",
+      "unique_codes": "Unique code per shopper",
+      "ab_tests": "A/B tests",
+      "lift_measurement": "Lift measurement (extra orders)",
+      "credit_packs": "Extra credits when you run out"
+    },
+    "renewsOn": "Credits renew on {{date}}.",
+    "quotaLow": "{{percent}}% of this period’s credits are used. Popups stop when they run out; credits renew on {{date}}.",
+    "quotaExhausted": "Your popups are paused: this period’s credits are used up. They resume on {{date}}, or upgrade to keep them running now.",
+    "planInactive": "Your plan isn’t active, so popups aren’t showing. Choose a plan to continue.",
+    "viewPlans": "View plans",
+    "trialName": "Free trial",
+    "trialLength": "{{count}} days",
+    "trialImpressions": "{{count}} credits in total",
+    "trialEndsOn": "Your trial ends on {{date}}.",
+    "trialEnded": "Your free trial has ended, so popups aren’t showing. Choose a plan to continue.",
+    "trialOnce": "Once per store. Integrations come with a paid plan.",
+    "quotaLowTrial": "{{percent}}% of your trial credits are used. Popups stop when they run out; your trial ends on {{date}}.",
+    "quotaExhaustedTrial": "Your popups are paused: your trial credits are used up. Choose a plan to keep them running.",
+    "recommended": "Recommended",
+    "billingPeriod": "Billing period",
+    "annualSavings": "About 2 months free",
+    "annualNote": "Billed yearly. Credits renew every month.",
+    "credits": {
+      "title": "Extra credits",
+      "description": "Ran out before your credits renew? Add a pack. Extra credits never expire and are used after your plan’s monthly credits.",
+      "remaining": "{{count}} extra credits left",
+      "added": "{{count}} extra credits added. Popups keep running.",
+      "unavailablePlan": "Extra credits are available on monthly paid plans.",
+      "unavailableAnnual": "Shopify can’t add extra credits to annual plans. Switch to a monthly plan to buy them.",
+      "packCredits": "{{count}} credits",
+      "buy": "Buy extra credits",
+      "confirmTitle": "Buy {{count}} extra credits?",
+      "confirmAction": "Buy for {{price}}",
+      "cancel": "Cancel",
+      "confirmBody": "{{price}} is added to your next Shopify bill. The {{count}} credits are added right away, never expire, and are used after your plan’s monthly credits.",
+      "failed": "The purchase didn’t go through. Please try again; you won’t be charged twice."
+    }
+  },
+  "help": {
+    "pageTitle": "Help",
+    "pageDescription": "Quick answers to the most common questions.",
+    "search": "Search questions",
+    "filterLabel": "Filter by topic",
+    "filters": {
+      "all": "All",
+      "popups": "Popups & Companion",
+      "offers": "Offers & discounts",
+      "emails": "Emails & integrations",
+      "billing": "Plans & billing"
+    },
+    "empty": "No quick answer found. Try the full Help Center.",
+    "readGuide": "Read full guide",
+    "helpCenter": {
+      "title": "Kairopop Help Center",
+      "description": "Step-by-step guides for every feature, from setup to reading your results.",
+      "visit": "Visit Help Center",
+      "gettingStarted": "Getting started guide"
+    },
+    "support": {
+      "title": "Still need help?",
+      "description": "Include your store address and the campaign number so we can help you faster.",
+      "contact": "Contact support"
+    },
+    "faq": {
+      "popupNotShowing": {
+        "question": "My popup doesn't appear on my store",
+        "intro": "Check these in order:",
+        "checks": {
+          "embed": "The Kairopop app embed is turned on in your live theme (Theme editor → App embeds).",
+          "active": "The campaign is active, not a draft or paused.",
+          "plan": "You have credits left and your trial or plan is active. See <b>{{subscription}}</b>.",
+          "page": "You're on the page the trigger needs and you match the targeting (device, country, schedule, audience).",
+          "seen": "You haven't already closed or used this popup. Kairopop hides it for a while, so test in a new private window."
+        }
+      },
+      "fewOpportunities": {
+        "question": "Why does Companion show few or no opportunities?",
+        "answer": "New stores with few orders don't trigger most rules yet. Companion then suggests next steps and seasonal campaigns, and you can always start from a goal."
+      },
+      "numbersDiffer": {
+        "question": "Why do my numbers differ from Shopify Analytics?",
+        "answer": "Kairopop counts popup views and only credits orders linked to a popup through its discount code or cart stamp. Shopify Analytics counts all sessions and orders."
+      },
+      "duplicateWarning": {
+        "question": "Why am I warned that a campaign already has these settings?",
+        "answer": "Publishing would run the same popup twice. Open or reactivate the existing campaign instead, or choose <b>{{publishAnyway}}</b>."
+      },
+      "discountNotApplied": {
+        "question": "The popup promises a discount, but shoppers don't get one",
+        "answer": "Select a discount code in the plan, or set up an automatic discount in Shopify. For gift offers, create a “Buy X get Y” automatic discount in Shopify."
+      },
+      "discountPermissions": {
+        "question": "Discount codes don't load or I can't create a discount",
+        "answer": "Reopen the app from your Shopify admin and accept the updated permissions."
+      },
+      "codeTaken": {
+        "question": "Why is my discount code already in use?",
+        "answer": "Discount codes are unique across your Shopify store, so another discount already uses it. Choose a different code."
+      },
+      "emailsNotSyncing": {
+        "question": "Emails aren't reaching my email tool",
+        "answer": "Integrations require a paid plan. In <b>{{integrations}}</b>, check that the integration is on and read the error on its card. If the API key was rejected, click <b>{{reconnect}}</b>. Only emails collected after connecting are sent."
+      },
+      "emailsNotInShopify": {
+        "question": "Emails aren't appearing in Shopify customers",
+        "answer": "If the <b>{{shopifyCustomers}}</b> card in <b>{{integrations}}</b> shows <b>{{needsPermission}}</b>, approve the updated permissions. Pending emails are added automatically."
+      },
+      "credits": {
+        "question": "What uses a credit?",
+        "answer": "Each popup view uses one credit, counted at most once per visitor, per campaign, per day. Credits renew monthly on the anniversary of your trial start, and unused credits don't roll over."
+      },
+      "outOfCredits": {
+        "question": "What happens when I run out of credits?",
+        "answer": "Popups pause until your credits renew. To keep them running, upgrade or buy extra credits in <b>{{subscription}}</b>. Nothing is charged automatically, and your campaigns, settings and collected emails are kept."
+      }
+    }
+  },
+  "shell": {
+    "brand": {
+      "title": "Kairopop",
+      "subtitle": "Shopify Embedded Admin"
+    },
+    "account": {
+      "merchant": "Merchant",
+      "plan": "Starter plan",
+      "menu": "Account",
+      "settings": "Settings",
+      "planMenu": "Subscription plan",
+      "billing": "Billing",
+      "signOut": "Sign out",
+      "stub": "Account preferences open here.",
+      "stubBody": "Plan and billing controls land in a later phase.",
+      "sections": {
+        "settings": "Settings",
+        "plan": "Subscription plan",
+        "billing": "Billing",
+        "activity": "Recent activity"
+      }
+    }
+  },
+  "settings": {
+    "titleBar": "Settings",
+    "headerTitle": "Settings",
+    "headerDescription": "Manage app language, page layout, and other preferences for this store.",
+    "language": {
+      "title": "Language",
+      "description": "The app interface language is saved for this store. Date and number formats still follow your Shopify admin region.",
+      "label": "App language",
+      "loading": "Loading language settings",
+      "saved": "Language saved",
+      "saveFailed": "Language could not be saved. Please try again."
+    },
+    "layout": {
+      "title": "Page layout",
+      "description": "Choose where Companion appears on wide screens. On narrow screens the panels stack vertically.",
+      "label": "Companion placement",
+      "loading": "Loading layout settings",
+      "saved": "Layout saved",
+      "saveFailed": "Layout could not be saved. Please try again.",
+      "optionDefault": "Default",
+      "optionDefaultHelp": "Companion sits above your campaigns on the home screen. Workflow and settings screens use the full width.",
+      "optionLeft": "Companion on the left",
+      "optionLeftHelp": "Keep Companion fixed on the left while you work.",
+      "optionRight": "Companion on the right",
+      "optionRightHelp": "Keep Companion fixed on the right while you work."
+    }
+  },
+  "companion": {
+    "header": {
+      "title": "Companion AI",
+      "subtitle": "Analyzes your store and prioritizes popup opportunities.",
+      "neverScanned": "Not scanned yet",
+      "updating": "Updating",
+      "justNow": "Just now",
+      "minutesAgo_one": "{{count}} minute ago",
+      "minutesAgo_other": "{{count}} minutes ago",
+      "hoursAgo_one": "{{count}} hour ago",
+      "hoursAgo_other": "{{count}} hours ago",
+      "daysAgo_one": "{{count}} day ago",
+      "daysAgo_other": "{{count}} days ago",
+      "readMore": "Read more",
+      "readLess": "Read less",
+      "suggestions": "Suggestions",
+      "chat": "Chat"
+    },
+    "intro": {
+      "fallback": "Scan your store to surface needs and offers.",
+      "healthLabel": "Health score",
+      "scanMeta": "Scan · {{when}}"
+    },
+    "feed": {
+      "foundForYou": "What I found for you",
+      "findingsCount": " · {{count}}",
+      "sectionHint": "Pre-analysis complete · by priority",
+      "refresh": "Refresh",
+      "scanNow": "Scan store",
+      "emptyTitle": "No insights yet",
+      "emptyBody": "No signal could be extracted yet.",
+      "quickPriority": "Which opportunities are highest priority?",
+      "quickCart": "Help me recover abandoned carts",
+      "quickGoal": "Start a campaign from a goal",
+      "chatHint": "Use the Chat button above for a detailed conversation."
+    },
+    "chat": {
+      "you": "You",
+      "assistant": "Companion",
+      "greeting": "Hi! I can walk you through a popup campaign. Which opportunity should we work on?",
+      "signalSelectionMessage": "Let’s work on “{{title}}”.",
+      "signalAssistant": "I’ve opened “{{title}}”. Evidence is on the right — review it, or approve to see matching offers.",
+      "signalStatusAssistant": "I’ve opened “{{title}}”. Campaign status is on the right.",
+      "approveUser": "Approve and show offers",
+      "approveAssistant": "{{need}}: {{count}} offer plans ready. Pick one to continue.",
+      "offerSelectionMessage": "I want “{{title}}”.",
+      "offerAssistant": "Selected “{{title}}”. I’ve opened the plan on the right — review copy, trigger, and discount before publishing.",
+      "goalUser": "Start from a goal",
+      "goalAssistant": "Which store goal should we map to offers?",
+      "goalMappedAssistant": "Goal mapped to “{{need}}”. {{count}} offers ready — pick one.",
+      "continueUser": "Yes, let’s continue.",
+      "continueAssistant": "Great. Review the plan on the right. When you’re ready, preview and publish from there.",
+      "quickOptions": "Understood. Continue with one of the quick options below so we can move through the scenario step by step.",
+      "catalogEmpty": "No opportunities yet. Run a scan, or start from a goal.",
+      "offersEmpty": "No matching offers for this opportunity yet.",
+      "goalsEmpty": "No manual goals are available yet.",
+      "choiceGoal": "Start from a goal",
+      "choiceAnother": "Pick another opportunity",
+      "choiceContinue": "Yes, continue",
+      "choiceRestart": "Restart scenario",
+      "scenarioLabel": "Chat scenario · interactive campaign setup",
+      "restart": "Restart",
+      "typingLabel": "Companion is typing",
+      "typing": "Companion is typing…",
+      "fieldLabel": "Companion chat",
+      "placeholder": "Ask about an opportunity, pick a goal, or describe the campaign you want…",
+      "send": "Send"
+    },
+    "composer": {
+      "placeholder": "Ask Companion…",
+      "send": "Send"
+    },
+    "signal": {
+      "review": "Review",
+      "approveOffers": "Approve & offers",
+      "redesignOffers": "Redesign offers",
+      "campaignDetail": "Campaign detail",
+      "hint": "Hint",
+      "confidence": "{{percent}}% confidence",
+      "confidenceShort": "Confidence {{percent}}%",
+      "confidenceTooltip": "Companion's confidence score for this suggestion. Confidence rises as the signals become clearer.",
+      "priority": "Priority {{value}}",
+      "impact": {
+        "high": "High impact",
+        "medium": "Medium impact",
+        "low": "Low impact"
+      },
+      "urgency": {
+        "high": "High urgency",
+        "medium": "Medium urgency",
+        "low": "Low urgency"
+      },
+      "type": {
+        "cart_abandonment": "Cart abandonment",
+        "conversion": "Conversion",
+        "aov": "Average order value",
+        "list_growth": "List growth",
+        "low_stock": "Low stock",
+        "retention": "Repeat purchase",
+        "margin": "Margin",
+        "campaign_status": "Campaign status",
+        "seasonal": "Seasonal"
+      },
+      "startExperiment": "Try as A/B test"
+    }
+  },
+  "overview": {
+    "title": "Campaigns",
+    "contentPanelTitle": "Content panel",
+    "welcome": "Welcome to {{name}}",
+    "defaultStoreName": "your store",
+    "description": "Choose a goal. Evidence, offer plans, preview, and publish steps appear here.",
+    "newCampaign": "Create new campaign",
+    "campaignsHeading": "Existing campaigns",
+    "deleteDraft": "Delete draft",
+    "campaignsMeta": "{{count}} records",
+    "pageRange": "{{start}}–{{end}} of {{total}}",
+    "emptyTitle": "No campaigns yet",
+    "emptyBody": "When Companion finds opportunities, campaigns will show up here.",
+    "archivedEmpty": "No archived campaigns. Paused campaigns you archive appear here.",
+    "tabs": {
+      "current": "All"
+    },
+    "searchPlaceholder": "Search by name, #number or discount code",
+    "noMatches": "No campaigns match your search or filters.",
+    "filters": {
+      "category": "Goal",
+      "discount": "Discount code",
+      "discountYes": "With discount code",
+      "discountNo": "Without discount code",
+      "created": "Created",
+      "createdLastDays": "Last {{count}} days",
+      "stale": "Paused for",
+      "staleOlderThan": "{{count}}+ days"
+    },
+    "sort": {
+      "updated_at": "Last updated",
+      "updated_atAsc": "Oldest first",
+      "updated_atDesc": "Newest first",
+      "created_at": "Created",
+      "created_atAsc": "Oldest first",
+      "created_atDesc": "Newest first",
+      "name": "Name",
+      "nameAsc": "A–Z",
+      "nameDesc": "Z–A",
+      "number": "Number",
+      "numberAsc": "Lowest first",
+      "numberDesc": "Highest first"
+    },
+    "stale": {
+      "title": "Campaigns paused for {{days}}+ days: {{count}}",
+      "body": "Archive them to keep your list tidy. Results are kept and you can restore them any time.",
+      "show": "Show them",
+      "archiveAll": "Archive all ({{count}})",
+      "confirmTitle": "Archive paused campaigns ({{count}})?",
+      "confirmBody": "They leave your main list. Results and leads are kept; restore any of them from the Archived tab.",
+      "archived": "Archived campaigns: {{count}}."
+    }
+  },
+  "flow": {
+    "steps": {
+      "goal": "Goal",
+      "evidence": "Evidence",
+      "offer": "Offer",
+      "plan": "Plan",
+      "preview": "Preview",
+      "publish": "Publish"
+    },
+    "overview": {
+      "kicker": "New campaign",
+      "title": "Goal",
+      "description": "Choose a store goal. Evidence is skipped — you go straight to matching offers.",
+      "goalsHeading": "Goals",
+      "storeGoalsHeading": "Store goals",
+      "strategicGoalsHeading": "Strategic",
+      "goalsMeta": "{{count}} options",
+      "goalHelpShow": "What does this goal mean?",
+      "goalHelpHide": "Hide explanation"
+    },
+    "signal": {
+      "kicker": "Evidence review",
+      "statusKicker": "Campaign status",
+      "reasons": "Diagnostic reasons",
+      "suggestion": "Suggestion:",
+      "interpretation": "Funnel interpretation",
+      "funnel": "Evidence funnel / distribution",
+      "samples": "Supporting examples",
+      "samplesEmpty": "No sample rows for this signal yet.",
+      "statusHintHeading": "Next step",
+      "statusHintBody": "Open campaign detail for the full lead list, or redesign if the funnel looks weak.",
+      "openCampaignDetail": "Go to campaign detail",
+      "approve": "Approve and show offers",
+      "redesign": "Show redesign offers",
+      "updated": "Updated: {{when}}",
+      "status": {
+        "active": "Active",
+        "paused": "Paused",
+        "draft": "Draft",
+        "archived": "Archived"
+      }
+    },
+    "solutions": {
+      "kicker": "Plan selection",
+      "title": "Pick a plan",
+      "description": "Standard offers for: {{need}}. Pick one to continue.",
+      "standard": "Standard",
+      "gamified": "Gamified",
+      "creatingDraft": "Creating draft from this offer…"
+    },
+    "config": {
+      "kicker": "Plan approval",
+      "title": "Here's what I plan to publish",
+      "titleWithOffer": "Plan for “{{offer}}”",
+      "description": "Companion prefilled the fields. Confirm or edit — publishing does not start without approval.",
+      "missingDraft": "No draft selected. Pick an offer to continue.",
+      "templateHeading": "Popup template",
+      "templateHint": "{{count}} skins for this offer",
+      "selectTemplate": "Select template",
+      "templateEmpty": "No template selected yet",
+      "templateModalTitle": "Select template",
+      "closeModal": "Close",
+      "previewLabel": "Preview",
+      "categoryFallback": "General",
+      "gamifiedBody": "Try your luck — you could win a big discount.",
+      "gamifiedDismiss": "No thanks",
+      "templateApplied": "Applied “{{name}}” skin.",
+      "savedAssistant": "Plan saved for “{{title}}”. Preview is open on the right.",
+      "continuePreview": "Continue to preview",
+      "discountNone": "No discount code",
+      "discountHint": "Pick an existing Shopify discount code or create a new one. The discount’s settings are never changed.",
+      "moreInfo": "More info",
+      "ctaUrlPlaceholder": "/collections/gift-sets",
+      "ctaUrlHint": "The page the button opens; a selected discount code is applied on the way. Left empty, the button shows the code, or closes the popup if there is none.",
+      "ctaUrlInvalid": "Enter a path on your store, such as /products/… or /collections/…",
+      "ctaUrlPickProduct": "Choose product",
+      "ctaUrlPickCollection": "Choose collection",
+      "ctaUrlPickError": "Could not open the Shopify picker. Type the path instead.",
+      "setLinkHint": "Pick the set product you built with Shopify Bundles, or a collection with the set's products. A set without size or colour options goes straight into the cart; otherwise shoppers choose them on its page. A selected discount code is applied on the way.",
+      "setLinkMissing": "Pick the set (a product or collection) before publishing.",
+      "setBundlesLink": "Create a set with Shopify Bundles (free)",
+      "privacy": {
+        "heading": "Privacy link",
+        "hint": "The email consent box links your privacy page. Left empty, your store's privacy policy from Shopify is used. Enter an address if you keep a separate privacy or GDPR page. The consent text itself is fixed.",
+        "label": "Privacy page",
+        "placeholder": "/policies/privacy-policy or https://…",
+        "invalid": "Enter a page on your store (/pages/…) or a full https:// address.",
+        "storePolicy": "Store privacy policy"
+      },
+      "discountError": "Could not load discount codes. Reauthorize with read_discounts if needed.",
+      "templateError": "Could not load templates for this offer.",
+      "fields": {
+        "headline": "Title / headline",
+        "cta": "CTA",
+        "incentive": "Supporting text",
+        "trigger": "Trigger",
+        "schedule": "Schedule",
+        "audience": "Audience",
+        "size": "Size",
+        "position": "Position",
+        "color": "Color",
+        "colorContainer": "Container",
+        "colorButton": "Button",
+        "colorText": "Text",
+        "discount": "Discount code",
+        "ctaUrl": "Button link",
+        "setLink": "Set",
+        "threshold": "Cart threshold",
+        "gameSegments": "Slice count",
+        "display": "Display",
+        "teaser": "Keep a small tab after closing"
+      },
+      "sizes": {
+        "small": "Small",
+        "medium": "Medium",
+        "large": "Large"
+      },
+      "positions": {
+        "top_left": "Top left",
+        "top_center": "Top center",
+        "top_right": "Top right",
+        "center_left": "Center left",
+        "center": "Center",
+        "center_right": "Center right",
+        "bottom_left": "Bottom left",
+        "bottom_center": "Bottom center",
+        "bottom_right": "Bottom right"
+      },
+      "triggers": {
+        "exit_intent_cart": "Cart exit-intent",
+        "cart_idle_45s": "Cart idle 45s",
+        "cart_page": "Cart page",
+        "return_visitor_cart": "Returning · cart",
+        "return_visitor": "Returning visitor",
+        "homepage_delay_8s": "Homepage · 8s",
+        "homepage_delay_5s": "Homepage · 5s",
+        "exit_intent": "Exit-intent",
+        "product_page": "Product page",
+        "cart_below_threshold": "Cart below threshold",
+        "collection_page": "Collection page"
+      },
+      "schedules": {
+        "always_on": "Always on",
+        "business_hours": "Business hours",
+        "campaign_window": "Campaign window"
+      },
+      "audiences": {
+        "all_visitors": "All visitors",
+        "new_visitors": "New visitors",
+        "cart_holders": "Cart holders",
+        "returning": "Returning visitors"
+      },
+      "thresholdHint": "The popup only opens while the cart total is below this amount. The suggestion comes from your average order value.",
+      "thresholdInvalid": "Enter an amount greater than zero.",
+      "amountPlaceholdersHint": "Use {remaining} for the amount left to the threshold and {threshold} for the threshold itself.",
+      "giftSetupHint": "The popup only announces the gift. To actually give it, create an automatic “Buy X get Y” discount in Shopify with this amount as the minimum purchase.",
+      "giftSetupLink": "Open Shopify discounts",
+      "incentiveHint": "The popup’s short line, e.g. “Free shipping”.",
+      "discountRequiredWarning": "This popup promises a discount but no code is selected. Unless you set up an automatic discount in Shopify, shoppers won’t receive it.",
+      "discountAutomaticTip": "This offer usually works better as an automatic discount in Shopify: shoppers see the price drop in the cart without typing a code.",
+      "gameSegmentsHint": "Number of slices in the game (3–10). The prize is always the discount code you picked.",
+      "gameDiscountRequiredWarning": "Game popups always reveal the selected discount code. Choose a code before publishing.",
+      "newDiscount": {
+        "open": "Create a new discount",
+        "title": "New discount",
+        "subtitle": "Created in your Shopify admin and selected for this campaign.",
+        "kind": "Discount type",
+        "kinds": {
+          "percentage": "Percentage off",
+          "fixed_amount": "Fixed amount off",
+          "free_shipping": "Free shipping"
+        },
+        "percent": "Percentage (%)",
+        "amount": "Amount ({{currency}})",
+        "code": "Code",
+        "codeHint": "Letters, digits, dashes or underscores. Shoppers type this at checkout.",
+        "minimum": "Minimum order ({{currency}}, optional)",
+        "endsAt": "End date (optional)",
+        "oncePerCustomer": "One use per customer",
+        "singleUse": "Single-use codes (each code works once)",
+        "cancel": "Cancel",
+        "create": "Create discount",
+        "created": "Created the discount {{code}} and selected it for this campaign."
+      },
+      "uniqueCodes": {
+        "label": "Give every shopper their own code",
+        "hint": "Each visitor gets a single-use code added to this discount, so a shared code can’t leak to coupon sites.",
+        "paid": "Unique codes are on paid plans.",
+        "reusableWarning": "This discount has no single-use limit, so each code can be used more than once. Create the discount here with “Single-use codes” to make every code work once."
+      },
+      "targeting": {
+        "heading": "Targeting",
+        "hint": "Narrow who sees this popup. An empty filter leaves no one out.",
+        "devicesLabel": "Devices",
+        "devices": {
+          "all": "All devices",
+          "mobile": "Phones only",
+          "desktop": "Desktop only"
+        },
+        "countriesLabel": "Countries (two-letter codes)",
+        "countriesHint": "Country codes separated by commas (TR, DE). Empty means all countries.",
+        "countriesInvalid": "Use two-letter country codes separated by commas, e.g. TR, DE, NL.",
+        "countryModes": {
+          "include": "Only these countries",
+          "exclude": "All except these countries"
+        },
+        "sourcesLabel": "Traffic source",
+        "sources": {
+          "ai_assistant": "AI assistants (ChatGPT, Gemini…)",
+          "search": "Search",
+          "social": "Social",
+          "email": "Email",
+          "paid": "Paid ads",
+          "referral": "Other sites",
+          "direct": "Direct"
+        },
+        "sourcesHint": "Based on the first page of the visit. None checked means all sources.",
+        "utmSource": "UTM source equals",
+        "utmCampaign": "UTM campaign equals",
+        "delay": "Delay (seconds)",
+        "scroll": "Scroll depth (%)",
+        "timingHint": "An empty delay uses the trigger’s own timing. With a scroll depth the popup opens once the shopper scrolls that far.",
+        "startsOn": "Starts on",
+        "endsOn": "Ends on"
+      },
+      "holdout": {
+        "label": "Control group",
+        "hint": "A small share of eligible visitors doesn’t see the popup, so Kairopop can show how many orders the popup really adds.",
+        "options": {
+          "off": "Off",
+          "5": "5%",
+          "10": "10%",
+          "20": "20%"
+        }
+      },
+      "secondStep": {
+        "heading": "Two-step form",
+        "hint": "After the email, ask for one more thing. Visitors can skip it; the email is already saved.",
+        "kinds": {
+          "off": "Off",
+          "phone": "Phone number for texts",
+          "question": "One question"
+        },
+        "questionLabel": "Question",
+        "questionPlaceholder": "e.g. What are you shopping for?",
+        "optionsLabel": "Answers",
+        "optionAria": "Answer {{n}}",
+        "optionRequired": "Answer {{n}}",
+        "optionOptional": "Answer {{n}} (optional)",
+        "optionsHint": "2–4 short answers. The answer is saved on the lead and sent to your email tool.",
+        "invalid": "Add a question and at least two answers, or turn the second step off."
+      },
+      "displays": {
+        "modal": "Popup",
+        "slide_in": "Slide-in (corner)",
+        "bar_top": "Bar at the top",
+        "bar_bottom": "Bar at the bottom",
+        "sheet": "Bottom sheet"
+      },
+      "displayMobileHint": "Pick how the popup opens on the device the preview shows.",
+      "plan": {
+        "moreTriggers": "Other triggers",
+        "fewerTriggers": "Show fewer",
+        "everyone": "Everyone sees it",
+        "countriesExcluded": "{{list}} excluded",
+        "sourcesCount": "Sources: {{n}}",
+        "delay": "{{seconds}} s delay",
+        "scroll": "{{percent}}% scroll"
+      }
+    },
+    "preview": {
+      "kicker": "Storefront preview",
+      "description": "Validate the popup, then publish it live on the storefront.",
+      "storefrontLabel": "Storefront preview",
+      "triggerLabel": "Trigger",
+      "summaryHeading": "Offer summary",
+      "customize": "Customize",
+      "customizeSaved": "Popup copy updated — preview refreshed.",
+      "customizeModal": {
+        "title": "Customize popup",
+        "subtitle": "Live preview on the left, detailed settings on the right.",
+        "previewLabel": "Popup preview",
+        "cancel": "Cancel",
+        "save": "Save",
+        "invalidColor": "Use a valid hex color such as #047857.",
+        "requiredField": "This field cannot be blank."
+      },
+      "complete": "Save draft",
+      "publish": "Publish",
+      "publishing": "Publishing…",
+      "publishError": "Could not publish this campaign.",
+      "publishAssistant": "Published “{{title}}”. Check the Theme App Embed if the popup does not appear yet.",
+      "completeAssistant": "Draft ready: “{{title}}”.",
+      "summary": {
+        "format": "Format",
+        "incentive": "Supporting text",
+        "cta": "CTA",
+        "trigger": "Trigger",
+        "need": "Need",
+        "discount": "Discount",
+        "status": "Status",
+        "display": "Display"
+      },
+      "screenLabel": "Preview screen",
+      "screenPopup": "Popup",
+      "screenSuccess": "Success screen",
+      "screenStep2": "Step 2",
+      "success": {
+        "couponTitle": "Your discount is ready!",
+        "couponBody": "Use this code at checkout, or apply it now and keep shopping.",
+        "leadTitle": "Thanks, you're on the list!",
+        "leadBodyCode": "Here's your code. Apply it now or copy it for checkout.",
+        "leadBody": "We'll send our best offers straight to your inbox.",
+        "codeLabel": "Discount code",
+        "copy": "Copy",
+        "copied": "Copied",
+        "apply": "Apply discount & continue",
+        "back": "Back to shopping",
+        "close": "Close"
+      },
+      "step2": {
+        "phoneTitle": "Want texts too?",
+        "phoneBody": "Add your number for early access and text-only deals.",
+        "phoneLabel": "Phone number",
+        "smsConsent": "I agree to receive recurring automated marketing text messages from {{shop}} at this number. Consent is not a condition of purchase. Msg & data rates may apply. Reply STOP to unsubscribe.",
+        "questionTitle": "One quick question",
+        "submit": "Continue",
+        "skip": "No thanks"
+      },
+      "deviceLabel": "Preview device",
+      "devices": {
+        "desktop": "Desktop",
+        "mobile": "Phone"
+      },
+      "emailConsent": "I agree to receive emails from {{shop}} about offers and news. I can unsubscribe at any time.",
+      "privacyLink": "Privacy policy"
+    },
+    "result": {
+      "kicker": "Published",
+      "title": "Campaign is live",
+      "descriptionLive": "The popup is active. Visitors will see it according to the trigger.",
+      "descriptionEmbed": "Campaign is active. Enable the Theme App Embed so it can appear on your storefront.",
+      "statusLabel": "Status",
+      "codeLabel": "Code",
+      "embedHint": "Turn on Kairopop in the theme editor — this is the last step of publish, not a separate setup wizard.",
+      "openThemeEditor": "Open Theme Editor",
+      "done": "Done",
+      "stepsAria": "Publish steps",
+      "success": "Campaign created successfully. Good luck!",
+      "steps": {
+        "validate": {
+          "title": "Validating configuration",
+          "detail": "Checking headline, CTA, and trigger"
+        },
+        "assets": {
+          "title": "Preparing assets",
+          "detail": "Compiling popup assets"
+        },
+        "rules": {
+          "title": "Writing audience rules",
+          "detail": "Saving audience and schedule"
+        },
+        "sync": {
+          "title": "Syncing to Shopify",
+          "detail": "Sending the campaign to your store"
+        },
+        "activate": {
+          "title": "Activating the campaign",
+          "detail": "Marking the campaign as ready"
+        },
+        "done": {
+          "title": "Publish complete",
+          "detail": "The campaign is ready to show"
+        }
+      }
+    },
+    "detail": {
+      "kicker": "Campaign",
+      "description": "Leads collected from the storefront popup, plus show / dismiss funnel.",
+      "status": "Status",
+      "trigger": "Trigger",
+      "funnelHeading": "Conversion funnel",
+      "settingsHeading": "Popup settings",
+      "viewSettings": "View all settings",
+      "design": "Design",
+      "stats": {
+        "shown": "Shown",
+        "dismissed": "Dismissed",
+        "leads": "Leads",
+        "clicks": "Clicks",
+        "orders": "Orders",
+        "cvr": "Lead rate",
+        "secondStep": "Second step",
+        "secondStepValue": "{{completed}} ({{rate}}%)",
+        "uniqueCodes": "Personal codes",
+        "uniqueCodesValue": "{{issued}} given · {{redeemed}} used · {{available}} in pool"
+      },
+      "leadsHeading": "Collected emails",
+      "leadsMeta": "{{count}} records",
+      "leadsEmpty": "No leads yet. Once visitors submit the popup, emails show up here.",
+      "exportLeads": "Download Excel",
+      "col": {
+        "email": "Email",
+        "source": "Source",
+        "created": "Collected",
+        "secondStep": "Phone / answer"
+      },
+      "pause": "Pause campaign",
+      "resume": "Resume campaign",
+      "actionError": "Could not update campaign status.",
+      "pausedAssistant": "Paused “{{title}}”. It will stop showing on the storefront.",
+      "resumedAssistant": "Resumed “{{title}}”. It is active on the storefront again.",
+      "rename": "Rename",
+      "renameLabel": "Campaign name",
+      "renameSave": "Save",
+      "renameCancel": "Cancel",
+      "archive": "Archive",
+      "unarchive": "Restore",
+      "archiveHint": "Pause the campaign to archive it.",
+      "archivedNotice": "This campaign is archived. Its results are kept; restore it to resume.",
+      "archivedAssistant": "Archived “{{title}}”. You can find it under archived campaigns.",
+      "unarchivedAssistant": "Restored “{{title}}” as paused. Resume it to show it on the storefront again.",
+      "copy": "Duplicate",
+      "copiedAssistant": "Created a draft copy “{{title}}”. Adjust it and publish when ready."
+    },
+    "duplicate": {
+      "title": "#{{number}} “{{name}}” already has these settings ({{status}}).",
+      "body": "Publishing this one would run the same popup twice. You can use the existing campaign instead.",
+      "reactivate": "Reactivate #{{number}}",
+      "open": "Open #{{number}}",
+      "publishAnyway": "Publish anyway"
+    },
+    "experiment": {
+      "started": "A/B test for “{{title}}”: pick a new version. It will share traffic with the live campaign.",
+      "heading": "A/B test",
+      "arms": {
+        "control": "Original",
+        "challenger": "New version"
+      },
+      "thisCampaign": "this campaign",
+      "armMeta": "{{conversions}} of {{shown}} views",
+      "kept": "Kept the {{arm}}; the other version is paused.",
+      "stopped": "Test stopped; the new version is paused.",
+      "winner": "{{arm}} is ahead by {{lift}}. Keep it to pause the other version.",
+      "noDifference": "After {{days}} days there’s no clear difference. Keep either version.",
+      "collecting": "Collecting data: {{shown}} of {{target}} views per version.",
+      "metrics": {
+        "leads": "Email signup rate",
+        "engagement": "Engagement rate",
+        "orders": "Order rate"
+      },
+      "keepChallenger": "Keep new version",
+      "keepControl": "Keep original",
+      "stop": "Stop test",
+      "publishNote": "Publishing starts an A/B test: this version and the live campaign split traffic 50/50."
+    },
+    "lift": {
+      "heading": "Lift (extra orders)",
+      "groups": {
+        "exposed": "Saw the popup",
+        "holdout": "Held back"
+      },
+      "groupMeta": "{{ordering}} of {{visitors}} visitors ordered",
+      "off": "Lift measurement is off. Turn on a control group in the campaign settings to see how many orders this popup really adds. (Campaigns in an A/B test are not measured.)",
+      "collecting": "Collecting: {{visitors}} of {{target}} held-back visitors ({{percent}}% of eligible visitors don’t see the popup).",
+      "positive": "This popup brought about {{orders}} extra orders (≈ {{revenue}}): {{points}} percentage points more visitors ordered than the held-back group.",
+      "negative": "Visitors who saw the popup ordered less than the held-back group ({{points}} points). Consider a different offer.",
+      "unclear": "No clear effect yet: the difference is between {{low}} and {{high}} points.",
+      "share": "{{percent}}% held back"
+    }
+  },
+  "amounts": {
+    "remaining": "a bit",
+    "threshold": "the target amount"
+  },
+  "assistants": {
+    "title": "AI assistants",
+    "description": "Let ChatGPT, Claude, Gemini, Cursor or your own agent read Companion's diagnosis, draft campaigns and report results. Shopify Sidekick works without any setup.",
+    "serverUrl": "MCP server URL",
+    "serverUrlHelp": "Add this URL as a connector in your assistant. You approve the connection here, in Kairopop.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "createToken": "Create API token",
+    "empty": "No assistants connected yet.",
+    "kindAssistant": "Assistant",
+    "kindToken": "API token",
+    "scopeRead": "Read only",
+    "scopeWrite": "Read and write",
+    "lastUsed": "Last used {{date}}",
+    "neverUsed": "Not used yet",
+    "revoke": "Revoke",
+    "unnamedAssistant": "AI assistant",
+    "createTitle": "Create API token",
+    "create": "Create",
+    "done": "Done",
+    "tokenName": "Name",
+    "tokenNamePlaceholder": "e.g. Our marketing agent",
+    "allowWrite": "Allow creating, publishing and pausing campaigns",
+    "allowWriteHelp": "Without this, the assistant can only read signals, offers and results.",
+    "tokenOnce": "Copy this token now. It will not be shown again.",
+    "token": "API token",
+    "tokenUsage": "Send it as “Authorization: Bearer <token>” to the MCP server or to /api/v1/agent/tools.",
+    "consent": {
+      "title": "Connect {{client}} to Kairopop",
+      "body": "{{client}} wants to access Kairopop for {{shop}}.",
+      "read": "Read store signals, offers, campaigns and results",
+      "write": "Create, publish and pause campaigns",
+      "redirect": "After you answer, you return to {{host}}.",
+      "approve": "Allow",
+      "deny": "Deny",
+      "backToApp": "Back to Kairopop"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+/**
+ * Design tokens of the Shopify app (src/ui/tokens/popups-tokens.css), scoped
+ * to the app root instead of :root so wp-admin keeps its own look. The colours
+ * are wp-admin's: its grays, and its blues where the Shopify app uses emerald
+ * as the accent (the --popups-emerald* names stay, the copied styles read them).
+ *
+ * The copied stylesheets (admin/src/shared/styles) also read a handful of
+ * --p-* custom properties; they are defined here with the same values so the
+ * screens match. No Polaris code or CSS is shipped.
+ */
+.kairopop-app {
+	--popups-bg: #f0f0f1;
+	--popups-surface: #fff;
+	--popups-surface-2: #f6f7f7;
+	--popups-border: #dcdcde;
+	--popups-text: #1d2327;
+	--popups-muted: #646970;
+	--popups-emerald: #2271b1;
+	--popups-emerald-soft: #f0f6fc;
+	--popups-emerald-border: #c5d9ed;
+	--popups-accent: #2271b1;
+	--popups-amber: #b45309;
+	--popups-amber-soft: #fffbeb;
+	--popups-red: #b91c1c;
+	--popups-red-soft: #fef2f2;
+	--popups-zinc: #3f3f46;
+	--popups-action: #1a1a1a;
+	--popups-action-hover: #2d2d2d;
+	--popups-action-soft: #f4f4f5;
+	--popups-action-border: #d4d4d8;
+	--popups-action-shadow: rgba(26, 26, 26, 0.16);
+	--popups-radius: 14px;
+	--popups-shadow: 0 1px 2px rgba(15, 23, 20, 0.04);
+	// WordPress admin's own font stack, so the plugin reads like the rest of wp-admin.
+	--popups-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	--popups-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+	--p-color-bg-surface: #fff;
+	--p-color-bg-surface-hover: #f7f7f7;
+	--p-color-bg-surface-secondary: #f7f7f7;
+	--p-color-bg-surface-success: #f0f6fc;
+	--p-color-bg-fill-secondary: #f1f1f1;
+	--p-color-bg-fill-warning-secondary: #ffd6a4;
+	--p-color-bg-fill-critical-secondary: #fed1d7;
+	--p-color-border: #e3e3e3;
+	--p-color-border-success: #72aee6;
+	--p-color-border-secondary: #ebebeb;
+	--p-color-border-emphasis: #8a8a8a;
+	--p-color-border-focus: #2271b1;
+	--p-color-border-magic-secondary: #b6a5ff;
+	--p-color-bg-surface-selected: #f1f1f1;
+	--p-color-text: #303030;
+	--p-color-text-secondary: #616161;
+	--p-color-text-success: #0a4b78;
+	--p-border-radius-100: 0.25rem;
+	--p-border-radius-200: 0.5rem;
+	--p-border-radius-300: 0.75rem;
+	--p-border-radius-full: 9999px;
+	--p-border-width-025: 1px;
+	--p-border-width-050: 2px;
+	--p-space-100: 0.25rem;
+	--p-space-300: 0.75rem;
+	--p-space-400: 1rem;
+	--p-space-500: 1.25rem;
+
+	// Kit (admin/src/ui/kit) only.
+	--kairopop-link: #2271b1;
+	--kairopop-focus: #2271b1;
+	--kairopop-shadow-card: 0 1px 0 0 rgba(26, 26, 26, 0.07), 0 1px 0 0 rgba(208, 208, 208, 0.4) inset, 1px 0 0 0 #cccccc80 inset, -1px 0 0 0 #cccccc80 inset, 0 -1px 0 0 #0000002b inset;
+}

@@ -1,0 +1,141 @@
+{
+	"wordpress": {
+		"companionPanel": {
+			"companionCouldNotLoadCheck": "Companionia ei voitu ladata. Tarkista yhteys ja yritä uudelleen."
+		},
+		"createCouponModal": {
+			"percentageDiscount": "Prosenttialennus",
+			"fixedCartDiscount": "Kiinteä ostoskorialennus",
+			"newCoupon": "Uusi kuponki",
+			"createdInWoocommerceMarketingCoupons": "Luodaan kohtaan WooCommerce → Markkinointi → Kupongit ja valitaan tälle kampanjalle.",
+			"amount": "Summa",
+			"theCouponOnlyTakesEffect": "Kuponki toimii vain toimitustavalla, joka sallii ilmaisen toimituksen kupongilla (WooCommerce → Asetukset → Toimitus).",
+			"couponCode": "Kuponkikoodi",
+			"lettersDigitsDashesOrUnderscores": "Kirjaimia, numeroita, väliviivoja tai alaviivoja. Asiakkaat syöttävät koodin kassalla.",
+			"minimumSpendOptional": "Vähimmäisostos (valinnainen)",
+			"couponExpiryDateOptional": "Kupongin vanhenemispäivä (valinnainen)",
+			"singleUseTheCodeWorks": "Kertakäyttöinen (koodi toimii kerran)",
+			"createCoupon": "Luo kuponki",
+			"createdTheCouponAndSelected": "Kuponki {{value}} luotiin ja valittiin tälle kampanjalle."
+		},
+		"customizeModal": {
+			"numberOfSlicesInThe": "Pelin lohkojen määrä (3–10). Palkinto on aina valitsemasi kuponki."
+		},
+		"homeView": {
+			"removeFilter": "Poista suodatin {{value}}",
+			"campaignPages": "Kampanjasivut",
+			"previous": "Edellinen",
+			"next": "Seuraava",
+			"searchCampaigns": "Hae kampanjoita",
+			"searchAndFilterCampaigns": "Hae ja suodata kampanjoita",
+			"sortBy": "Lajitteluperuste",
+			"sortCampaigns": "Lajittele kampanjat",
+			"clearAll": "Tyhjennä kaikki"
+		},
+		"pathPicker": {
+			"nothingFound": "Mitään ei löytynyt."
+		},
+		"targetingFields": {
+			"countriesRule": "Maasääntö"
+		},
+		"campaignDetailView": {
+			"coupon": "Kuponki",
+			"noCoupon": "Ei kuponkia",
+			"showingTheLatestOfLead_one": "Näytetään viimeisimmät {{value1}} / {{value2}} liidistä. Lataa Excel saadaksesi kaikki.",
+			"showingTheLatestOfLead_other": "Näytetään viimeisimmät {{value1}} / {{value2}} liidistä. Lataa Excel saadaksesi kaikki."
+		},
+		"configView": {
+			"pickTheSetProductOr": "Valitse settituote tai kategoria, jossa on setin tuotteet. Yksinkertainen tuote lisätään suoraan ostoskoriin; muuten asiakkaat valitsevat vaihtoehdot tuotesivulla. Valittu kuponki otetaan käyttöön samalla.",
+			"thePageTheButtonOpens": "Sivu, jonka painike avaa; valittu kuponki otetaan käyttöön samalla. Jos kenttä jätetään tyhjäksi, painike näyttää koodin tai sulkee ponnahdusikkunan, jos koodia ei ole.",
+			"chooseCategory": "Valitse kategoria",
+			"enterAPathOnYour": "Anna kauppasi polku, esimerkiksi /product/… tai /product-category/…",
+			"pickTheSetAProduct": "Valitse setti (tuote tai kategoria) ennen julkaisua.",
+			"thePopupOnlyAnnouncesThe": "Ponnahdusikkuna vain ilmoittaa lahjasta. Jotta lahja todella annetaan, luo WooCommerceen kuponki tai lahjasääntö, jonka vähimmäisostos on tämä summa.",
+			"openCoupons": "Avaa kupongit",
+			"theEmailConsentBoxLinks": "Sähköpostisuostumuksen ruutu linkittää tietosuojasivullesi. Jos kenttä jätetään tyhjäksi, käytetään WordPressissä asetettua tietosuojakäytäntösivua. Itse suostumusteksti on kiinteä.",
+			"enterAPathOnYour2": "Anna kauppasi polku tai täydellinen https://-osoite.",
+			"pickAnExistingWoocommerceCoupon": "Valitse olemassa oleva WooCommerce-kuponki tai luo uusi. Olemassa olevan kupongin asetuksia ei koskaan muuteta.",
+			"createANewCoupon": "Luo uusi kuponki",
+			"manageCoupons": "Hallitse kuponkeja",
+			"eachVisitorGetsASingle": "Jokainen kävijä saa tästä kupongista kopioidun kertakäyttöisen koodin, joten jaettu koodi ei voi vuotaa kuponkisivustoille.",
+			"thisCouponHasNoSingle": "Tällä kupongilla ei ole kertakäyttörajoitusta, joten jokaista koodia voi käyttää useammin kuin kerran. Luo kuponki täällä valinnalla ”Kertakäyttöinen”, jotta jokainen koodi toimii vain kerran.",
+			"gamePopupsAlwaysRevealThe": "Peliponnahdusikkunat paljastavat aina valitun kupongin. Valitse kuponki ennen julkaisua.",
+			"thisPopupPromisesADiscount": "Tämä ponnahdusikkuna lupaa alennuksen, mutta kuponkia ei ole valittu, joten asiakkaat eivät saa sitä.",
+			"couldNotLoadYourCoupons": "Kuponkiesi lataaminen epäonnistui."
+		},
+		"previewView": {
+			"published": "”{{value}}” julkaistu."
+		},
+		"resultView": {
+			"syncingToYourStore": "Synkronoidaan kauppaasi",
+			"publishProgress": "Julkaisun edistyminen",
+			"kairopopCouldNotConfirmThe": "Kairopop ei pystynyt vahvistamaan ponnahdusikkunan skriptiä kaupassasi. Varmista, että teemasi tulostaa alatunnisteen skriptit (wp_footer) ja ettei mikään optimointilisäosa poista sitä."
+		},
+		"helpPage": {
+			"offersCoupons": "Tarjoukset ja kupongit",
+			"yourThemePrintsTheWp": "Teemasi tulostaa wp_footer-koukun. Lähes jokainen teema tekee niin; Kairopop varoittaa julkaisun jälkeen, jos se ei löydä sitä.",
+			"whyDoMyNumbersDiffer": "Miksi lukuni eroavat WooCommerce Analyticsin luvuista?",
+			"kairopopCountsPopupViewsAnd": "Kairopop laskee ponnahdusikkunoiden näyttökerrat ja kohdistaa vain tilaukset, jotka on yhdistetty ponnahdusikkunaan sen kupongin tai ostoskorimerkinnän kautta. WooCommerce Analytics laskee kaikki tilaukset.",
+			"thePopupPromisesADiscount": "Ponnahdusikkuna lupaa alennuksen, mutta asiakkaat eivät saa sitä",
+			"selectACouponInThe": "Valitse kuponki kampanjasuunnitelmassa tai luo se siellä. Voit myös luoda kuponkeja kohdassa WooCommerce → Markkinointi → Kupongit ja valita ne suunnitelmassa.",
+			"whyIsMyCouponCode": "Miksi kuponkikoodini on jo käytössä?",
+			"couponCodesAreUniqueAcross": "Kuponkikoodit ovat yksilöllisiä koko WooCommerce-kaupassasi, joten toinen kuponki käyttää jo tätä koodia. Valitse toinen koodi.",
+			"integrationsRequireAPaidPlan": "Integraatiot vaativat maksullisen tilauksen. Tarkista kohdasta <b>{{value}}</b>, että integraatio on käytössä, ja lue sen kortin virheilmoitus. Jos API-avain hylättiin, napsauta Päivitä avain. Vain yhdistämisen jälkeen kerätyt sähköpostiosoitteet lähetetään."
+		},
+		"assistantsCard": {
+			"letChatgptClaudeCursorOr": "Anna ChatGPT:n, Clauden, Cursorin tai oman agenttisi lukea Companionin diagnoosi, luonnostella kampanjoita ja raportoida tuloksia.",
+			"addThisUrlAsA": "Lisää tämä URL avustajaasi liittimeksi ja anna sille API-tunnus tältä sivulta.",
+			"revokeAnythingUsingItLoses": "Peruutetaanko ”{{value}}”? Kaikki sitä käyttävät menettävät pääsyn heti."
+		},
+		"integrationsPage": {
+			"emailMarketingIntegrationsArePart": "Sähköpostimarkkinoinnin integraatiot kuuluvat maksullisiin tilauksiin, jotka tulevat pian WooCommerceen. Siihen asti sähköpostiosoitteet pysyvät Kairopopissä: lataa ne kunkin kampanjan sivulta.",
+			"disconnectNewEmailsStopGoing": "Katkaistaanko yhteys palveluun {{value}}? Uusia sähköpostiosoitteita ei enää lähetetä sinne; jo lähetetyt säilyvät.",
+			"theKeyWorksButThe": "Avain toimii, mutta tilillä ei ole listoja. Luo lista palveluntarjoajalla ja testaa sitten uudelleen."
+		},
+		"banner": {
+			"dismiss": "Hylkää"
+		},
+		"accountSettingsSections": {
+			"companionSFindingsAndOffers": "Companionin havainnot ja tarjoukset, uusien kampanjoiden nimet ja ponnahdusikkunoiden oletustekstit kirjoitetaan tällä kielellä. Aluksi se on sivustosi kieli; kaupan yhdistäminen uudelleen palauttaa sen sivuston kieleksi.",
+			"connection": "Yhteys",
+			"yourStoreIsConnectedTo": "Kauppasi on yhdistetty Kairopopiin. Jos katkaiset yhteyden, ponnahdusikkunat pysähtyvät, kunnes yhdistät uudelleen; kampanjat ja kerätyt sähköpostiosoitteet säilyvät.",
+			"store": "Kauppa",
+			"pluginVersion": "Lisäosan versio",
+			"disconnectYourStoreFromKairopop": "Katkaistaanko kauppasi yhteys Kairopopiin? Ponnahdusikkunat eivät näy, ennen kuin yhdistät uudelleen.",
+			"disconnectStore": "Katkaise kaupan yhteys"
+		},
+		"appShell": {
+			"aiCompanion": "AI Companion"
+		},
+		"subscriptionPage": {
+			"paymentReceivedYourExtraCredits": "Maksu vastaanotettu. Lisäkrediittisi näkyvät täällä hetken kuluttua.",
+			"checkoutWasCancelledYouWere": "Maksu peruutettiin. Sinua ei veloitettu.",
+			"paymentReceivedYourPlanIs": "Maksu vastaanotettu. Tilauksesi päivittyy tänne hetken kuluttua.",
+			"creditsUsed": "Käytetyt krediitit",
+			"yourPlanIsCancelledAnd": "Tilauksesi on peruttu ja päättyy {{value}}.",
+			"manageBilling": "Hallinnoi laskutusta",
+			"paidPlansAndExtraCredits": "Maksulliset tilaukset ja lisäkrediitit WooCommerce-kaupoille tulevat pian.",
+			"extraCreditsAreAvailableOn": "Lisäkrediittejä saa maksullisiin tilauksiin.",
+			"comingSoon": "Tulossa pian"
+		}
+	},
+	"errors": {
+		"shopify502": "Kairopopiä ei tavoitettu. Yritä hetken kuluttua uudelleen.",
+		"tunnel530": "Kairopopiä ei tavoitettu. Yritä hetken kuluttua uudelleen.",
+		"store": {
+			"reauth_required": "Kairopopillä ei ole enää pääsyä kauppaasi. Katkaise yhteys ja yhdistä uudelleen.",
+			"scope_missing": "Kairopopillä ei ole enää pääsyä kauppaasi. Katkaise yhteys ja yhdistä uudelleen."
+		},
+		"discount": {
+			"code_taken": "Koodi on jo toisen kupongin käytössä. Valitse toinen koodi.",
+			"rejected": "WooCommerce ei hyväksynyt kuponkia: {{message}}"
+		}
+	},
+	"flow": {
+		"config": {
+			"triggers": {
+				"collection_page": "Kategoriasivu"
+			}
+		}
+	}
+}

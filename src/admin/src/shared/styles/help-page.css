@@ -1,0 +1,49 @@
+.help-page {
+  box-sizing: border-box;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: absolute;
+}
+
+.help-page__inner {
+  box-sizing: border-box;
+  margin-inline: auto;
+  max-width: 1040px;
+  padding: 20px 24px 48px;
+}
+
+.help-faq-question {
+  display: block;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  padding: var(--p-space-300) var(--p-space-400);
+  text-align: start;
+  cursor: pointer;
+}
+
+.help-faq-question:hover {
+  background: var(--p-color-bg-surface-hover);
+}
+
+.help-faq-question:focus-visible {
+  outline: var(--p-border-width-050) solid var(--p-color-border-focus);
+  outline-offset: calc(-1 * var(--p-border-width-050));
+}
+
+.help-faq-chevron {
+  flex-shrink: 0;
+}
+
+.help-steps {
+  margin: 0;
+  padding-inline-start: var(--p-space-500);
+}
+
+.help-steps li + li {
+  margin-top: var(--p-space-100);
+}

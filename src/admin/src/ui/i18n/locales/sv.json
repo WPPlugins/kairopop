@@ -1,0 +1,141 @@
+{
+	"wordpress": {
+		"companionPanel": {
+			"companionCouldNotLoadCheck": "Companion kunde inte läsas in. Kontrollera anslutningen och försök igen."
+		},
+		"createCouponModal": {
+			"percentageDiscount": "Procentuell rabatt",
+			"fixedCartDiscount": "Fast varukorgsrabatt",
+			"newCoupon": "Ny kupong",
+			"createdInWoocommerceMarketingCoupons": "Skapas under WooCommerce → Marknadsföring → Kuponger och väljs för den här kampanjen.",
+			"amount": "Belopp",
+			"theCouponOnlyTakesEffect": "Kupongen gäller bara med en fraktmetod som tillåter fri frakt via kupong (WooCommerce → Inställningar → Frakt).",
+			"couponCode": "Kupongkod",
+			"lettersDigitsDashesOrUnderscores": "Bokstäver, siffror, bindestreck eller understreck. Kunderna anger koden i kassan.",
+			"minimumSpendOptional": "Minsta utgift (valfritt)",
+			"couponExpiryDateOptional": "Kupongens utgångsdatum (valfritt)",
+			"singleUseTheCodeWorks": "Engångsanvändning (koden fungerar en gång)",
+			"createCoupon": "Skapa kupong",
+			"createdTheCouponAndSelected": "Kupongen {{value}} har skapats och valts för den här kampanjen."
+		},
+		"customizeModal": {
+			"numberOfSlicesInThe": "Antal fält i spelet (3–10). Vinsten är alltid kupongen du valde."
+		},
+		"homeView": {
+			"removeFilter": "Ta bort filtret {{value}}",
+			"campaignPages": "Kampanjsidor",
+			"previous": "Föregående",
+			"next": "Nästa",
+			"searchCampaigns": "Sök kampanjer",
+			"searchAndFilterCampaigns": "Sök och filtrera kampanjer",
+			"sortBy": "Sortera efter",
+			"sortCampaigns": "Sortera kampanjer",
+			"clearAll": "Rensa alla"
+		},
+		"pathPicker": {
+			"nothingFound": "Inget hittades."
+		},
+		"targetingFields": {
+			"countriesRule": "Landsregel"
+		},
+		"campaignDetailView": {
+			"coupon": "Kupong",
+			"noCoupon": "Ingen kupong",
+			"showingTheLatestOfLead_one": "Visar de senaste {{value1}} av {{value2}} lead. Ladda ner Excel för alla.",
+			"showingTheLatestOfLead_other": "Visar de senaste {{value1}} av {{value2}} leads. Ladda ner Excel för alla."
+		},
+		"configView": {
+			"pickTheSetProductOr": "Välj setprodukten eller en kategori med setets produkter. En enkel produkt läggs direkt i varukorgen; annars väljer kunderna alternativ på produktsidan. En vald kupong tillämpas på vägen.",
+			"thePageTheButtonOpens": "Sidan som knappen öppnar; en vald kupong tillämpas på vägen. Lämnas fältet tomt visar knappen koden, eller stänger popupen om det inte finns någon.",
+			"chooseCategory": "Välj kategori",
+			"enterAPathOnYour": "Ange en sökväg i din butik, till exempel /product/… eller /product-category/…",
+			"pickTheSetAProduct": "Välj setet (en produkt eller kategori) innan du publicerar.",
+			"thePopupOnlyAnnouncesThe": "Popupen tillkännager bara gåvan. För att faktiskt ge den, skapa en kupong eller gåvoregel i WooCommerce med det här beloppet som minsta utgift.",
+			"openCoupons": "Öppna kuponger",
+			"theEmailConsentBoxLinks": "Rutan för e-postsamtycke länkar till din integritetssida. Lämnas fältet tomt används sidan för integritetspolicy som är inställd i WordPress. Själva samtyckestexten är fast.",
+			"enterAPathOnYour2": "Ange en sökväg i din butik eller en fullständig https://-adress.",
+			"pickAnExistingWoocommerceCoupon": "Välj en befintlig WooCommerce-kupong eller skapa en ny. En befintlig kupongs inställningar ändras aldrig.",
+			"createANewCoupon": "Skapa en ny kupong",
+			"manageCoupons": "Hantera kuponger",
+			"eachVisitorGetsASingle": "Varje besökare får en engångskod som kopieras från den här kupongen, så att en delad kod inte kan läcka till kupongsajter.",
+			"thisCouponHasNoSingle": "Den här kupongen har ingen gräns för engångsanvändning, så varje kod kan användas mer än en gång. Skapa kupongen här med ”Engångsanvändning” så att varje kod bara fungerar en gång.",
+			"gamePopupsAlwaysRevealThe": "Spelpopupar visar alltid den valda kupongen. Välj en kupong innan du publicerar.",
+			"thisPopupPromisesADiscount": "Den här popupen lovar en rabatt men ingen kupong är vald, så kunderna får den inte.",
+			"couldNotLoadYourCoupons": "Det gick inte att läsa in dina kuponger."
+		},
+		"previewView": {
+			"published": "”{{value}}” har publicerats."
+		},
+		"resultView": {
+			"syncingToYourStore": "Synkroniserar med din butik",
+			"publishProgress": "Publiceringsförlopp",
+			"kairopopCouldNotConfirmThe": "Kairopop kunde inte bekräfta popup-skriptet i din butik. Kontrollera att ditt tema skriver ut sidfotsskript (wp_footer) och att inget optimeringstillägg tar bort det."
+		},
+		"helpPage": {
+			"offersCoupons": "Erbjudanden och kuponger",
+			"yourThemePrintsTheWp": "Ditt tema skriver ut wp_footer-hooken. Nästan alla teman gör det; Kairopop varnar efter publiceringen om den inte hittar den.",
+			"whyDoMyNumbersDiffer": "Varför skiljer sig mina siffror från WooCommerce Analytics?",
+			"kairopopCountsPopupViewsAnd": "Kairopop räknar popup-visningar och tillskriver bara beställningar som är kopplade till en popup via dess kupong eller varukorgsmärkning. WooCommerce Analytics räknar alla beställningar.",
+			"thePopupPromisesADiscount": "Popupen lovar en rabatt, men kunderna får ingen",
+			"selectACouponInThe": "Välj en kupong i kampanjplanen eller skapa en där. Du kan också skapa kuponger under WooCommerce → Marknadsföring → Kuponger och välja dem i planen.",
+			"whyIsMyCouponCode": "Varför används min kupongkod redan?",
+			"couponCodesAreUniqueAcross": "Kupongkoder är unika i hela din WooCommerce-butik, så en annan kupong använder redan koden. Välj en annan kod.",
+			"integrationsRequireAPaidPlan": "Integrationer kräver ett betalt abonnemang. Kontrollera under <b>{{value}}</b> att integrationen är på och läs felet på dess kort. Om API-nyckeln avvisades klickar du på Uppdatera nyckel. Endast e-postadresser som samlats in efter anslutningen skickas."
+		},
+		"assistantsCard": {
+			"letChatgptClaudeCursorOr": "Låt ChatGPT, Claude, Cursor eller din egen agent läsa Companions diagnos, skapa kampanjutkast och rapportera resultat.",
+			"addThisUrlAsA": "Lägg till den här URL:en som en koppling i din assistent och ge den en API-token från den här sidan.",
+			"revokeAnythingUsingItLoses": "Återkalla ”{{value}}”? Allt som använder den förlorar åtkomsten direkt."
+		},
+		"integrationsPage": {
+			"emailMarketingIntegrationsArePart": "Integrationer för e-postmarknadsföring ingår i de betalda abonnemangen, som snart kommer till WooCommerce. Tills dess stannar e-postadresserna i Kairopop: ladda ner dem från varje kampanj.",
+			"disconnectNewEmailsStopGoing": "Koppla från {{value}}? Nya e-postadresser skickas inte längre dit; de som redan skickats finns kvar.",
+			"theKeyWorksButThe": "Nyckeln fungerar, men kontot har inga listor. Skapa en hos leverantören och testa sedan igen."
+		},
+		"banner": {
+			"dismiss": "Stäng"
+		},
+		"accountSettingsSections": {
+			"companionSFindingsAndOffers": "Companions fynd och erbjudanden, nya kampanjnamn och standardtexter för popupar skrivs på det här språket. Det är från början ditt webbplatsspråk; om du ansluter butiken igen återställs det till webbplatsspråket.",
+			"connection": "Anslutning",
+			"yourStoreIsConnectedTo": "Din butik är ansluten till Kairopop. Om du kopplar från stoppas popuparna tills du ansluter igen; kampanjer och insamlade e-postadresser sparas.",
+			"store": "Butik",
+			"pluginVersion": "Tilläggsversion",
+			"disconnectYourStoreFromKairopop": "Koppla från din butik från Kairopop? Popuparna visas inte förrän du ansluter igen.",
+			"disconnectStore": "Koppla från butik"
+		},
+		"appShell": {
+			"aiCompanion": "AI Companion"
+		},
+		"subscriptionPage": {
+			"paymentReceivedYourExtraCredits": "Betalningen är mottagen. Dina extra krediter visas här om en stund.",
+			"checkoutWasCancelledYouWere": "Betalningen avbröts. Du har inte debiterats.",
+			"paymentReceivedYourPlanIs": "Betalningen är mottagen. Ditt abonnemang uppdateras här om en stund.",
+			"creditsUsed": "Använda krediter",
+			"yourPlanIsCancelledAnd": "Ditt abonnemang är uppsagt och upphör den {{value}}.",
+			"manageBilling": "Hantera fakturering",
+			"paidPlansAndExtraCredits": "Betalda abonnemang och extra krediter för WooCommerce-butiker kommer snart.",
+			"extraCreditsAreAvailableOn": "Extra krediter finns på betalda abonnemang.",
+			"comingSoon": "Kommer snart"
+		}
+	},
+	"errors": {
+		"shopify502": "Det gick inte att nå Kairopop. Försök igen om en stund.",
+		"tunnel530": "Det gick inte att nå Kairopop. Försök igen om en stund.",
+		"store": {
+			"reauth_required": "Kairopop har inte längre åtkomst till din butik. Koppla från och anslut igen.",
+			"scope_missing": "Kairopop har inte längre åtkomst till din butik. Koppla från och anslut igen."
+		},
+		"discount": {
+			"code_taken": "Koden används redan av en annan kupong. Välj en annan kod.",
+			"rejected": "WooCommerce godtog inte kupongen: {{message}}"
+		}
+	},
+	"flow": {
+		"config": {
+			"triggers": {
+				"collection_page": "Kategorisida"
+			}
+		}
+	}
+}

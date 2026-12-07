@@ -1,0 +1,19 @@
+.integrations-page {
+  box-sizing: border-box;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: absolute;
+}
+
+.integrations-page__inner {
+  box-sizing: border-box;
+  margin-inline: auto;
+  max-width: 880px;
+  padding: 20px 24px 48px;
+}
+
+.integrations-page__grid {
+  display: grid;
+  gap: 16px;
+}

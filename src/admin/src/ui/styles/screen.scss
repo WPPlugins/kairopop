@@ -1,0 +1,155 @@
+/**
+ * The app fills the screen under the admin bar, like the Shopify app fills its
+ * iframe: wp-admin's padding, footer and page scroll give way, and the panels
+ * scroll inside (app-shell.css). Its height is set by useFillHeight().
+ */
+body.kairopop-app-screen {
+	background: #f0f0f1;
+
+	#wpcontent {
+		padding-inline-start: 0;
+	}
+
+	#wpbody-content {
+		padding-bottom: 0;
+	}
+
+	// WooCommerce draws #wpbody inline-block; on the baseline its line box
+	// adds a few pixels under the app, which gave the page its own scrollbar.
+	#wpbody {
+		vertical-align: top;
+	}
+
+	#wpfooter {
+		display: none;
+	}
+
+	// Notices printed by WordPress or other plugins above the app.
+	#wpbody-content > .notice {
+		margin: 8px 8px 0;
+	}
+
+	// WooCommerce's header: the Kairopop logo (icon + wordmark) and the
+	// tagline. The page title ("Kairopop") stays in the markup for screen
+	// readers but is drawn by the logo. Together they are the plugin's name
+	// ("Kairopop – AI Popups & Offers"), kept untranslated like the Shopify
+	// app's title.
+	.woocommerce-layout__header-heading {
+		align-items: center;
+		color: transparent;
+		display: flex;
+		font-size: 0;
+		gap: 6px; // applied on both sides of the hidden title: 12px in all
+
+		&::before {
+			background: url("../assets/kairopop-logo.svg") no-repeat left center / contain;
+			content: "";
+			flex: none;
+			height: 32px;
+			width: 121px; // 32px high at the logo's 450.55 × 120 ratio
+		}
+
+		&::after {
+			color: #757575;
+			content: "AI Popups & Offers";
+			font-size: 13px;
+			font-weight: 400;
+			padding-top: 3px; // sit on the wordmark's baseline
+		}
+	}
+
+	@media (max-width: 600px) {
+		.woocommerce-layout__header-heading::after {
+			display: none;
+		}
+	}
+}
+
+.kairopop-app {
+	background: var(--popups-bg);
+	color: var(--popups-text);
+	display: flex;
+	flex-direction: column;
+	font-family: var(--popups-font);
+	font-size: 13px;
+	font-optical-sizing: auto;
+	height: var(--kairopop-app-height, calc(100vh - var(--wp-admin--admin-bar--height, 32px)));
+	line-height: 1.45;
+	min-height: 480px;
+	-webkit-font-smoothing: antialiased;
+
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+}
+
+// app.css of the Shopify app.
+.app-frame {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	min-height: 0;
+}
+
+.app-frame__routes {
+	flex: 1 1 auto;
+	min-height: 0;
+	position: relative;
+}
+
+.quota-banner {
+	flex: 0 0 auto;
+	padding: 8px 8px 0;
+}
+
+// On narrow screens the panels stack (app-shell.css); the page scrolls instead.
+@media (max-width: 60rem) {
+	.kairopop-app {
+		height: auto;
+	}
+
+	.kairopop-app .popups-shell {
+		height: auto;
+	}
+}
+
+// Help: two-thirds / one-third grid (Polaris InlineGrid), one column when narrow.
+.kairopop-help-grid {
+	align-items: start;
+	display: grid;
+	gap: 16px;
+	grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+
+.kairopop-help-answer {
+	padding: 0 16px 16px;
+}
+
+.kairopop-help-empty {
+	padding: 16px;
+}
+
+@media (max-width: 48rem) {
+	.kairopop-help-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+// The full-page screens fill the routes box absolutely (copied CSS); when the
+// app grows with its content on narrow screens they flow instead.
+@media (max-width: 60rem) {
+	.kairopop-app .integrations-page,
+	.kairopop-app .subscription-page,
+	.kairopop-app .help-page,
+	.kairopop-app .assistant-consent {
+		position: static;
+	}
+}
+
+// wp-admin resets list markers; the help checklist and consent scopes keep their bullets.
+.kairopop-app .help-steps,
+.kairopop-app .assistant-consent__scopes {
+	list-style: disc;
+}
